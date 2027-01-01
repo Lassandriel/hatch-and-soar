@@ -4,7 +4,8 @@
 // werkzeuge/lobby_structures.py) has five buttons, each on its own pedestal
 // block. Pressing a button puts the matching white starting wings in the
 // Curios back slot and removes any other starting wings from the inventory,
-// so a player only ever owns one of them. All other wings come from quests
+// from backpacks and other containers carried there, and from the ground if
+// this player dropped them, so a player only ever owns one of them. All other wings come from quests
 // and the shop.
 //
 // Players may switch as often as they like until they have been on an island
@@ -31,6 +32,37 @@ function dimensionId(level) {
   return match ? match[1] : text
 }
 
+const ITEM_HANDLER = Java.loadClass('net.neoforged.neoforge.capabilities.Capabilities$ItemHandler').ITEM
+
+function isStartingWing(stack) {
+  const id = String(stack.id)
+  for (const pedestal in WARDROBE) if (WARDROBE[pedestal][0] === id) return true
+  return false
+}
+
+// Starting wings inside backpacks, shulker boxes and the like. "clear" only
+// sees the inventory itself. Goes a few levels deep (backpack in a backpack).
+function clearContainer(stack, depth) {
+  if (stack.empty || depth > 4) return
+  const handler = stack.getCapability(ITEM_HANDLER)
+  if (!handler) return
+  for (let slot = 0; slot < handler.getSlots(); slot++) {
+    let inside = handler.getStackInSlot(slot)
+    if (inside.empty) continue
+    if (isStartingWing(inside)) handler.extractItem(slot, inside.count, false)
+    else clearContainer(inside, depth + 1)
+  }
+}
+
+// Starting wings this player threw on the lobby floor.
+function clearDropped(player) {
+  const box = player.boundingBox.inflate(64)
+  player.level.getEntities(player, box).forEach(entity => {
+    if (String(entity.type) !== 'minecraft:item' || !isStartingWing(entity.item)) return
+    if (entity.owner && String(entity.owner.uuid) === String(player.uuid)) entity.discard()
+  })
+}
+
 BlockEvents.rightClicked(event => {
   if (String(event.hand) !== 'MAIN_HAND') return
   if (!String(event.block.id).endsWith('_button')) return
@@ -46,6 +78,13 @@ BlockEvents.rightClicked(event => {
   const name = player.username
   for (const pedestal in WARDROBE) {
     event.server.runCommandSilent(`clear ${name} ${WARDROBE[pedestal][0]}`)
+  }
+  // A problem with a container of some mod must never stop the wardrobe itself.
+  try {
+    player.inventory.allItems.forEach(stack => clearContainer(stack, 0))
+    clearDropped(player)
+  } catch (error) {
+    console.warn(`Wing wardrobe could not search containers: ${error}`)
   }
   event.server.runCommandSilent(`curios replace back 0 ${name} with ${choice[0]}`)
   player.tell(Text.of(`You now wear ${choice[1]}. You can change them until you visit an island.`).gold())

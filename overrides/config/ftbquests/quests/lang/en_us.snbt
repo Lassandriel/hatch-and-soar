@@ -518,9 +518,9 @@
 	quest.0D5493D88A3767DF.quest_desc: [
 		"Put any tier 1 chicken into the &6Soul Extractor&r to get a Tier 1 Chicken Soul. Craft the soul with wheat seeds into Tier 1 Chicken Seeds."
 		""
-		"[\"\", {\"text\": \"The breeder needs these seeds. The seeds tier is their level: better seeds breed better chickens.\", \"color\": \"#90DBDB\"}]"
+		"[\"\", {\"text\": \"Breeders and roosts run on these seeds. In a roost, a chicken only lays with seeds of its own tier or better. Rare chickens also need better seeds to breed.\", \"color\": \"#90DBDB\"}]"
 	]
-	quest.0D5493D88A3767DF.quest_subtitle: "Food for the breeder"
+	quest.0D5493D88A3767DF.quest_subtitle: "Food for breeders and roosts"
 	quest.0D5493D88A3767DF.title: "Chicken Seeds"
 	quest.0D73F02E1E04F305.quest_desc: [
 		"Smelt 8 replica ingots. Replica ore does not grow on the islands, so buy raw replica in the Island Market and put it in a furnace."
@@ -1285,7 +1285,7 @@
 	quest.2F0B8F08B6D8EB2E.quest_desc: [
 		"Hand in one pair of feathered wings and one silver coin, and pick feathered wings in one of 16 colours."
 		""
-		"[\"\", {\"text\": \"Any feathered wings are accepted, whatever their colour. Good when you want a new colour without buying a whole new pair.\", \"color\": \"#90DBDB\"}]"
+		"[\"\", {\"text\": \"Any feathered wings are accepted, whatever their colour. Good when you want a new colour without buying a whole new pair. Only carry the pair you want to trade in, the first matching pair in your inventory is taken.\", \"color\": \"#90DBDB\"}]"
 	]
 	quest.2F0B8F08B6D8EB2E.quest_subtitle: "Price: 1 Silver Coin and your old wings"
 	quest.2F0B8F08B6D8EB2E.title: "Recolor: Feathers"
@@ -2139,7 +2139,7 @@
 	quest.507B6AA2A68ED57E.quest_desc: [
 		"Hand in one pair of mechanical wings, feathered or leather style, and one silver coin. Then pick a new pair from 32 mechanical wings."
 		""
-		"[\"\", {\"text\": \"A cheap way to try a different metal or colour. Can be repeated as often as you like.\", \"color\": \"#90DBDB\"}]"
+		"[\"\", {\"text\": \"A cheap way to try a different metal or colour. Can be repeated as often as you like. Only carry the pair you want to trade in, the first matching pair in your inventory is taken.\", \"color\": \"#90DBDB\"}]"
 	]
 	quest.507B6AA2A68ED57E.quest_subtitle: "Price: 1 Silver Coin and your old wings"
 	quest.507B6AA2A68ED57E.title: "Recolor: Mechanical"
@@ -3061,7 +3061,7 @@
 	quest.771944C66FE21C74.quest_desc: [
 		"Hand in one pair of dragon wings and one silver coin. Then choose dragon wings in one of 16 colours."
 		""
-		"[\"\", {\"text\": \"Much cheaper than buying a new pair for 3 gold coins. Handy when your dragon should match a new build. Can be repeated.\", \"color\": \"#90DBDB\"}]"
+		"[\"\", {\"text\": \"Much cheaper than buying a new pair for 3 gold coins. Handy when your dragon should match a new build. Can be repeated. Only carry the pair you want to trade in, the first matching pair in your inventory is taken.\", \"color\": \"#90DBDB\"}]"
 	]
 	quest.771944C66FE21C74.quest_subtitle: "Price: 1 Silver Coin and your old wings"
 	quest.771944C66FE21C74.title: "Recolor: Dragon"
@@ -3140,7 +3140,7 @@
 	quest.7A6FEFF6613D05F6.quest_desc: [
 		"Hand in one pair of wings of light and one silver coin. Then choose wings of light in one of 16 colours."
 		""
-		"[\"\", {\"text\": \"Perfect when your glowing wings should match a new build or season. Can be repeated whenever you want a change.\", \"color\": \"#90DBDB\"}]"
+		"[\"\", {\"text\": \"Perfect when your glowing wings should match a new build or season. Can be repeated whenever you want a change. Only carry the pair you want to trade in, the first matching pair in your inventory is taken.\", \"color\": \"#90DBDB\"}]"
 	]
 	quest.7A6FEFF6613D05F6.quest_subtitle: "Price: 1 Silver Coin and your old wings"
 	quest.7A6FEFF6613D05F6.title: "Recolor: Light"

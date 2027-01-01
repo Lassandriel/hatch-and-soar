@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Hatch & Soar",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -102,7 +102,7 @@
     },
     {
       "projectID": 1646227,
-      "fileID": 10253465,
+      "fileID": 10793658,
       "required": true,
       "isLocked": false
     },
@@ -342,7 +342,7 @@
     },
     {
       "projectID": 534748,
-      "fileID": 6745820,
+      "fileID": 10142789,
       "required": true,
       "isLocked": false
     },
@@ -402,7 +402,7 @@
     },
     {
       "projectID": 1584283,
-      "fileID": 8516781,
+      "fileID": 10797972,
       "required": true,
       "isLocked": false
     },
@@ -1128,7 +1128,7 @@
     },
     {
       "projectID": 345854,
-      "fileID": 9510920,
+      "fileID": 10796796,
       "required": true,
       "isLocked": false
     },
