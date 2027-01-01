@@ -1,0 +1,67 @@
+{
+	icon: {
+		id: "mcwroofs:oak_roof"
+	}
+	id: "26F96AFAECADD6DD"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 32
+			id: "067F9A5721700AA1"
+			item: {
+				count: 1
+				id: "mcwroofs:oak_roof"
+			}
+		}
+		{
+			count: 16
+			id: "5A418A5C68AF488C"
+			item: {
+				count: 1
+				id: "connectedglass:borderless_glass"
+			}
+		}
+		{
+			count: 8
+			id: "5A92A9DC2DA33318"
+			item: {
+				count: 1
+				id: "glassential:glass_light"
+			}
+		}
+		{
+			count: 8
+			id: "157C4EEF631C0607"
+			item: {
+				count: 1
+				id: "mcwlights:white_lamp"
+			}
+		}
+		{
+			count: 32
+			id: "556E03A53AE83864"
+			item: {
+				count: 1
+				id: "mcwpaths:oak_planks_path"
+			}
+		}
+		{
+			count: 16
+			id: "3E95D6C60960AB45"
+			item: {
+				count: 1
+				id: "mcwfences:oak_picket_fence"
+			}
+		}
+		{
+			count: 16
+			id: "21EA4B4D7A9CCF6A"
+			item: {
+				count: 1
+				id: "mcwbridges:rope_oak_bridge"
+			}
+		}
+	]
+	use_title: true
+}

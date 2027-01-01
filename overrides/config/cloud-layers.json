@@ -1,0 +1,59 @@
+{
+  "enableMod": false,
+  "heightOffset": 0,
+  "useWorldOffset": false,
+  "useWorldTime": true,
+  "renderDistance": 0,
+  "useVanillaFog": false,
+  "useCustomLayers": true,
+  "layers": [
+    {
+      "name": "SeaOfClouds",
+      "seed": 11,
+      "height": -78,
+      "appearance": {
+        "thickness": 0,
+        "scale": 12,
+        "color": 16777215,
+        "opacity": 100,
+        "texture": "OVERCAST"
+      },
+      "movement": {
+        "speed": 30,
+        "direction": "WEST",
+        "skyboxMode": false
+      },
+      "conditions": {
+        "clearWeather": true,
+        "rainyWeather": true,
+        "stormyWeather": true,
+        "startTime": 0,
+        "endTime": 24000
+      }
+    },
+    {
+      "name": "CloudPuffs",
+      "seed": 12,
+      "height": -72,
+      "appearance": {
+        "thickness": 6,
+        "scale": 12,
+        "color": 16777215,
+        "opacity": 90,
+        "texture": "NEW"
+      },
+      "movement": {
+        "speed": 60,
+        "direction": "WEST",
+        "skyboxMode": false
+      },
+      "conditions": {
+        "clearWeather": true,
+        "rainyWeather": true,
+        "stormyWeather": true,
+        "startTime": 0,
+        "endTime": 24000
+      }
+    }
+  ]
+}

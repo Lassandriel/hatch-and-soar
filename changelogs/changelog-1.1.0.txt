@@ -1,0 +1,5 @@
+New: The Giant Egg can now be built! It is a rainbow egg made of 242 shell blocks in seven colours.
+New: Giant Egg Nest. Place it and it shows you where every block goes. Right-click it with shell blocks and it builds the egg by itself.
+New: When the egg is finished it hatches. The Rainbow Chicken lays enchanted golden apples in a roost.
+Changed: The four ring quests now give the shell blocks. Four new "Lost and Found" quests give them again if you lose some.
+Fixed: The quest "Mob Farm" asked for an item you cannot get in survival. It now asks for an Enduring Capture Net.

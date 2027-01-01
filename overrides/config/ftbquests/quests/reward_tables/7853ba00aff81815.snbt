@@ -1,0 +1,29 @@
+{
+	icon: {
+		id: "chicken_roost:c_feather"
+	}
+	id: "7853BA00AFF81815"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ id: "1DDBB04BE015F2B0", item: { count: 1, id: "chicken_roost:c_feather" } }
+		{ id: "2CB95EF24CE22260", item: { count: 1, id: "chicken_roost:c_wool" } }
+		{ id: "79C0F0C2F63A3712", item: { count: 1, id: "chicken_roost:c_gravel" } }
+		{ id: "609204A3825AA9E5", item: { count: 1, id: "chicken_roost:c_cobble" } }
+		{ id: "3C180A744479EB1F", item: { count: 1, id: "chicken_roost:c_andesite" } }
+		{ id: "3ABB887DE8D3C334", item: { count: 1, id: "chicken_roost:c_diorite" } }
+		{ id: "1BDBF76F1B7A21C3", item: { count: 1, id: "chicken_roost:c_granit" } }
+		{ id: "5F717AAAE66FE46B", item: { count: 1, id: "chicken_roost:c_acaciawood" } }
+		{ id: "1924A4588702A36D", item: { count: 1, id: "chicken_roost:c_charcoal" } }
+		{ id: "6572A421D9C10526", item: { count: 1, id: "chicken_roost:c_bonemeal" } }
+		{ id: "0A110230A5E9E51E", item: { count: 1, id: "chicken_roost:c_paper" } }
+		{ id: "6093453A9DD372BE", item: { count: 1, id: "chicken_roost:c_rabbithide" } }
+		{ id: "7F5A94CA741ED836", item: { count: 1, id: "chicken_roost:c_blazepowder" } }
+		{ id: "2E62836A531C1C6E", item: { count: 1, id: "chicken_roost:c_endereye" } }
+		{ id: "307DC0F04551CF4F", item: { count: 1, id: "chicken_roost:c_sponge" } }
+		{ id: "48EECD55FA3C3EBD", item: { count: 1, id: "chicken_roost:c_crimstonstem" } }
+		{ id: "0721E787B6580998", item: { count: 1, id: "chicken_roost:c_warpedstem" } }
+		{ id: "390FFB1318FF4D74", item: { count: 1, id: "chicken_roost:c_black" } }
+	]
+	use_title: true
+}

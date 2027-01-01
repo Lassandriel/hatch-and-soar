@@ -1,0 +1,475 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "first_chickens"
+	group: "66C21EC468820699"
+	icon: {
+		id: "chicken_roost:c_vanilla"
+	}
+	id: "46E55FB15022B151"
+	images: [
+		{
+			height: 17.792d
+			id: "755551AC3094293E"
+			image: "hatch_and_soar:textures/quests/chapter_02.png"
+			order: -2
+			rotation: 0.0d
+			width: 31.5d
+			x: 11.0d
+			y: 4.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "09508A8C8BEE3729"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.903d
+			x: 2.93d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "053A769782D6E99D"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.103d
+			x: 11.73d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "1A13A0530DC1E191"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.823d
+			x: 16.61d
+			y: 0.67d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			id: "4E4D8865D25C23ED"
+			rewards: [
+				{
+					amount: 2L
+					id: "02D63ED79E45DA53"
+					type: "currency"
+				}
+				{
+					count: 4
+					id: "4F61596004399C75"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "582F2E26A207F2EB"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				id: "60AEE4071AA40A37"
+				item: { count: 1, id: "chicken_roost:chicken_stick" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4E4D8865D25C23ED"]
+			id: "7D52B3232B6C8227"
+			rewards: [
+				{
+					amount: 1L
+					id: "72FEAB85BA98D082"
+					type: "currency"
+				}
+				{
+					id: "705F49830D261036"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: [
+				"nh_chicken"
+				"nh_main"
+			]
+			tasks: [{
+				id: "5B3D8FC5C53CA6CB"
+				item: { count: 1, id: "chicken_roost:c_vanilla" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7D52B3232B6C8227"]
+			id: "3C733B4AD2EEE365"
+			rewards: [
+				{
+					amount: 1L
+					id: "0359E98E0F611FB6"
+					type: "currency"
+				}
+				{
+					id: "32DC4F263349A598"
+					item: {
+						count: 1
+						id: "chicken_roost:roost"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [{
+				id: "73B3C8E2A54706D5"
+				item: { count: 1, id: "chicken_roost:roost" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C733B4AD2EEE365"]
+			id: "3F8D93C4F602254A"
+			rewards: [
+				{
+					amount: 1L
+					id: "7BDF3F567869FA0A"
+					type: "currency"
+				}
+				{
+					count: 4
+					id: "5372FD7E86FBCCB7"
+					item: {
+						count: 1
+						id: "mcwfences:oak_picket_fence"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: [
+				"nh_chicken"
+				"nh_main"
+			]
+			tasks: [{
+				id: "2E714FAC5D14FFF0"
+				item: { count: 1, id: "chicken_roost:c_oakwood" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C733B4AD2EEE365"]
+			id: "44FF3E2EB1068A48"
+			rewards: [
+				{
+					amount: 1L
+					id: "2A01F7BF7C419C1B"
+					type: "currency"
+				}
+				{
+					count: 8
+					id: "3CCD4E5229DB0324"
+					item: {
+						count: 1
+						id: "mcwpaths:oak_planks_path"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [{
+				id: "6538B8BC3FBE6D3E"
+				item: { count: 1, id: "chicken_roost:c_stone" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4E4D8865D25C23ED"]
+			hide_dependency_lines: true
+			id: "7097324372FE416E"
+			rewards: [
+				{
+					amount: 1L
+					id: "7D8E67FF806B2E05"
+					type: "currency"
+				}
+				{
+					count: 4
+					id: "225918E23BF45A72"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "3FAB4E9169429E72"
+				item: { count: 1, id: "chicken_roost:white_egg" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7D52B3232B6C8227"]
+			hide_dependency_lines: true
+			id: "387E6369ED5AA03D"
+			rewards: [
+				{
+					amount: 1L
+					id: "4A539B5D8DB3BB24"
+					type: "currency"
+				}
+				{
+					count: 16
+					id: "53F140EC25B48F6C"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "2140191A5B15046E"
+				item: { count: 1, id: "chicken_roost:breeder" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7097324372FE416E"]
+			id: "495D9F7CFC6082AA"
+			rewards: [
+				{
+					amount: 1L
+					id: "0BBEAA37D85F354E"
+					type: "currency"
+				}
+				{
+					id: "7D74E2BB58FFC937"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "1CF4329FA4F324EC"
+					item: { count: 1, id: "chicken_roost:c_red" }
+					type: "item"
+				}
+				{
+					id: "74D52E0DB6E7649A"
+					item: { count: 1, id: "chicken_roost:c_yellow" }
+					type: "item"
+				}
+			]
+			x: 18.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C733B4AD2EEE365"]
+			id: "119938491333A958"
+			rewards: [
+				{
+					amount: 1L
+					id: "221DF97C3000EF5B"
+					type: "currency"
+				}
+				{
+					id: "66626C829266A50C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [{
+				id: "680C77062583DB78"
+				item: { count: 1, id: "chicken_roost:c_sand" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["387E6369ED5AA03D"]
+			id: "71EA7BFBA6119F55"
+			rewards: [
+				{
+					amount: 1L
+					id: "3898983484B09DD0"
+					type: "currency"
+				}
+				{
+					id: "26ACBB3B769BE4B6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "5A79F43491096FA4"
+				item: { count: 1, id: "chicken_roost:soul_extractor" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["71EA7BFBA6119F55"]
+			id: "0D5493D88A3767DF"
+			rewards: [
+				{
+					amount: 1L
+					id: "2B4784CCC55BC631"
+					type: "currency"
+				}
+				{
+					count: 8
+					id: "6BA66B3215234BD9"
+					item: {
+						count: 1
+						id: "chicken_roost:chicken_food_tier_1"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [
+				{
+					id: "7DEE4F6FAB3B716C"
+					item: { count: 1, id: "chicken_roost:chicken_essence_tier_1" }
+					type: "item"
+				}
+				{
+					id: "51D5AF6F170D6378"
+					item: { count: 1, id: "chicken_roost:chicken_food_tier_1" }
+					type: "item"
+				}
+			]
+			x: 20.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3F8D93C4F602254A"
+				"44FF3E2EB1068A48"
+			]
+			id: "5BD650D1BD579D00"
+			rewards: [
+				{
+					amount: 10L
+					id: "7C495969AC8E0C52"
+					type: "currency"
+				}
+				{
+					count: 4
+					id: "373CA1F6E43FF417"
+					item: {
+						count: 1
+						id: "mcwwindows:oak_window"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2D3D7BBF728D08DB"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "130F63315E0CC5ED"
+					item: { count: 1, id: "chicken_roost:wood_essence" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "5E0420CE1E4C7E9B"
+					item: { count: 1, id: "chicken_roost:stone_essence" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+	]
+}

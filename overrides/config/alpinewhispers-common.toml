@@ -1,0 +1,117 @@
+#Mist in snowy biomes, thicker in the morning, at night, in snowfall and in valleys.
+[Fog]
+	#Mist hangs over snowy biomes.
+	enableFog = true
+	#Overall fog strength in percent. 100 = normal, 200 doubles the thickening.
+	# Default: 100
+	# Range: 0 ~ 200
+	fogStrength = 100
+	#Where the fog starts, in percent of the render distance.
+	# Default: 0
+	# Range: 0 ~ 100
+	fogStart = 0
+	#How far you can see in the light haze over snowy biomes, in percent of the render distance.
+	# Default: 70
+	# Range: 1 ~ 100
+	hazeDistance = 70
+	#Mist hangs around from late night until shortly after sunrise.
+	enableMorningMist = true
+	#How far you can see in morning mist, in percent of the render distance.
+	# Default: 40
+	# Range: 1 ~ 100
+	morningMistDistance = 40
+	#Cold mist settles in after dusk.
+	enableNightMist = true
+	#How far you can see at night, in percent of the render distance.
+	# Default: 35
+	# Range: 1 ~ 100
+	nightMistDistance = 35
+	#Snowfall and blizzards swallow the view.
+	enableSnowfallFog = true
+	#How far you can see in snowfall, in percent of the render distance.
+	# Default: 30
+	# Range: 1 ~ 100
+	snowfallFogDistance = 30
+	#How far you can see in a blizzard during thunderstorms, in percent of the render distance.
+	# Default: 12
+	# Range: 1 ~ 100
+	blizzardFogDistance = 12
+	#Thick mist gathers in valleys and hollows at night and in the morning.
+	enableValleyFog = true
+	#How far you can see in a misty valley, in percent of the render distance.
+	# Default: 20
+	# Range: 1 ~ 100
+	valleyFogDistance = 20
+	#How much thicker the fog is in Groves, in percent.
+	# Default: 30
+	# Range: 0 ~ 90
+	groveFogThickening = 30
+
+#Snow, avalanches and sounds in Groves.
+[Weather]
+	#Gentle snow drifts through Groves in clear weather.
+	enableGroveSnow = true
+	#How heavy the drifting snow in Groves is, in percent of normal snowfall.
+	# Default: 15
+	# Range: 1 ~ 100
+	groveSnowStrength = 15
+	#Snow slides down steep slopes in Groves.
+	enableAvalanches = true
+	#Quiet wind and distant avalanche sounds play in Groves.
+	enableGroveAmbience = true
+	#Needles drift down from spruce and Arolla pine leaves.
+	enableFallingNeedles = true
+
+#Filling, effects and steam of the bathtub.
+[Bathtub]
+	#How long a bathtub takes to fill, in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 20 ~ 6000
+	bathtubFillDuration = 900
+	#A full bathtub washes off harmful effects.
+	enableBathtubCleansing = true
+	#Zombies in a full bathtub turn into Drowned.
+	enableBathtubDrowning = true
+	#Warm bath water steams.
+	enableBathtubSteam = true
+
+#Light waves and chimes of the star on top of a tree.
+["Star Topper"]
+	#A star on top of a decorated tree sends waves of sparkles through its lights at night.
+	enableTreeLights = true
+	#A soft chime plays with the light waves.
+	enableStarChime = true
+
+#Reindeer and alpine sheep in cold biomes. Changes apply after restarting the world.
+[Spawning]
+	#How often reindeer spawn compared to other animals. 0 = never, vanilla sheep use 12.
+	# Default: 22
+	# Range: 0 ~ 100
+	reindeerSpawnWeight = 22
+	#Smallest number of reindeer in a herd.
+	# Default: 3
+	# Range: 1 ~ 16
+	reindeerMinGroup = 3
+	#Largest number of reindeer in a herd.
+	# Default: 5
+	# Range: 1 ~ 16
+	reindeerMaxGroup = 5
+	#How often alpine sheep spawn compared to other animals. 0 = never.
+	# Default: 18
+	# Range: 0 ~ 100
+	alpineSheepSpawnWeight = 18
+	#Smallest number of alpine sheep in a flock.
+	# Default: 3
+	# Range: 1 ~ 16
+	alpineSheepMinGroup = 3
+	#Largest number of alpine sheep in a flock.
+	# Default: 5
+	# Range: 1 ~ 16
+	alpineSheepMaxGroup = 5
+	#Vanilla sheep and cows no longer spawn in these biomes.
+	replaceVanillaFarmAnimals = true
+
+#Info panels shown while looking at blocks. Only affects your own screen.
+["Info Tooltips"]
+	#Shows what is in a privy while you look at it.
+	showPrivyInfo = true

@@ -1,0 +1,27 @@
+{
+	icon: {
+		id: "icarus:white_feathered_wings"
+	}
+	id: "16C37E9161C70865"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ id: "61D20D0F6F73FD65", item: { count: 1, id: "icarus:white_feathered_wings" } }
+		{ id: "4F845A13851CC2CF", item: { count: 1, id: "icarus:orange_feathered_wings" } }
+		{ id: "53B8B008D4B3F8E7", item: { count: 1, id: "icarus:magenta_feathered_wings" } }
+		{ id: "15BDA0C0A4F266C0", item: { count: 1, id: "icarus:light_blue_feathered_wings" } }
+		{ id: "6FBF3578E240657E", item: { count: 1, id: "icarus:yellow_feathered_wings" } }
+		{ id: "4384ED597ED4953C", item: { count: 1, id: "icarus:lime_feathered_wings" } }
+		{ id: "767701E76F835D96", item: { count: 1, id: "icarus:pink_feathered_wings" } }
+		{ id: "6B7FEC8213922E87", item: { count: 1, id: "icarus:gray_feathered_wings" } }
+		{ id: "203B0AC4DE46BAB5", item: { count: 1, id: "icarus:light_gray_feathered_wings" } }
+		{ id: "35CD588F29565AE9", item: { count: 1, id: "icarus:cyan_feathered_wings" } }
+		{ id: "3B0EEBB7C4756051", item: { count: 1, id: "icarus:purple_feathered_wings" } }
+		{ id: "76B6AC23E80845AC", item: { count: 1, id: "icarus:blue_feathered_wings" } }
+		{ id: "76DF0571B95DF818", item: { count: 1, id: "icarus:brown_feathered_wings" } }
+		{ id: "32666D897B1F1E3F", item: { count: 1, id: "icarus:green_feathered_wings" } }
+		{ id: "7CAD45C1643CC659", item: { count: 1, id: "icarus:red_feathered_wings" } }
+		{ id: "7CD69B4A21990207", item: { count: 1, id: "icarus:black_feathered_wings" } }
+	]
+	use_title: true
+}

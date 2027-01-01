@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/cube_all",
+ "textures": {
+  "all": "hatch_and_soar:block/egg_shell_violet_1"
+ }
+}

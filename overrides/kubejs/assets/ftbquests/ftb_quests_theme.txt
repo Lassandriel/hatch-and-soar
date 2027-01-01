@@ -1,0 +1,18 @@
+// Hatch & Soar quest book: colours by quest kind and a mint main path (draft C, 21.12.2026).
+// Loaded on top of the FTB Quests theme; selectors match quest tags.
+[#nh_chicken]
+quest_started_color: #FFE8C35A
+quest_not_started_color: #C8E8C35A
+
+[#nh_machine]
+quest_started_color: #FF8C90D8
+quest_not_started_color: #C88C90D8
+
+[#nh_item]
+quest_started_color: #FFB8B8B8
+quest_not_started_color: #C8B8B8B8
+
+[#nh_main]
+dependency_line_completed_color: #90DBDB
+dependency_line_uncompleted_color: #C890DBDB
+dependency_line_unavailable_color: #8090DBDB

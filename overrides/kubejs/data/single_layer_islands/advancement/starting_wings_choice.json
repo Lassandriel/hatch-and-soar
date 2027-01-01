@@ -1,0 +1,10 @@
+{
+ "criteria": {
+  "first_tick": {
+   "trigger": "minecraft:tick"
+  }
+ },
+ "rewards": {
+  "function": "single_layer_islands:first_join"
+ }
+}

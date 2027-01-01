@@ -1,0 +1,193 @@
+#Rattan basket, ingredient cubby, tatami and other blocks.
+[Gameplay]
+	#How bright a lit paper lantern is. Changes need a restart.
+	# Default: 12
+	# Range: 0 ~ 15
+	paperLanternLightLevel = 12
+
+#Hunger and saturation of the food items. Changes need a game restart.
+[Food]
+	#Hunger points restored by Cut Salmon. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	cutSalmonNutrition = 1
+	#Hunger points restored by Cut Cod. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	cutCodNutrition = 1
+	#Saturation given by Cut Salmon, multiplied with its hunger points.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	cutSalmonSaturation = 0.1
+	#Saturation given by Cut Cod, multiplied with its hunger points.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	cutCodSaturation = 0.1
+	#Hunger points restored by Chopped Pork. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	choppedPorkNutrition = 1
+	#Saturation given by Chopped Pork, multiplied with its hunger points.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	choppedPorkSaturation = 0.1
+	#Hunger points restored by Cured Meat. 2 points = 1 drumstick.
+	# Default: 4
+	# Range: 0 ~ 20
+	curedMeatNutrition = 4
+	#Saturation given by Cured Meat, multiplied with its hunger points.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	curedMeatSaturation = 0.4
+	#Hunger points restored by Steamed Rice. 2 points = 1 drumstick.
+	# Default: 3
+	# Range: 0 ~ 20
+	steamedRiceNutrition = 3
+	#Saturation given by Steamed Rice, multiplied with its hunger points.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	steamedRiceSaturation = 0.4
+	#Hunger points restored by Steamed Sticky Rice. 2 points = 1 drumstick.
+	# Default: 3
+	# Range: 0 ~ 20
+	steamedStickyRiceNutrition = 3
+	#Saturation given by Steamed Sticky Rice, multiplied with its hunger points.
+	# Default: 0.4
+	# Range: 0.0 ~ 2.0
+	steamedStickyRiceSaturation = 0.4
+	#Hunger points restored by Broth. 2 points = 1 drumstick.
+	# Default: 2
+	# Range: 0 ~ 20
+	brothNutrition = 2
+	#Saturation given by Broth, multiplied with its hunger points.
+	# Default: 0.2
+	# Range: 0.0 ~ 2.0
+	brothSaturation = 0.2
+	#Hunger points restored by Rice Ball. 2 points = 1 drumstick.
+	# Default: 5
+	# Range: 0 ~ 20
+	riceBallNutrition = 5
+	#Saturation given by Rice Ball, multiplied with its hunger points.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	riceBallSaturation = 0.5
+	#Hunger points restored by Sweet Rice Cake. 2 points = 1 drumstick.
+	# Default: 5
+	# Range: 0 ~ 20
+	sweetRiceCakeNutrition = 5
+	#Saturation given by Sweet Rice Cake, multiplied with its hunger points.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	sweetRiceCakeSaturation = 0.5
+	#Hunger points restored by Simple Fried Rice. 2 points = 1 drumstick.
+	# Default: 4
+	# Range: 0 ~ 20
+	simpleFriedRiceNutrition = 4
+	#Saturation given by Simple Fried Rice, multiplied with its hunger points.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	simpleFriedRiceSaturation = 0.5
+	#Hunger points restored by Egg Fried Rice. 2 points = 1 drumstick.
+	# Default: 7
+	# Range: 0 ~ 20
+	eggFriedRiceNutrition = 7
+	#Saturation given by Egg Fried Rice, multiplied with its hunger points.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	eggFriedRiceSaturation = 0.6
+	#Hunger points restored by Vegetable Fried Rice. 2 points = 1 drumstick.
+	# Default: 10
+	# Range: 0 ~ 20
+	vegetableFriedRiceNutrition = 10
+	#Saturation given by Vegetable Fried Rice, multiplied with its hunger points.
+	# Default: 0.7
+	# Range: 0.0 ~ 2.0
+	vegetableFriedRiceSaturation = 0.7
+	#Hunger points restored by Beef Stir-Fry. 2 points = 1 drumstick.
+	# Default: 10
+	# Range: 0 ~ 20
+	beefStirFryNutrition = 10
+	#Saturation given by Beef Stir-Fry, multiplied with its hunger points.
+	# Default: 0.7
+	# Range: 0.0 ~ 2.0
+	beefStirFrySaturation = 0.7
+	#Hunger points restored by Fish Stir-Fry. 2 points = 1 drumstick.
+	# Default: 9
+	# Range: 0 ~ 20
+	fishStirFryNutrition = 9
+	#Saturation given by Fish Stir-Fry, multiplied with its hunger points.
+	# Default: 0.7
+	# Range: 0.0 ~ 2.0
+	fishStirFrySaturation = 0.7
+	#Hunger points restored by Stir-Fried Noodles. 2 points = 1 drumstick.
+	# Default: 10
+	# Range: 0 ~ 20
+	stirFriedNoodlesNutrition = 10
+	#Saturation given by Stir-Fried Noodles, multiplied with its hunger points.
+	# Default: 0.7
+	# Range: 0.0 ~ 2.0
+	stirFriedNoodlesSaturation = 0.7
+	#Hunger points restored by Noodle Bowl. 2 points = 1 drumstick.
+	# Default: 15
+	# Range: 0 ~ 20
+	noodleBowlNutrition = 15
+	#Saturation given by Noodle Bowl, multiplied with its hunger points.
+	# Default: 0.9
+	# Range: 0.0 ~ 2.0
+	noodleBowlSaturation = 0.9
+	#Hunger points restored by Mixed Stir-Fry. 2 points = 1 drumstick.
+	# Default: 3
+	# Range: 0 ~ 20
+	mixedStirFryNutrition = 3
+	#Saturation given by Mixed Stir-Fry, multiplied with its hunger points.
+	# Default: 0.2
+	# Range: 0.0 ~ 2.0
+	mixedStirFrySaturation = 0.2
+	#Hunger points restored by Burnt Wok Dish. 2 points = 1 drumstick.
+	# Default: 2
+	# Range: 0 ~ 20
+	burntRiceNutrition = 2
+	#Saturation given by Burnt Wok Dish, multiplied with its hunger points.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	burntRiceSaturation = 0.1
+	#Hunger points restored by Pork Dumplings. 2 points = 1 drumstick.
+	# Default: 6
+	# Range: 0 ~ 20
+	porkDumplingsNutrition = 6
+	#Saturation given by Pork Dumplings, multiplied with its hunger points.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	porkDumplingsSaturation = 0.6
+	#Hunger points restored by Vegetable Dumplings. 2 points = 1 drumstick.
+	# Default: 6
+	# Range: 0 ~ 20
+	vegetableDumplingsNutrition = 6
+	#Saturation given by Vegetable Dumplings, multiplied with its hunger points.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	vegetableDumplingsSaturation = 0.6
+	#Hunger points restored by Savory Bun. 2 points = 1 drumstick.
+	# Default: 8
+	# Range: 0 ~ 20
+	savoryBunNutrition = 8
+	#Saturation given by Savory Bun, multiplied with its hunger points.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	savoryBunSaturation = 0.5
+	#Hunger points restored by Sweet Bun. 2 points = 1 drumstick.
+	# Default: 7
+	# Range: 0 ~ 20
+	sweetBunNutrition = 7
+	#Saturation given by Sweet Bun, multiplied with its hunger points.
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	sweetBunSaturation = 0.5
+	#Hunger points restored by Seaweed Salmon Rolls. 2 points = 1 drumstick.
+	# Default: 6
+	# Range: 0 ~ 20
+	seaweedSalmonRollsNutrition = 6
+	#Saturation given by Seaweed Salmon Rolls, multiplied with its hunger points.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	seaweedSalmonRollsSaturation = 0.6

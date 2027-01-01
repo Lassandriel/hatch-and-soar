@@ -1,0 +1,15 @@
+{
+	icon: {
+		id: "icarus:zanzas_wings"
+	}
+	id: "1FE9F7E2E66B164D"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{ id: "029B23559D8C3798", item: { count: 1, id: "icarus:zanzas_wings" } }
+		{ id: "7FC4095B097F7269", item: { count: 1, id: "icarus:flandres_wings" } }
+		{ id: "7A420A19C345CC93", item: { count: 1, id: "icarus:discords_wings" } }
+		{ id: "7515EF305A0A6E30", item: { count: 1, id: "icarusrewinged:discord_hikaritoyami_wings" } }
+	]
+	use_title: true
+}

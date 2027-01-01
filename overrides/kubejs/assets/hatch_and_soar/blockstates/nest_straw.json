@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "hatch_and_soar:block/nest_straw_0",
+    "y": 0
+   },
+   {
+    "model": "hatch_and_soar:block/nest_straw_0",
+    "y": 180
+   },
+   {
+    "model": "hatch_and_soar:block/nest_straw_1",
+    "y": 0
+   },
+   {
+    "model": "hatch_and_soar:block/nest_straw_1",
+    "y": 180
+   },
+   {
+    "model": "hatch_and_soar:block/nest_straw_2",
+    "y": 0
+   },
+   {
+    "model": "hatch_and_soar:block/nest_straw_2",
+    "y": 180
+   }
+  ]
+ }
+}

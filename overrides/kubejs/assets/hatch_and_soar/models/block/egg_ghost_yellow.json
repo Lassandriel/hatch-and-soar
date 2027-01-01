@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_all",
+ "render_type": "minecraft:translucent",
+ "textures": {
+  "all": "hatch_and_soar:block/egg_ghost_yellow"
+ }
+}

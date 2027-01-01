@@ -1,0 +1,15 @@
+{
+	icon: {
+		id: "icarusrewinged:membrane_copper_wings"
+	}
+	id: "02C6131F16CDB944"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "46F29F18FBBA2891", item: { count: 1, id: "icarusrewinged:membrane_copper_wings" } }
+		{ id: "7489BD174523791E", item: { count: 1, id: "icarusrewinged:membrane_copper_grid_wings" } }
+		{ id: "19CE6EC0ECFE7A7A", item: { count: 1, id: "icarusrewinged:membrane_steampunk_wings" } }
+		{ id: "70BE7331B4B9A87D", item: { count: 1, id: "icarusrewinged:membrane_chain_mail_wings" } }
+	]
+	use_title: true
+}

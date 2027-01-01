@@ -1,0 +1,18 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "hatch_and_soar:block/egg_shell_violet_0"
+   },
+   {
+    "model": "hatch_and_soar:block/egg_shell_violet_1"
+   },
+   {
+    "model": "hatch_and_soar:block/egg_shell_violet_2"
+   },
+   {
+    "model": "hatch_and_soar:block/egg_shell_violet_3"
+   }
+  ]
+ }
+}

@@ -1,0 +1,650 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "industrial_foregoing"
+	group: "0D324324198E5133"
+	icon: {
+		id: "industrialforegoing:machine_frame_pity"
+	}
+	id: "1891EC73756831DD"
+	images: [
+		{
+			height: 20.125d
+			id: "65AE4CE025AF8984"
+			image: "hatch_and_soar:textures/quests/chapter_14.png"
+			order: -2
+			rotation: 0.0d
+			width: 44.333d
+			x: 16.5d
+			y: 5.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "35502318C8344B70"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.543d
+			x: 1.49d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "0DCE5DDED41F7FFC"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.703d
+			x: 15.13d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "286D9270786EA1EE"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.383d
+			x: 21.85d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "7C2ECA2CE9D71A1F"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.623d
+			x: 28.81d
+			y: 0.67d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3E2839E88A44F4F8"]
+			id: "422733878CD98352"
+			rewards: [
+				{
+					amount: 2L
+					id: "2FF5AC1E0EA31F11"
+					type: "currency"
+				}
+				{
+					id: "3C6FF86B40115748"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "1CC417B6A2ACB9F7"
+				item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["422733878CD98352"]
+			id: "595859AD12884DD4"
+			rewards: [
+				{
+					amount: 2L
+					id: "7C6DF063CFF535BC"
+					type: "currency"
+				}
+				{
+					id: "1F28B0513769D3E2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "476D0E59ED869CAA"
+				item: { count: 1, id: "industrialforegoing:pitiful_generator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["422733878CD98352"]
+			id: "65BF67B8D7050522"
+			rewards: [
+				{
+					amount: 2L
+					id: "3ED5A5816E966000"
+					type: "currency"
+				}
+				{
+					id: "5EBCE69B6BFAF456"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "21B50B684628A58A"
+				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65BF67B8D7050522"]
+			id: "5201869E648F8C6D"
+			rewards: [
+				{
+					amount: 2L
+					id: "515F8C79329F41E4"
+					type: "currency"
+				}
+				{
+					id: "7E1299300CA566B4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [
+				{
+					id: "1A5F7C6FBC8B1606"
+					item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "46685DF63E7C8992"
+					item: { count: 1, id: "industrialforegoing:dryrubber" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5201869E648F8C6D"]
+			id: "6AF465BA9FF73438"
+			rewards: [
+				{
+					amount: 2L
+					id: "01B85B8DBAFFB424"
+					type: "currency"
+				}
+				{
+					id: "7FC7194DDAE29187"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 16L
+				icon: {
+					id: "industrialforegoing:plastic"
+				}
+				id: "637CC00CF2A5D6D2"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:plastics)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6AF465BA9FF73438"]
+			id: "3BC1BF7E4C9DAA74"
+			rewards: [
+				{
+					amount: 2L
+					id: "1A259486ECEB78A4"
+					type: "currency"
+				}
+				{
+					id: "3DBDE859709A3786"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "75108E8696BD0E04"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3BC1BF7E4C9DAA74"]
+			id: "4355BE76C8C0B497"
+			rewards: [
+				{
+					amount: 2L
+					id: "1AF4E1E4F5FBCFC9"
+					type: "currency"
+				}
+				{
+					id: "3BE4EE60D8DA9B57"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "263B846F9A90218C"
+				item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["422733878CD98352"]
+			hide_dependency_lines: true
+			id: "10606D2F40B6FDA8"
+			rewards: [
+				{
+					amount: 2L
+					id: "78768244A859710D"
+					type: "currency"
+				}
+				{
+					id: "28A8C9D1F4820F59"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "11AAAA8DCEECB797"
+				item: { count: 1, id: "industrialforegoing:plant_sower" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["10606D2F40B6FDA8"]
+			id: "1BFEF28635FC8EF3"
+			rewards: [
+				{
+					amount: 2L
+					id: "09042585F69BF6E1"
+					type: "currency"
+				}
+				{
+					id: "78BF7DDB2605E980"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "264FE26123F6B3B0"
+				item: { count: 1, id: "industrialforegoing:plant_gatherer" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["10606D2F40B6FDA8"]
+			id: "55EFADC12B6EC9E8"
+			rewards: [
+				{
+					amount: 2L
+					id: "07C56013541788E0"
+					type: "currency"
+				}
+				{
+					id: "60D2795E33873377"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "30B2AC65B5A71347"
+				item: { count: 1, id: "industrialforegoing:plant_fertilizer" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1BFEF28635FC8EF3"
+				"4355BE76C8C0B497"
+			]
+			hide_dependency_lines: true
+			id: "5F0B17A71C49457A"
+			rewards: [
+				{
+					amount: 2L
+					id: "7ED991C1B1062FDA"
+					type: "currency"
+				}
+				{
+					id: "6849BDC057F00A27"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "0B0CA347E858DA0D"
+				item: { count: 1, id: "industrialforegoing:hydroponic_bed" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["422733878CD98352"]
+			hide_dependency_lines: true
+			id: "58263D6EA75D5D60"
+			rewards: [
+				{
+					amount: 2L
+					id: "70BAC179562A4C74"
+					type: "currency"
+				}
+				{
+					id: "4263E42984E6DD0E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "530F5D4F5F71E389"
+				item: { count: 1, id: "industrialforegoing:animal_feeder" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["58263D6EA75D5D60"]
+			id: "06E5FFC56885477A"
+			rewards: [
+				{
+					amount: 2L
+					id: "04C1C13F6E4C0F10"
+					type: "currency"
+				}
+				{
+					id: "202AA7D2D38E7A7C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "7153AC3FBEE2C233"
+				item: { count: 1, id: "industrialforegoing:animal_rancher" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["58263D6EA75D5D60"]
+			id: "0195C9735E07A685"
+			rewards: [
+				{
+					amount: 2L
+					id: "60CDF27062D2D8D2"
+					type: "currency"
+				}
+				{
+					id: "7BCF326F8944B744"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "7B24DA3B892F39B7"
+				item: { count: 1, id: "industrialforegoing:animal_baby_separator" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4355BE76C8C0B497"]
+			id: "1CCAAFA47B5E8B49"
+			rewards: [
+				{
+					amount: 2L
+					id: "7EBE9D381F972D79"
+					type: "currency"
+				}
+				{
+					id: "171CB5053C9E7F50"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "354C1D883D71FD62"
+				item: { count: 1, id: "industrialforegoing:mob_crusher" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4355BE76C8C0B497"]
+			id: "3225B0BDDEF20134"
+			rewards: [
+				{
+					amount: 2L
+					id: "36575FFD809BF135"
+					type: "currency"
+				}
+				{
+					id: "1D15C0C1B849F5F0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "15A498F4AD34B9AE"
+				item: { count: 1, id: "industrialforegoing:mob_slaughter_factory" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3225B0BDDEF20134"]
+			id: "005257C9DCCA62A9"
+			rewards: [
+				{
+					amount: 10L
+					id: "04069ED430ABDDAF"
+					type: "currency"
+				}
+				{
+					id: "0058C835A07EEBEE"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "5A9AE99E3C2CC7D6"
+				item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["005257C9DCCA62A9"]
+			id: "3D44FC952F5FA7E9"
+			rewards: [
+				{
+					amount: 2L
+					id: "2353E73F25A420E5"
+					type: "currency"
+				}
+				{
+					id: "3231442574D3333B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "03A134099A46579B"
+				item: { count: 1, id: "industrialforegoing:enchantment_extractor" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3D44FC952F5FA7E9"]
+			id: "3247F1E87272485A"
+			rewards: [
+				{
+					amount: 2L
+					id: "3B18815BB6D53F6A"
+					type: "currency"
+				}
+				{
+					id: "3F0ED87AA332BB37"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "271A8E20E98722BF"
+				item: { count: 1, id: "industrialforegoing:enchantment_sorter" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D44FC952F5FA7E9"]
+			id: "7639A8CE1A8A5AC3"
+			rewards: [
+				{
+					amount: 2L
+					id: "378CB6234468DECD"
+					type: "currency"
+				}
+				{
+					id: "2E40654771B5F9CE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "261170B27402DF41"
+				item: { count: 1, id: "industrialforegoing:enchantment_applicator" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3D44FC952F5FA7E9"]
+			id: "32A5A5F9F753F910"
+			rewards: [
+				{
+					amount: 2L
+					id: "76F62E567206198E"
+					type: "currency"
+				}
+				{
+					id: "456DAA7EFF680DB4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "0304CFA007092C76"
+				item: { count: 1, id: "industrialforegoing:enchantment_factory" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 6.0d
+		}
+	]
+}

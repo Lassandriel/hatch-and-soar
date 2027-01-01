@@ -1,0 +1,27 @@
+{
+	icon: {
+		id: "icarus:white_dragon_wings"
+	}
+	id: "6C8EDF9A4EEDC9BD"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{ id: "6709B7486BB1B163", item: { count: 1, id: "icarus:white_dragon_wings" } }
+		{ id: "6B1891EA3877FBD2", item: { count: 1, id: "icarus:orange_dragon_wings" } }
+		{ id: "4C355E06BECA271F", item: { count: 1, id: "icarus:magenta_dragon_wings" } }
+		{ id: "2C621254FD256036", item: { count: 1, id: "icarus:light_blue_dragon_wings" } }
+		{ id: "41DF8B60CE3A7F00", item: { count: 1, id: "icarus:yellow_dragon_wings" } }
+		{ id: "258591967D53846A", item: { count: 1, id: "icarus:lime_dragon_wings" } }
+		{ id: "5458B6BF467CE4E6", item: { count: 1, id: "icarus:pink_dragon_wings" } }
+		{ id: "226FFD248B7AF9EB", item: { count: 1, id: "icarus:gray_dragon_wings" } }
+		{ id: "578BA756B028BC77", item: { count: 1, id: "icarus:light_gray_dragon_wings" } }
+		{ id: "69D7878950D1B362", item: { count: 1, id: "icarus:cyan_dragon_wings" } }
+		{ id: "4D53666D5AA5E93F", item: { count: 1, id: "icarus:purple_dragon_wings" } }
+		{ id: "3B460C561B91EDF8", item: { count: 1, id: "icarus:blue_dragon_wings" } }
+		{ id: "00BF638830786B1A", item: { count: 1, id: "icarus:brown_dragon_wings" } }
+		{ id: "7A6EF63E66C9E5E6", item: { count: 1, id: "icarus:green_dragon_wings" } }
+		{ id: "34694B8F78D6EDAE", item: { count: 1, id: "icarus:red_dragon_wings" } }
+		{ id: "520F9C20A24B9593", item: { count: 1, id: "icarus:black_dragon_wings" } }
+	]
+	use_title: true
+}

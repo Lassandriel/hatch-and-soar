@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "icarusrewinged:membrane_gradient_pink_wings"
+	}
+	id: "248397FA1678DE1F"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ id: "02C2EF1951A92CDC", item: { count: 1, id: "icarusrewinged:membrane_gradient_pink_wings" } }
+		{ id: "59FF270BDD5A523F", item: { count: 1, id: "icarusrewinged:membrane_gradient_prismarine_wings" } }
+		{ id: "2E86E6E04D2322A3", item: { count: 1, id: "icarusrewinged:membrane_gradient_peachygreen_wings" } }
+		{ id: "5E929BDEEA9E46EA", item: { count: 1, id: "icarusrewinged:membrane_gradient_blueyellow_wings" } }
+		{ id: "7B6DA253F71CA492", item: { count: 1, id: "icarusrewinged:membrane_gradient_watermelon_wings" } }
+		{ id: "0527A71472F21D09", item: { count: 1, id: "icarusrewinged:membrane_gradient_eggplant_wings" } }
+		{ id: "39C74AB12B828A74", item: { count: 1, id: "icarusrewinged:membrane_gradient_swampy_wings" } }
+		{ id: "282A45E597204EFA", item: { count: 1, id: "icarusrewinged:membrane_gradient_pinkywhite_wings" } }
+		{ id: "2FF48E0A909525A3", item: { count: 1, id: "icarusrewinged:membrane_gradient_white_wings" } }
+		{ id: "71EA759332AD1284", item: { count: 1, id: "icarusrewinged:membrane_gradient_black_wings" } }
+	]
+	use_title: true
+}

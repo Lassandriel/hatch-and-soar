@@ -1,0 +1,3306 @@
+{
+	chapter.04A9A939F078E90D.chapter_subtitle: [
+		"Wings are only for looks: every pair flies the same, and none can be crafted."
+		"Each quest here lets you pick a pair. More wings and recolouring are in the market."
+	]
+	chapter.04A9A939F078E90D.title: "Wings"
+	chapter.07722F54FE0D59F9.chapter_subtitle: [
+		"Build an ME network: one storage that holds everything and crafts on its own."
+		"There are no meteorites on the islands, so the inscriber presses come from the market."
+	]
+	chapter.07722F54FE0D59F9.title: "Applied Energistics"
+	chapter.0B74EC136D69DE0D.chapter_subtitle: [
+		"An optional workshop: building helpers for the sky, transfer nodes and small generators."
+		"The building helpers are open early; machines and generators follow after your first battery."
+	]
+	chapter.0B74EC136D69DE0D.title: "Excessive Utilities"
+	chapter.1796E77FDAB63F26.chapter_subtitle: [
+		"An optional workshop: read what is in your chests, show it on panels and let machines react to it."
+		"Menril saplings come from the Island Market, because menril only grows in its own biome."
+	]
+	chapter.1796E77FDAB63F26.title: "Integrated Dynamics"
+	chapter.1891EC73756831DD.chapter_subtitle: [
+		"An optional workshop: Industrial Foregoing farms, breeds and enchants for you."
+		"Everything starts with latex from trees and the plastic made from it."
+	]
+	chapter.1891EC73756831DD.title: "Industrial Foregoing"
+	chapter.21B6755B08FE6DD4.chapter_subtitle: [
+		"Every chicken from tier 4 to tier 9, up to the Titanium Chicken near the top of the tree."
+		"The best seeds need souls of strong chickens. The seed line on the trunk goes on up to tier 9."
+	]
+	chapter.21B6755B08FE6DD4.title: "Expert Chickens"
+	chapter.322C40323CECA3CA.chapter_subtitle: [
+		"The final goal of the pack: a giant rainbow egg, 9 blocks wide and 13 blocks high."
+		"Its huge deliveries are only possible once your chickens and machines run on their own. The order does not matter."
+	]
+	chapter.322C40323CECA3CA.title: "The Giant Egg"
+	chapter.3BBF16601D712E2A.chapter_subtitle: [
+		"Every tier 2 and tier 3 chicken: more colours, food, the first metals and gems."
+		"A chicken only lays in a roost with seeds of its own tier or better. The seed line on the trunk shows how to make them."
+	]
+	chapter.3BBF16601D712E2A.title: "Intermediate Chickens"
+	chapter.40B1F8F65904E9CF.chapter_subtitle: [
+		"Powah makes power that keeps running without refuelling."
+		"Start with a furnator, move on to lava from your lava chickens, and learn the energizing orb."
+	]
+	chapter.40B1F8F65904E9CF.title: "Power"
+	chapter.4558C821A143B208.chapter_subtitle: [
+		"The market turns your surplus into coins and coins into things the islands lack."
+		"Deliveries pay coins straight into your pouch. Offers cost coin items, can be bought again and again, and rare goods unlock as you finish the matching quests."
+	]
+	chapter.4558C821A143B208.title: "Island Market"
+	chapter.45E2AF5A9C179FEC.chapter_subtitle: [
+		"Breed two chickens to get a new kind that lays something better: iron, coal, redstone and more."
+		"A collector and pipes move the eggs into a chest by themselves."
+	]
+	chapter.45E2AF5A9C179FEC.title: "Chicken Breeding"
+	chapter.46E55FB15022B151.chapter_subtitle: [
+		"Catch your first chicken and put it to work in a roost."
+		"Wood and stone chickens bring you a steady supply of building blocks."
+	]
+	chapter.46E55FB15022B151.title: "First Chickens"
+	chapter.63547CA2461BE60D.chapter_subtitle: [
+		"Visit other islands, other dimensions and the big bosses, and build something nice while the machines work."
+		"Nothing here is required for the main path."
+	]
+	chapter.63547CA2461BE60D.title: "Island Hopping"
+	chapter.666808A4FA3E7559.chapter_subtitle: [
+		"Welcome to the floating islands. Settle in, find a place to sleep and get your first storage going."
+		"From here, the chickens and the machines take over the hard work."
+	]
+	chapter.666808A4FA3E7559.title: "Welcome to the Islands"
+	chapter.675B50C162D688AE.chapter_subtitle: [
+		"Oritech machines take over wood, ores and smelting."
+		"Steel and electrum from your chickens build the first parts."
+	]
+	chapter.675B50C162D688AE.title: "Machines"
+	chapter.6CE81CA88F245833.chapter_subtitle: [
+		"An optional workshop: Mekanism gets more out of every ore and adds cables, generators and big reactors."
+		"It starts with the Osmium Chicken; the main path does not need anything from here."
+	]
+	chapter.6CE81CA88F245833.title: "Mekanism"
+	chapter.6FEDF90DBE16959B.chapter_subtitle: [
+		"Your chicken collection starts here: every tier 1 chicken, sorted into small groups. A quest is done as soon as the chicken is in your inventory. You keep it."
+		"The seed line on the trunk shows how to make better seeds. Two chickens of the same kind breed another one of their kind."
+		"Open a chicken and click the small arrows on the left and right. They list its parents and every chicken you need it for."
+	]
+	chapter.6FEDF90DBE16959B.title: "Beginner Chickens"
+	chapter.71B6295A0B8F6396.chapter_subtitle: [
+		"Teach data models by fighting mobs, then let simulation chambers make their loot."
+		"Ore models even turn data into raw ores."
+	]
+	chapter.71B6295A0B8F6396.title: "Neural Networks"
+	chapter.740C984C351833C4.chapter_subtitle: [
+		"The late game: chickens feed themselves, drones carry items between islands and big machines run day and night."
+		"When everything here is done, only the giant egg is left."
+	]
+	chapter.740C984C351833C4.title: "Running on Its Own"
+	chapter_group.00A34C96AB806488.title: "Side Paths"
+	chapter_group.0D324324198E5133.title: "Workshops"
+	chapter_group.66C21EC468820699.title: "Main Path"
+	chapter_group.6B72CEF7EFE86141.title: "Chicken Collection"
+	file.0000000000000001.title: "Hatch \\& Soar"
+	image.006E501548A451EA.title: "Exploring"
+	image.0198C7D39214A044.title: "Middle offers"
+	image.035506807DE1C58B.title: "Tier 3"
+	image.03BA2AD29B64954D.title: "Colours"
+	image.053A769782D6E99D.title: "Automatic"
+	image.09508A8C8BEE3729.title: "Your first chickens"
+	image.09FF811EC5535116.title: "Machines"
+	image.0B2CB2FF4DDA1898.title: "Metals"
+	image.0BF03F811B3A089E.title: "Animals and plants"
+	image.0C198BAE54E1757F.title: "Wings from machines"
+	image.0D2290A9C68A7EBF.title: "Hatching"
+	image.0D8C158AA411BE35.title: "Metals"
+	image.0DCE5DDED41F7FFC.title: "Mobs"
+	image.0E49D131A433C68C.title: "Upgrades and links"
+	image.1057109A2C7F905B.title: "Metals and fuel"
+	image.113C83A046999A7E.title: "Riding"
+	image.11C8EAD690AC4877.title: "Crystals and magic"
+	image.1211BDA54D22717E.title: "Showing it"
+	image.13AA5CA11AF20962.title: "Simulation"
+	image.14C66BE1A5E58601.title: "The logic network"
+	image.14FD81DA89C22E7B.title: "The goal"
+	image.1544B2253EB27012.title: "Nature"
+	image.1846F32270549AB8.title: "Metals and dusts"
+	image.197CCE611A18B25F.title: "Autocrafting"
+	image.1A13A0530DC1E191.title: "Breeding"
+	image.1A5E0BDB63B65262.title: "Ring 1: Nest"
+	image.1B87CC3BCE89AD07.title: "Menril"
+	image.1C23820A4265C909.title: "Late game"
+	image.1D75D19C79CD54B5.title: "Transfer nodes"
+	image.217CEE91648B7AAD.title: "Colours"
+	image.220CB070D564CEEA.title: "Tier 4"
+	image.228C7BA533D2163D.title: "Tier 8"
+	image.22CEB1DE5AF31EA3.title: "Cables and storage"
+	image.263D8FADDB03B2AB.title: "Storage"
+	image.26845941AB93D8DC.title: "Earth and glass"
+	image.286D9270786EA1EE.title: "Enchanting"
+	image.28A8AE9E2D02AD60.title: "Moving things"
+	image.2AE8C8C45DD3284F.title: "Deliveries"
+	image.2AF6810C4F12AD5C.title: "Animals"
+	image.2E2AB45934E944C0.title: "Parts"
+	image.3266F894A9E1A8AC.title: "Running alone"
+	image.33277D26ACDE4711.title: "Tier 5"
+	image.343E6959F466D860.title: "Everything runs"
+	image.349DEC9F04B1FB35.title: "Tier 9"
+	image.35502318C8344B70.title: "Plastic"
+	image.36498753711DACC5.title: "Tier 7"
+	image.37DE8C18A0D07F00.title: "Building in the sky"
+	image.38D94C66EACED800.title: "Ring 3: Shoulder"
+	image.3A8E65474F651501.title: "First steps"
+	image.3C649690B8D0AC5A.title: "Wings from chickens"
+	image.403A7C94D0C2C413.title: "Woods"
+	image.40E7B7DD2082B8E2.title: "Ores from data"
+	image.416BD187D6D8FACE.title: "Late game"
+	image.43CE994BF98311A3.title: "Tier 2"
+	image.47DD015C01781627.title: "Workshop metals"
+	image.49C653846EEB14AC.title: "Data models"
+	image.4A9960C1F43E2338.title: "Bones and ink"
+	image.4ABF145969830B8C.title: "Building"
+	image.4BBC26E242672905.title: "Mobs"
+	image.4FA60B38F82CD941.title: "Stones"
+	image.4FBEB9BF1B7A7B24.title: "Colours and gems"
+	image.4FC7D5474FAF95EC.title: "Metals and gems"
+	image.4FDBAD55FF4B21B7.title: "Wings from journeys"
+	image.5086EF8C6E41D7F5.title: "Tier 1"
+	image.50EAB1A42F454441.title: "Helpers"
+	image.510E71873D1F405C.title: "Sand and gravel"
+	image.5178C313369A5FD8.title: "Wings"
+	image.51B113FBDBC08865.title: "Power"
+	image.527BE4EAB4449309.title: "Storage and data"
+	image.5659DE5EF95B9E1B.title: "Gems and stones"
+	image.5D9FE1F7DF7954BA.title: "Ore processing"
+	image.5ED8345F760ACD4E.title: "Chickens"
+	image.6273A13F504F7855.title: "Generators"
+	image.62837AA7DCD333BA.title: "Ring 4: Tip"
+	image.62DB5A5B45606783.title: "Quartz and presses"
+	image.62E3A5B7AB266983.title: "Early offers"
+	image.643870BCA550789B.title: "Metals"
+	image.66D44692909E0C68.title: "Settling in"
+	image.67D3E0A5A3503B68.title: "The network"
+	image.67DE4C0BEBECB5F9.title: "Dimensions and bosses"
+	image.68FB4AFEADDF1580.title: "Ring 2: Belly"
+	image.691E3284C3BD29E0.title: "Food and plants"
+	image.6A355C10827AB3C5.title: "Getting started"
+	image.6D2FDC0E4ED9F726.title: "Tier 6"
+	image.717C70E77FDAEA20.title: "Late offers"
+	image.72317F55270C1BDE.title: "Machines"
+	image.74A3B3E591EB9CA0.title: "Magic wood"
+	image.7708298BAFF72F21.title: "Flying"
+	image.79D565155D9C9ECE.title: "Fire, stone and gems"
+	image.7AE12891CF33E217.title: "Mobs, End and cake"
+	image.7BB1BA2AEAC5F347.title: "Wind"
+	image.7C2ECA2CE9D71A1F.title: "Fields and animals"
+	image.7E0F33DE46B60191.title: "Energizing"
+	image.7E57B262FB126ADC.title: "Replication"
+	image.7F00857F2FD288A1.title: "Making power"
+	image.7FE81BB6C1D44B69.title: "Getting started"
+	quest.0045B43E9A9D2CA2.quest_desc: [
+		"Craft a Starter &6Solar Panel&r from a tiny basic capacitor, a dielectric casing, dielectric paste and a photoelectric pane."
+		""
+		"[\"\", {\"text\": \"Lapis from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Lapis Chicken\", \"color\": \"gold\"}, {\"text\": \" is needed along the way. The panel makes power from sunlight, quietly and for free.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0045B43E9A9D2CA2.quest_subtitle: "Power from the sun"
+	quest.0045B43E9A9D2CA2.title: "Sunshine"
+	quest.005257C9DCCA62A9.quest_desc: [
+		"Make an advanced machine frame in the dissolution chamber."
+		""
+		"[\"\", {\"text\": \"It needs plastic, a simple frame, netherite scrap, gold, a diamond gear and pink slime. All enchanting machines are built on it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.005257C9DCCA62A9.quest_subtitle: "The advanced frame"
+	quest.005257C9DCCA62A9.title: "Advanced Frame"
+	quest.00F413CB54FBBEF0.quest_desc: [
+		"Craft a configurator."
+		""
+		"[\"\", {\"text\": \"Right-click a Mekanism machine side with it to set inputs and outputs. It saves a lot of cables. It also rotates machines and empties them when you shift-click.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.00F413CB54FBBEF0.title: "Configurator"
+	quest.015A17DF1BA702A3.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Ink Chicken&r and any wood chicken, for example an &6Oak Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.015A17DF1BA702A3.quest_subtitle: "Lays String"
+	quest.015A17DF1BA702A3.title: "String Chicken"
+	quest.0195C9735E07A685.quest_desc: [
+		"Craft an animal baby separator."
+		""
+		"[\"\", {\"text\": \"It moves the young animals out of the pen, so your breeding area does not fill up. Separated babies can grow up in a second pen.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0195C9735E07A685.title: "Baby Separator"
+	quest.01BDDD1F79E99A64.quest_desc: [
+		"Craft a backpack from a wooden chest, leather and string."
+		""
+		"[\"\", {\"text\": \"A backpack gives you a lot of extra room for everything you find on your travels. The reward is an upgrade base, the starting piece for backpack upgrades.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.01BDDD1F79E99A64.quest_subtitle: "Room for everything"
+	quest.01BDDD1F79E99A64.title: "Pack Your Bags"
+	quest.02186464BF57D7E0.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Coal Chicken&r and an &6Oak Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.02186464BF57D7E0.quest_subtitle: "Lays Charcoal"
+	quest.02186464BF57D7E0.title: "Char Coal Chicken"
+	quest.021F139A2E97F4D4.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Bone Chicken&r and a &6Clay Chicken&r. The breeder needs tier 1 seeds or better. The same parents can also give a &6Zinc Chicken&r. Which one you get is random."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.021F139A2E97F4D4.quest_subtitle: "Lays Tin Ingot"
+	quest.021F139A2E97F4D4.title: "Tin Chicken"
+	quest.0253A59579BF6238.quest_desc: [
+		"Jump off your island and fall into the cloud sea once. Do not worry, it is safe."
+		""
+		"[\"\", {\"text\": \"The clouds carry you back up. Now you know: falling is not the end, just a quick trip home to your bed.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0253A59579BF6238.title: "Into the Clouds"
+	quest.027073FD3CB12353.quest_desc: [
+		"Craft a &6Light Gray Chicken Egg&r from an egg and light gray dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.027073FD3CB12353.quest_subtitle: "Lays Light Gray Dye"
+	quest.027073FD3CB12353.title: "Light Gray Chicken"
+	quest.02BA530EA56B0C4D.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Oak Chicken&r and a &6Black Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.02BA530EA56B0C4D.quest_subtitle: "Lays Wood Essence"
+	quest.02BA530EA56B0C4D.title: "Dark Oak Chicken"
+	quest.02BE6E64B1A0538A.quest_desc: [
+		"Craft an item trash can from a wooden chest, cobblestone and stone."
+		""
+		"[\"\", {\"text\": \"Whatever goes in is deleted for good. Handy for spare cobblestone, seeds and other clutter, and later for pipes that would otherwise clog up.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.02BE6E64B1A0538A.title: "Bin It"
+	quest.02D5917E1098DFBF.quest_desc: [
+		"Craft 8 Primitive Machine Cores from planks and a crafting table."
+		""
+		"[\"\", {\"text\": \"Machine cores are building parts for Oritech machines. These simple ones are cheap, so making a few extra now saves time later.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.02D5917E1098DFBF.title: "Machine Core"
+	quest.030384E55B3407C0.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Soul Sand Chicken&r and a &6Gray Chicken&r. The breeder needs tier 2 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.030384E55B3407C0.quest_subtitle: "Lays Soul Soil"
+	quest.030384E55B3407C0.title: "Soul Soil Chicken"
+	quest.031D615F901B30D1.quest_desc: [
+		"Pay 5 silver coins for the honey membrane wings from quest 9.4."
+		""
+		"[\"\", {\"text\": \"A warm golden pair that fits a bee or flower island. Wings are only for looks and cannot be crafted, so this stall is the way to get another pair.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.031D615F901B30D1.quest_subtitle: "Price: 5 Silver Coins"
+	quest.031D615F901B30D1.title: "Wings: Honey"
+	quest.035FAB0E60420633.quest_desc: [
+		"Craft a wireless access point and a wireless universal terminal. With them you can reach your storage from every island without running back home."
+		""
+		"[\"\", {\"text\": \"Place the access point on your network, then link the terminal to it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.035FAB0E60420633.quest_subtitle: "Storage from every island"
+	quest.035FAB0E60420633.title: "Wireless"
+	quest.038E973D37992AB2.quest_desc: [
+		"Craft a charger from copper and iron ingots, then charge a certus quartz crystal in it. The charger needs power, so connect it to your battery setup."
+		""
+		"[\"\", {\"text\": \"Charged certus is the key ingredient for fluix in the next step.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.038E973D37992AB2.title: "Charger"
+	quest.040284935FD3C3D2.quest_desc: [
+		"Lost some blocks of &6Ring&r 3? Tick the box and take 48 yellow and 32 orange shell blocks again."
+		""
+		"[\"\", {\"text\": \"You can do this as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.040284935FD3C3D2.quest_subtitle: "As often as you need"
+	quest.040284935FD3C3D2.title: "Lost and Found: Ring 3"
+	quest.040380302D9EDA1A.quest_desc: [
+		"Craft a &6Gray Chicken Egg&r from an egg and gray dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.040380302D9EDA1A.quest_subtitle: "Lays Gray Dye"
+	quest.040380302D9EDA1A.title: "Gray Chicken"
+	quest.04ABD6A8A7423042.quest_desc: [
+		"Put a tier 7 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 7. Craft 4 souls with 5 tier 6 seeds."
+		""
+		"[\"\", {\"text\": \"Tier 7 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.04ABD6A8A7423042.quest_subtitle: "Food for tier 7 chickens"
+	quest.04ABD6A8A7423042.title: "Chicken Seeds Tier 7"
+	quest.055F0CA4F9DE2308.quest_desc: [
+		"Collect 16 osmium ingots. Your &6Osmium Chicken&r lays them, and any osmium counts."
+		""
+		"[\"\", {\"text\": \"Osmium is the base metal of Mekanism. This workshop is optional: the main path does not need it, it just gives you more from every ore.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.055F0CA4F9DE2308.quest_subtitle: "Welcome to Mekanism"
+	quest.055F0CA4F9DE2308.title: "Osmium"
+	quest.0595B880792FBBCF.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Lime Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0595B880792FBBCF.quest_subtitle: "Lays Sugar Cane"
+	quest.0595B880792FBBCF.title: "Sugar Chicken"
+	quest.05998F3AA41BF7FB.quest_desc: [
+		"Pay 2 crystal coins for one nether star. No new Wither fight needed."
+		""
+		"[\"\", {\"text\": \"Nether stars go into the data center, the \", \"color\": \"#90DBDB\"}, {\"text\": \"Nether Star Chicken\", \"color\": \"gold\"}, {\"text\": \" and the deliveries for the Giant Egg. A good choice once the coins pile up.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.05998F3AA41BF7FB.quest_subtitle: "Price: 2 Crystal Coins"
+	quest.05998F3AA41BF7FB.title: "Star"
+	quest.05B0D5BCD9CA995D.quest_desc: [
+		"Deliver 256 overworld predictions and 64 ender predictions. All of them are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"Predictions come from simulation chambers that run data models, recorded copies of mobs that the machine simulates. Ender predictions can also be crafted from nether predictions and end stone.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.05B0D5BCD9CA995D.title: "Dreams of Mobs"
+	quest.0662089EB92A6B53.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Lime Chicken&r and a &6Pink Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0662089EB92A6B53.quest_subtitle: "Lays Melon Slice"
+	quest.0662089EB92A6B53.title: "Melon Chicken"
+	quest.06D2428642D3A901.quest_desc: [
+		"Deliver 16 tier 9 chicken souls. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"A tier is a chicken's level in the breeding tree; higher tiers are harder to breed. Souls come from soul extraction with tier 9 chickens, so breed plenty of them first.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.06D2428642D3A901.title: "Golden Essence"
+	quest.06E2E4F7B052CA18.quest_desc: [
+		"Craft it from 4 Netherite Chickens, 4 nether stars and a Chicken Soul Tier 7."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 7 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.06E2E4F7B052CA18.quest_subtitle: "Lays Nether Star"
+	quest.06E2E4F7B052CA18.title: "Nether Star Chicken"
+	quest.06E5FFC56885477A.quest_desc: [
+		"Craft an animal rancher."
+		""
+		"[\"\", {\"text\": \"It shears sheep and milks cows in its area. Wool and milk come in without you lifting a finger. Pipe the milk into a tank or use it for other machines.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.06E5FFC56885477A.title: "Animal Rancher"
+	quest.06EAE198D2DCACC1.quest_desc: [
+		"Breed an ender pearl chicken. Its parents are the diamond chicken and the nether wart chicken."
+		""
+		"[\"\", {\"text\": \"It is a tier 5 chicken that lays ender pearls, which you need for many machines. To keep it laying, feed it tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.06EAE198D2DCACC1.title: "Ender Pearl Chicken"
+	quest.073DDE47523DBE3D.quest_desc: [
+		"Breed an &6Osmium Chicken&r from an &6Iron Chicken&r and a &6Quartz Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 3 and lays osmium ingots. Osmium is the base metal of Mekanism, so this chicken opens the Mekanism workshop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.073DDE47523DBE3D.quest_subtitle: "The way into Mekanism"
+	quest.073DDE47523DBE3D.title: "Osmium Chicken"
+	quest.07C0BEF15ACD6054.quest_desc: [
+		"Craft an ultimate chicken storage from an ME controller and a roost. It is a storage block made just for chickens."
+		""
+		"[\"\", {\"text\": \"A tidy home for your growing flock, right next to your network.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.07C0BEF15ACD6054.title: "Chicken Storage"
+	quest.0839051517B704F8.quest_desc: [
+		"Enter the Nether and visit a nether wastes biome. Both parts complete by themselves when you arrive."
+		""
+		"[\"\", {\"text\": \"Wild quartz chickens live in the nether wastes. Not required: you can also breed them. You get 8 nether quartz.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0839051517B704F8.quest_subtitle: "A new dimension"
+	quest.0839051517B704F8.title: "The Nether"
+	quest.0935806B2330325E.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Coal Chicken&r and a &6Quartz Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0935806B2330325E.quest_subtitle: "Lays Lava Egg"
+	quest.0935806B2330325E.title: "Lava Chicken"
+	quest.0955AD72A1707E51.quest_desc: [
+		"Collect 16 crystalized menril chunks."
+		""
+		"[\"\", {\"text\": \"Crystalized menril is the main material of the logic network: cables, cards and parts all need it. Break a menril crystal block in a crafting grid to get chunks.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0955AD72A1707E51.title: "Menril Crystal"
+	quest.09843427D1FA60E5.quest_desc: [
+		"Pay 5 silver coins for gradient feathered wings, the same 10 colour blends as in quest 9.2."
+		""
+		"[\"\", {\"text\": \"Like all wings, these are only for looks; every pair flies the same. Buy a second pair for a friend or to match a new outfit.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.09843427D1FA60E5.quest_subtitle: "Price: 5 Silver Coins"
+	quest.09843427D1FA60E5.title: "Wings: Gradient Feathers"
+	quest.0A63400D50F8FC38.quest_desc: [
+		"Craft a variable store."
+		""
+		"[\"\", {\"text\": \"It keeps your variable cards inside the network, so every part of the network can use them. Put your cards in here once they work, so they stay safe.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0A63400D50F8FC38.title: "Variable Store"
+	quest.0A7E82080D1F5A17.quest_desc: [
+		"Craft an efficiency addon of tier 2 from Oritech Things."
+		""
+		"[\"\", {\"text\": \"Placed next to an Oritech machine, it lowers the power the machine needs. Combine it with speed addons for a quick and thrifty setup.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0A7E82080D1F5A17.title: "Efficiency Addon II"
+	quest.0A848868CB1C3988.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Andesite Chicken&r and a &6Gray Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0A848868CB1C3988.quest_subtitle: "Lays Tuff"
+	quest.0A848868CB1C3988.title: "Tuff Chicken"
+	quest.0A8D5F3967025CBF.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Water Chicken&r and a &6Lava Chicken&r. The breeder needs tier 1 seeds or better. The same parents can also give a &6Salt Chicken&r. Which one you get is random."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0A8D5F3967025CBF.quest_subtitle: "Lays Obsidian"
+	quest.0A8D5F3967025CBF.title: "Obsidian Chicken"
+	quest.0A90ECC8AE411468.quest_desc: [
+		"Craft a &6Blue Chicken Egg&r from an egg and lapis lazuli. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0A90ECC8AE411468.quest_subtitle: "Lays Blue Dye"
+	quest.0A90ECC8AE411468.title: "Blue Chicken"
+	quest.0B7A48E8CB524C6A.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Diorite Chicken&r and a &6Cobblestone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0B7A48E8CB524C6A.quest_subtitle: "Lays Stone Essence"
+	quest.0B7A48E8CB524C6A.title: "Andesite Chicken"
+	quest.0B7AC474F0798ACD.quest_desc: [
+		"Craft 16 transfer pipes from redstone, glass and stone slabs."
+		""
+		"[\"\", {\"text\": \"Transfer pipes carry what the transfer nodes send. On their own they do nothing. They do not connect to normal pipes from other mods.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0B7AC474F0798ACD.title: "Transfer Pipe"
+	quest.0BA593007704C009.quest_desc: [
+		"Craft an ME controller and an energy acceptor. An ME network is a web of cables that connects storage, machines and terminals into one big digital storage."
+		""
+		"[\"\", {\"text\": \"The controller is its heart. The energy acceptor brings in power from Powah or Oritech.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0BA593007704C009.quest_subtitle: "Build your ME network"
+	quest.0BA593007704C009.title: "The Network"
+	quest.0C005DDAAD829B62.quest_desc: [
+		"Craft a &6Lime Chicken Egg&r from an egg and lime dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0C005DDAAD829B62.quest_subtitle: "Lays Lime Dye"
+	quest.0C005DDAAD829B62.title: "Lime Chicken"
+	quest.0C19E0373D6E11D6.quest_desc: [
+		"Put a tier 1 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 1. Craft the soul with wheat seeds. One soul can turn up to 8 wheat seeds into 8 chicken seeds."
+		""
+		"[\"\", {\"text\": \"Tier 1 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0C19E0373D6E11D6.quest_subtitle: "Food for tier 1 chickens"
+	quest.0C19E0373D6E11D6.title: "Chicken Seeds Tier 1"
+	quest.0C6920635B7C549B.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Water Chicken&r and an &6Emerald Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0C6920635B7C549B.quest_subtitle: "Lays Prismarine Crystals"
+	quest.0C6920635B7C549B.title: "Prismarine Crystal Chicken"
+	quest.0CB37BCDC0A60699.quest_desc: [
+		"Find an ancient city and collect an echo shard. The city part completes when you reach one."
+		""
+		"[\"\", {\"text\": \"Ancient cities may not exist on the islands. Echo shards also come from the Island Market or from the Oritech particle collision recipe.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0CB37BCDC0A60699.title: "Ancient City"
+	quest.0CE41E3BF6955E80.quest_desc: [
+		"Pipe 256 plastic into a &6Task Screen&r. Any item that counts as plastic is accepted, from Industrial Foregoing or Oritech."
+		""
+		"[\"\", {\"text\": \"Once your latex line runs on its own, let a pipe carry the surplus straight to the screen and collect 2 silver.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0CE41E3BF6955E80.title: "Delivery: Plastic"
+	quest.0D5493D88A3767DF.quest_desc: [
+		"Put any tier 1 chicken into the &6Soul Extractor&r to get a Tier 1 Chicken Soul. Craft the soul with wheat seeds into Tier 1 Chicken Seeds."
+		""
+		"[\"\", {\"text\": \"The breeder needs these seeds. The seeds tier is their level: better seeds breed better chickens.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0D5493D88A3767DF.quest_subtitle: "Food for the breeder"
+	quest.0D5493D88A3767DF.title: "Chicken Seeds"
+	quest.0D73F02E1E04F305.quest_desc: [
+		"Smelt 8 replica ingots. Replica ore does not grow on the islands, so buy raw replica in the Island Market and put it in a furnace."
+		""
+		"[\"\", {\"text\": \"Replica ingots build every machine of the matter network.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0D73F02E1E04F305.quest_subtitle: "Matter from nothing"
+	quest.0D73F02E1E04F305.title: "Replica Ingots"
+	quest.0D90D32E3DA87B62.quest_desc: [
+		"Make a data model for zombies: use a model framework on a zombie. Zombies are a good second model because they are common and their data is useful."
+		""
+		"[\"\", {\"text\": \"Keep it, you also need this model for the monster wings quest.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0D90D32E3DA87B62.title: "Zombie Model"
+	quest.0DC48C9F4B758C23.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Lapis Chicken&r and a &6Black Quartz Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0DC48C9F4B758C23.quest_subtitle: "Lays Palis Crystal"
+	quest.0DC48C9F4B758C23.title: "Palis Crystal Chicken"
+	quest.0E0E38BBB1F8156D.quest_desc: [
+		"Craft an item exporter."
+		""
+		"[\"\", {\"text\": \"It pushes items from the network into a chest or machine. You can filter what it moves with variable cards. Together with the importer you can sort items without any pipes.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0E0E38BBB1F8156D.title: "Item Exporter"
+	quest.0E95AFEDDD420C36.quest_desc: [
+		"Craft 16 prediction matrices from glass panes, gold, iron and a clay ball. The simulation chamber uses one matrix for every run and turns it into a prediction."
+		""
+		"[\"\", {\"text\": \"Make a good stack so your simulations do not stop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0E95AFEDDD420C36.title: "Prediction Matrix"
+	quest.0EF0AF43B2BBCDDA.quest_desc: [
+		"Craft a &6Green Chicken Egg&r from an egg and green dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0EF0AF43B2BBCDDA.quest_subtitle: "Lays Green Dye"
+	quest.0EF0AF43B2BBCDDA.title: "Green Chicken"
+	quest.0F361889D532096E.quest_desc: [
+		"Craft a nature's compass. It is made around a normal compass. Nature's compass finds biomes for you. A biome is an area with its own plants and look, like a desert or a forest."
+		""
+		"[\"\", {\"text\": \"Wild chickens live in fixed biomes.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0F361889D532096E.quest_subtitle: "Find your way"
+	quest.0F361889D532096E.title: "Nature's Compass"
+	quest.0FB6531AD37685D4.quest_desc: [
+		"Craft an inscriber from copper, iron and a piston, and collect 16 silicon. The inscriber uses your presses to print the processors that AE2 machines need."
+		""
+		"[\"\", {\"text\": \"Tip: silicon comes from the silicon chicken. Smelting certus quartz dust also works.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.0FB6531AD37685D4.title: "Inscriber"
+	quest.103A62B3CEFE3ED4.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Water Chicken&r and a &6Lava Chicken&r. The breeder needs tier 1 seeds or better. The same parents can also give an &6Obsidian Chicken&r. Which one you get is random."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.103A62B3CEFE3ED4.quest_subtitle: "Lays Salt"
+	quest.103A62B3CEFE3ED4.title: "Salt Chicken"
+	quest.10606D2F40B6FDA8.quest_desc: [
+		"Craft a plant sower."
+		""
+		"[\"\", {\"text\": \"It plants seeds and saplings in the area in front of it. Feed it with seeds and your field plants itself. Range addons make the area bigger, if you want a large field.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.10606D2F40B6FDA8.title: "Plant Sower"
+	quest.109951BDEAF3CADA.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Diamond Chicken&r and a &6Nether Wart Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.109951BDEAF3CADA.quest_subtitle: "Lays Ender Pearl"
+	quest.109951BDEAF3CADA.title: "Ender Pearl Chicken"
+	quest.10E656F18AFF7A39.quest_desc: [
+		"Collect 16 certus quartz crystals. Certus is the base material for Applied Energistics, a mod that stores all your items in one digital network."
+		""
+		"[\"\", {\"text\": \"Tip: the certus chicken lays it (bred from quartz and light blue chickens). You can also buy it in the Island Market.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.10E656F18AFF7A39.quest_subtitle: "Your first step into AE2"
+	quest.10E656F18AFF7A39.title: "Certus Quartz"
+	quest.117EB636F538FFD0.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Netherrack Chicken&r and a &6White Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.117EB636F538FFD0.quest_subtitle: "Lays Nether Quartz"
+	quest.117EB636F538FFD0.title: "Quartz Chicken"
+	quest.119938491333A958.quest_desc: [
+		"Get a &6Sand Chicken&r. It lives wild in deserts, or you can breed one from a &6Stone Chicken&r and a &6Yellow Chicken&r."
+		""
+		"[\"\", {\"text\": \"In a roost it lays sand. It is also a parent for Redstone, \", \"color\": \"#90DBDB\"}, {\"text\": \"Clay\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#90DBDB\"}, {\"text\": \"Silicon\", \"color\": \"gold\"}, {\"text\": \" chickens later.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.119938491333A958.title: "Sand Chicken"
+	quest.11C5985F4393CBE9.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sand Chicken&r and a &6Flint Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.11C5985F4393CBE9.quest_subtitle: "Lays Gunpowder"
+	quest.11C5985F4393CBE9.title: "Gunpowder Chicken"
+	quest.11FC9D72BF4471DD.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Brown Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.11FC9D72BF4471DD.quest_subtitle: "Lays Wood Essence"
+	quest.11FC9D72BF4471DD.title: "Oak Chicken"
+	quest.121A5D9E62A3F50C.quest_desc: [
+		"Craft 8 variable cards from menril chunks and paper."
+		""
+		"[\"\", {\"text\": \"A variable card holds one value or one rule. You write them in the logic programmer. Keep a few spare ones; every rule needs its own card.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.121A5D9E62A3F50C.title: "Variable Cards"
+	quest.126772D0C4AD3BDE.quest_desc: [
+		"&6Autocrafting!&r"
+		""
+		"Build a pattern encoding terminal, a pattern provider, a molecular assembler and a crafting unit. A pattern is a saved recipe. With patterns, the network crafts items for you on request."
+	]
+	quest.126772D0C4AD3BDE.quest_subtitle: "Let the network craft"
+	quest.126772D0C4AD3BDE.title: "Autocrafting"
+	quest.128A461F024D1297.quest_desc: [
+		"Craft an oak chair. Any of the three oak chairs in the pack counts, so pick the one you like most."
+		""
+		"[\"\", {\"text\": \"Every cosy home needs a place to sit down after a long flight.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.128A461F024D1297.title: "Take a Seat"
+	quest.1399E38D84F34A80.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Feather Chicken&r and a &6White Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1399E38D84F34A80.quest_subtitle: "Lays Bone"
+	quest.1399E38D84F34A80.title: "Bone Chicken"
+	quest.13A4FCADCB879813.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Cobblestone Chicken&r and a &6White Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.13A4FCADCB879813.quest_subtitle: "Lays Stone Essence"
+	quest.13A4FCADCB879813.title: "Diorite Chicken"
+	quest.13F6D60D16BE99D7.quest_desc: [
+		"Craft a glidewing harness from a canister, a copper ingot and leather."
+		""
+		"[\"\", {\"text\": \"With this gear your horse glides down slowly and lands safely instead of falling. Handy at the edge of an island, but test it low first.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.13F6D60D16BE99D7.title: "Glidewing Harness"
+	quest.140EC82DD81E9EFC.quest_desc: [
+		"Craft an energized smelter."
+		""
+		"[\"\", {\"text\": \"It smelts with power instead of fuel. Put it after your enrichment chamber and the dust turns into ingots on its own. It is faster than a furnace and needs no coal, only power.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.140EC82DD81E9EFC.title: "Energized Smelter"
+	quest.143B3AE093135406.quest_desc: [
+		"Craft a disintegrator. It needs glass, a matter tank and replica ingots."
+		""
+		"[\"\", {\"text\": \"It breaks items down into matter and sends that matter into the pipes. Feed it things you have plenty of.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.143B3AE093135406.title: "Disintegrator"
+	quest.145FB3A75B007C21.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Diorite Chicken&r and a &6Pink Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.145FB3A75B007C21.quest_subtitle: "Lays Stone Essence"
+	quest.145FB3A75B007C21.title: "Granite Chicken"
+	quest.14E3A7AD0950DB61.quest_desc: [
+		"Craft an enderic laser from carbon fibre, electrum, plating, an enderic lens and a motor."
+		""
+		"[\"\", {\"text\": \"The laser arm mines resource nodes for you, so you do not have to mine them by hand. It is a big step for an automated base.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.14E3A7AD0950DB61.title: "Enderic Laser"
+	quest.150496F45264E1BF.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Platinum Chicken&r and an &6Ender Pearl Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.150496F45264E1BF.quest_subtitle: "Lays Enderium Ingot"
+	quest.150496F45264E1BF.title: "Enderium Chicken"
+	quest.1555EDAFF6DF7B9A.quest_desc: [
+		"Pay one gold coin for nature wings, the same 7 choices as in quest 9.7."
+		""
+		"[\"\", {\"text\": \"Leafy wings for a green island. All wings fly the same and none can be crafted, so this offer is the way to get another pair.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1555EDAFF6DF7B9A.quest_subtitle: "Price: 1 Gold Coin"
+	quest.1555EDAFF6DF7B9A.title: "Wings: Nature"
+	quest.1556B7D4F3532A5D.quest_desc: [
+		"Pipe 256 iron ingots into a &6Task Screen&r. Any item that counts as an iron ingot is accepted."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Iron Chicken\", \"color\": \"gold\"}, {\"text\": \" from quest 3.1 is the easiest source. Once it runs, let a pipe carry the surplus straight to the screen and collect 5 silver.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1556B7D4F3532A5D.title: "Delivery: Iron"
+	quest.15A54F5BFF80CA48.quest_desc: [
+		"Fly 1 km with your wings. This quest completes by itself once you have flown far enough."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of gradient feathered wings. Take the long way between your islands and it comes quickly.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.15A54F5BFF80CA48.title: "Frequent Flyer"
+	quest.15FF00582B15D118.quest_desc: [
+		"Craft an energy tablet from gold, redstone and infused alloy."
+		""
+		"[\"\", {\"text\": \"The tablet stores a little power and is a part of several generators. It also works as a small portable battery for Mekanism tools.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.15FF00582B15D118.title: "Energy Tablet"
+	quest.1693450F60551D86.quest_desc: [
+		"Breed an &6Iron Chicken&r in the &6Breeder&r from a &6Flint Chicken&r and a &6Bone Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 2, one step above your first chickens, and lays iron ingots. Iron leads to machines and to many stronger chickens.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1693450F60551D86.quest_subtitle: "Metal from chickens"
+	quest.1693450F60551D86.title: "Iron Chicken"
+	quest.16A694D8FC768121.quest_desc: [
+		"Craft 16 turbine casings."
+		""
+		"[\"\", {\"text\": \"The turbine turns the steam of the fission reactor into a lot of power. It is the biggest build in this workshop. Its size decides how much power it makes, so plan the space first.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.16A694D8FC768121.title: "Turbine"
+	quest.16F6757E5FE4BB0A.quest_desc: [
+		"Craft a machine block from a chest, iron and redstone."
+		""
+		"[\"\", {\"text\": \"It is the base of most Excessive Utilities machines and generators. Keep a few in stock; the generators all use one.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.16F6757E5FE4BB0A.quest_subtitle: "Machines from Excessive Utilities"
+	quest.16F6757E5FE4BB0A.title: "Machine Block"
+	quest.172536F0ADCC74AC.quest_desc: [
+		"Pay 3 silver coins and an Allay appears next to you. An allay is a small friendly helper."
+		""
+		"[\"\", {\"text\": \"Give it an item and it collects matching items lying around nearby and brings them to you. Can be bought again.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.172536F0ADCC74AC.quest_subtitle: "Price: 3 Silver Coins"
+	quest.172536F0ADCC74AC.title: "Allay"
+	quest.173533DC71C57005.quest_desc: [
+		"Pay one gold coin for mechanical wings, the same 32 choices as in quest 9.5."
+		""
+		"[\"\", {\"text\": \"Pick from many metal and colour styles. They are only for looks and fly like every other pair. Wings cannot be crafted, so the stall is your second source.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.173533DC71C57005.quest_subtitle: "Price: 1 Gold Coin"
+	quest.173533DC71C57005.title: "Wings: Mechanical"
+	quest.173FBB06E259FC3B.quest_desc: [
+		"Put a tier 5 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 5. Craft 2 souls with 7 tier 4 seeds."
+		""
+		"[\"\", {\"text\": \"Tier 5 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.173FBB06E259FC3B.quest_subtitle: "Food for tier 5 chickens"
+	quest.173FBB06E259FC3B.title: "Chicken Seeds Tier 5"
+	quest.1747EA0401A391E2.quest_desc: [
+		"Pay one gold coin for the sea foam feathered wings from quest 9.10."
+		""
+		"[\"\", {\"text\": \"A soft pale pair that fits a seaside island. All wings fly the same, so this is purely about the look you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1747EA0401A391E2.quest_subtitle: "Price: 1 Gold Coin"
+	quest.1747EA0401A391E2.title: "Wings: Sea Foam"
+	quest.1769803F5651B92E.quest_desc: [
+		"Get all four inscriber presses: silicon, logic, calculation and engineering. There are no meteorites on the islands, so buy them in the Island Market."
+		""
+		"[\"\", {\"text\": \"You need each press only once. The inscriber can copy a press from a block of iron.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1769803F5651B92E.title: "The Presses"
+	quest.178A644119F7EE81.quest_desc: [
+		"Craft an assembler. It needs copper, a crafter, a motor, an adamant ingot, and either a blast furnace or plating."
+		""
+		"[\"\", {\"text\": \"The assembler makes advanced Oritech parts. Look up where adamant comes from in the recipe viewer (JEI).\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.178A644119F7EE81.title: "Assembler"
+	quest.17A1E333C1EF32F9.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sand Chicken&r and a &6Black Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.17A1E333C1EF32F9.quest_subtitle: "Lays Soul Sand"
+	quest.17A1E333C1EF32F9.title: "Soul Sand Chicken"
+	quest.17DAA11937FFC3C6.quest_desc: [
+		"&6Eggs to the chest!&r"
+		""
+		"&6Collector&r and pipes bring the eggs into a chest on their own. Show 4 roosts and 256 iron ingots."
+		""
+		"[\"\", {\"text\": \"More Iron Chickens in more roosts make this go much faster.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.17DAA11937FFC3C6.title: "Eggs to the Chest"
+	quest.17E3BC0470CDE2C6.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Stone Chicken&r and a &6Gray Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.17E3BC0470CDE2C6.quest_subtitle: "Lays Gravel"
+	quest.17E3BC0470CDE2C6.title: "Gravel Chicken"
+	quest.180DD10D1B69779A.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Copper Chicken&r and a &6Silver Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.180DD10D1B69779A.quest_subtitle: "Lays Signalum Ingot"
+	quest.180DD10D1B69779A.title: "Signalum Chicken"
+	quest.19B821D33F0ED2B1.quest_desc: [
+		"Craft 8 basic logistical transporters."
+		""
+		"[\"\", {\"text\": \"Transporters move items between machines and chests. Use the configurator to choose where items go in and come out. A transporter can also pull items out of a machine when you set its side to pull.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.19B821D33F0ED2B1.title: "Logistical Transporter"
+	quest.19BC49303F9F9CB0.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Glass Chicken&r and an &6Ink Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.19BC49303F9F9CB0.quest_subtitle: "Lays Tinted Glass"
+	quest.19BC49303F9F9CB0.title: "Tinted Glass Chicken"
+	quest.19F88413C8FFFA7B.quest_desc: [
+		"First breed a &6Clay Chicken&r from a &6Snow Chicken&r and a &6Sand Chicken&r. It is tier 3 and lays clay balls."
+		""
+		"[\"\", {\"text\": \"Then breed a \", \"color\": \"#90DBDB\"}, {\"text\": \"Silicon Chicken\", \"color\": \"gold\"}, {\"text\": \" from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Clay Chicken\", \"color\": \"gold\"}, {\"text\": \" and a \", \"color\": \"#90DBDB\"}, {\"text\": \"Sand Chicken\", \"color\": \"gold\"}, {\"text\": \". It is tier 4 and lays silicon for Oritech machines.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.19F88413C8FFFA7B.title: "Silicon Chicken"
+	quest.1A6092DE85888F4D.quest_desc: [
+		"Craft 4 oak drawers from oak planks and a wooden chest."
+		""
+		"[\"\", {\"text\": \"Drawers keep large amounts of a single item tidy, and you can see at a glance what is inside. Great for wood, stone and all your chicken goods.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1A6092DE85888F4D.quest_subtitle: "Tidy storage"
+	quest.1A6092DE85888F4D.title: "Drawers"
+	quest.1A9E859592019360.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Quartz Chicken&r and a &6Redstone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1A9E859592019360.quest_subtitle: "Lays Glass"
+	quest.1A9E859592019360.title: "Glass Chicken"
+	quest.1AC62D32CF510765.quest_desc: [
+		"Pay 5 silver coins and a Wandering &6Trader&r appears right next to you."
+		""
+		"[\"\", {\"text\": \"The trader sells plants, saplings and other small things that are hard to find on floating islands. Check his offers before it wanders off again. You can call him as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1AC62D32CF510765.quest_subtitle: "Price: 5 Silver Coins"
+	quest.1AC62D32CF510765.title: "Wandering Trader"
+	quest.1B0A4C56F498F734.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Oak Chicken&r and an &6Orange Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1B0A4C56F498F734.quest_subtitle: "Lays Wood Essence"
+	quest.1B0A4C56F498F734.title: "Acacia Chicken"
+	quest.1B29BE96D9AA3D4F.quest_desc: [
+		"Make 16 fluix crystals. Fluix is made from charged certus quartz and is used in almost every AE2 part, from cables to the network controller."
+		""
+		"[\"\", {\"text\": \"If you are unsure about the steps, look up the full recipe in the recipe viewer (JEI).\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1B29BE96D9AA3D4F.title: "Fluix"
+	quest.1BFEF28635FC8EF3.quest_desc: [
+		"Craft a plant gatherer."
+		""
+		"[\"\", {\"text\": \"It harvests crops and trees in its area and puts the drops in its inventory. Pipe them away to a chest. With the sower it makes a field that replants and harvests itself.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1BFEF28635FC8EF3.title: "Plant Gatherer"
+	quest.1C281A6692E823D2.quest_desc: [
+		"Put a tier 4 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 4. Craft the soul with 6 tier 3 seeds."
+		""
+		"[\"\", {\"text\": \"Tier 4 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1C281A6692E823D2.quest_subtitle: "Food for tier 4 chickens"
+	quest.1C281A6692E823D2.title: "Chicken Seeds Tier 4"
+	quest.1C8FA4DAC72E6462.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Coal Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1C8FA4DAC72E6462.quest_subtitle: "Lays Steel Ingot"
+	quest.1C8FA4DAC72E6462.title: "Steel Chicken"
+	quest.1CC2179820EB0579.quest_desc: [
+		"Make a data model for chickens: use a model framework on a chicken. A data model stores what you learned about one kind of mob."
+		""
+		"[\"\", {\"text\": \"Put it in your deep learner. Fitting for a pack full of chickens.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1CC2179820EB0579.quest_subtitle: "Your first data model"
+	quest.1CC2179820EB0579.title: "Chicken Data"
+	quest.1CC46608FB21A401.quest_desc: [
+		"Make an &6Enduring Capture Net&r and an &6Animal Plains Farm&r. Both come from the Easy Mob Farm mod."
+		""
+		"[\"\", {\"text\": \"The farm needs a mob farm template, flowers, dirt, an egg, a feather, short grass, wheat crops and wheat seeds.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1CC46608FB21A401.title: "Mob Farm"
+	quest.1CC533262DF7B9F7.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Clay Chicken&r and a &6Sand Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1CC533262DF7B9F7.quest_subtitle: "Lays Silicon"
+	quest.1CC533262DF7B9F7.title: "Silicon Chicken"
+	quest.1CCAAFA47B5E8B49.quest_desc: [
+		"Craft a mob crusher."
+		""
+		"[\"\", {\"text\": \"It kills mobs in its area and collects their drops and experience. Pair it with a mob farm. The experience comes out as a fluid called essence, which the enchanting machines use.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1CCAAFA47B5E8B49.title: "Mob Crusher"
+	quest.1CD8FBC55254D6BE.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Redstone Chicken&r and a &6Blue Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1CD8FBC55254D6BE.quest_subtitle: "Lays Lapis Lazuli"
+	quest.1CD8FBC55254D6BE.title: "Lapis Chicken"
+	quest.1D323C00C6BC1378.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Nether Wart Chicken&r and a &6Cyan Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1D323C00C6BC1378.quest_subtitle: "Lays Warped Stem"
+	quest.1D323C00C6BC1378.title: "Warped Chicken"
+	quest.1D663FA0139DBA20.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Bone Chicken&r and a &6Vanilla Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1D663FA0139DBA20.quest_subtitle: "Lays Bone Meal"
+	quest.1D663FA0139DBA20.title: "Bone Meal Chicken"
+	quest.1D827DE07D9CF9F3.quest_desc: [
+		"Pay 3 silver coins for a horse spawn egg."
+		""
+		"[\"\", {\"text\": \"If no horses show up on your islands, this egg brings one to you. Use it on the ground, then tame the horse for the riding quests in Island Hopping.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1D827DE07D9CF9F3.quest_subtitle: "Price: 3 Silver Coins"
+	quest.1D827DE07D9CF9F3.title: "Horse"
+	quest.1E924259DD60E82C.quest_desc: [
+		"Craft a model framework from redstone, gold, a clay ball, a redstone repeater and smooth stone. A framework is an empty data model: a small chip that will store what it learns about one mob."
+		""
+		"[\"\", {\"text\": \"You get a second framework as a reward.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1E924259DD60E82C.title: "Model Framework"
+	quest.1E97313DC8A5EFE3.quest_desc: [
+		"&6Everything runs!&r"
+		""
+		"Show what your islands make on their own: 4 nether stars, 64 diamonds and 64 overworld predictions. You keep all of it."
+		""
+		"[\"\", {\"text\": \"This is the end of the main path and brings 100 silver. Only the giant egg is left (chapter The Giant Egg).\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1E97313DC8A5EFE3.quest_subtitle: "Everything runs on its own"
+	quest.1E97313DC8A5EFE3.title: "Everything Runs"
+	quest.1ED5430F6087A4F6.quest_desc: [
+		"&6Ring&r 1: the nest. It completes by itself as soon as the four deliveries are in: eggs, iron, energy and nitro."
+		""
+		"You get a Giant Egg Nest, 29 violet and 20 blue shell blocks, and one crystal coin."
+		""
+		"[\"\", {\"text\": \"Place the nest and right-click it with the shell blocks in your hand: it builds the ring by itself. You can also place every block by hand, the see-through blocks show you where.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1ED5430F6087A4F6.quest_subtitle: "Ring one"
+	quest.1ED5430F6087A4F6.title: "Ring 1: Nest"
+	quest.1F017DA5BFC91B24.quest_desc: [
+		"Craft an ore data center from obsidian, a data center and an ore model framework. It is the big version of your ore setup."
+		""
+		"[\"\", {\"text\": \"With it, ores from data run on a much larger scale.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1F017DA5BFC91B24.title: "Ore Data Center"
+	quest.1F2DAB97F27C1AD5.quest_desc: [
+		"Craft an ME terminal, then upgrade it to a crafting terminal. The terminal is your window into the network: you see, search and take out every stored item there."
+		""
+		"[\"\", {\"text\": \"The crafting terminal adds a crafting grid that pulls ingredients straight from storage.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1F2DAB97F27C1AD5.title: "Terminal"
+	quest.1F3FC193A1FCE556.quest_desc: [
+		"Craft a &6Basic Generator&r from copper, nickel, a furnace and a magnetic coil."
+		""
+		"[\"\", {\"text\": \"It makes power for your Oritech machines. Keep it in mind: it is also a part of the \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava Generator\", \"color\": \"gold\"}, {\"text\": \" later.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1F3FC193A1FCE556.title: "Generator"
+	quest.1FB2C90A22B69D2C.quest_desc: [
+		"Collect 16 diamonds and 16 emeralds. Your diamond chicken lays the diamonds."
+		""
+		"[\"\", {\"text\": \"Your reward is a pair of gem membrane wings. They sparkle nicely next to your chicken roosts.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1FB2C90A22B69D2C.title: "Gems"
+	quest.1FC705CC64FA2E5A.quest_desc: [
+		"Craft a frame placer from an Oritech machine frame and a motor."
+		""
+		"[\"\", {\"text\": \"It places machine frames for you, so a growing frame farm or a large Oritech build no longer needs every frame set by hand.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1FC705CC64FA2E5A.title: "Frame Placer"
+	quest.1FF6DF9842F92C69.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Gunpowder Chicken&r and a &6Snow Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.1FF6DF9842F92C69.quest_subtitle: "Lays Water Egg"
+	quest.1FF6DF9842F92C69.title: "Water Chicken"
+	quest.202664EFDFC4EBF1.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sweet Berries Chicken&r and a &6Yellow Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.202664EFDFC4EBF1.quest_subtitle: "Lays Glow Berries"
+	quest.202664EFDFC4EBF1.title: "Glow Berries Chicken"
+	quest.21D1951A013E12BD.quest_desc: [
+		"Craft a &6Magenta Chicken Egg&r from an egg and magenta dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.21D1951A013E12BD.quest_subtitle: "Lays Magenta Dye"
+	quest.21D1951A013E12BD.title: "Magenta Chicken"
+	quest.220883AC4F080198.quest_desc: [
+		"Hand in 8 potato soups by hand, no &6Task Screen&r needed. You get one silver for it."
+		""
+		"[\"\", {\"text\": \"Cook the soup in a cooking pot from Farm and Charm with a bowl, a potato and an onion. A warm meal for you, a coin for the stall.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.220883AC4F080198.quest_subtitle: "Cooking pays off"
+	quest.220883AC4F080198.title: "Sell: Soup"
+	quest.224081A5BE6EC1F8.quest_desc: [
+		"First breed a &6Glass Chicken&r from a &6Quartz Chicken&r and a &6Redstone Chicken&r. It is tier 3 and lays glass."
+		""
+		"[\"\", {\"text\": \"Then breed a \", \"color\": \"#90DBDB\"}, {\"text\": \"Diamond Chicken\", \"color\": \"gold\"}, {\"text\": \" from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Glass Chicken\", \"color\": \"gold\"}, {\"text\": \" and a \", \"color\": \"#90DBDB\"}, {\"text\": \"Gold Chicken\", \"color\": \"gold\"}, {\"text\": \". It is tier 4 and lays real diamonds.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.224081A5BE6EC1F8.quest_subtitle: "Diamonds from eggs"
+	quest.224081A5BE6EC1F8.title: "Diamond Chicken"
+	quest.22625CF4CD261FDF.quest_desc: [
+		"Catch a wild plain chicken with the Chicken &6Stick&r."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.22625CF4CD261FDF.quest_subtitle: "Lays Egg"
+	quest.22625CF4CD261FDF.title: "Vanilla Chicken"
+	quest.229655BACB09A57B.quest_desc: [
+		"Put a tier 9 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 9. Craft 4 souls with 1 tier 8 seed and 4 nether stars."
+		""
+		"[\"\", {\"text\": \"Tier 9 chickens need these seeds to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.229655BACB09A57B.quest_subtitle: "Food for tier 9 chickens"
+	quest.229655BACB09A57B.title: "Chicken Seeds Tier 9"
+	quest.22D3DE4508BC40AF.quest_desc: [
+		"Craft a simulation chamber from lapis, glass panes, obsidian, a redstone comparator and an ender pearl. It runs on power and uses a data model and prediction matrices to simulate fights."
+		""
+		"[\"\", {\"text\": \"Each run produces a prediction.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.22D3DE4508BC40AF.quest_subtitle: "Simulated fights"
+	quest.22D3DE4508BC40AF.title: "Simulation"
+	quest.2330AFD840934138.quest_desc: [
+		"Craft 16 Energy Pipes from electrum and 16 Item Pipes from nickel and planks."
+		""
+		"[\"\", {\"text\": \"Energy pipes carry power between machines, item pipes carry items. With both, your machines can feed each other without your help.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2330AFD840934138.quest_subtitle: "Connecting machines"
+	quest.2330AFD840934138.title: "Pipes"
+	quest.2372280F187DB431.quest_desc: [
+		"Tame a horse. Get on it again and again until it shows hearts. Any breed counts."
+		""
+		"[\"\", {\"text\": \"If no horses show up on your islands, the Island Market sells a horse spawn egg.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2372280F187DB431.quest_subtitle: "A friend to ride"
+	quest.2372280F187DB431.title: "A Horse"
+	quest.23B880B44B3E6A6C.quest_desc: [
+		"Craft a basic tier installer."
+		""
+		"[\"\", {\"text\": \"Use it on a Mekanism machine to raise its tier. A higher tier works on more items at the same time. The next tiers need advanced, elite and ultimate circuits.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.23B880B44B3E6A6C.title: "Tier Installer"
+	quest.2487F49F1F980695.quest_desc: [
+		"Craft an enrichment chamber from a steel casing, a basic circuit, iron and infused alloy."
+		""
+		"[\"\", {\"text\": \"It turns ores and raw ores into more dust than smelting would give you. It also makes a few useful materials.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2487F49F1F980695.quest_subtitle: "More dust from ores"
+	quest.2487F49F1F980695.title: "Enrichment Chamber"
+	quest.24C3E987AA403FA3.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Nickel Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.24C3E987AA403FA3.quest_subtitle: "Lays Invar Ingot"
+	quest.24C3E987AA403FA3.title: "Invar Chicken"
+	quest.259431FD5329A435.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Quartz Chicken&r and a &6Light Blue Chicken&r. The breeder needs tier 5 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.259431FD5329A435.quest_subtitle: "Lays Certus Quartz Crystal"
+	quest.259431FD5329A435.title: "Certus Quartz Chicken"
+	quest.25DCFBFF9DA0A125.quest_desc: [
+		"Deliver 4096 eggs. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"Plain chickens lay eggs. Put many of them in roosts with seeds, as you learned in chapter 2, and let hoppers collect everything underneath.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.25DCFBFF9DA0A125.quest_subtitle: "The first big delivery"
+	quest.25DCFBFF9DA0A125.title: "Egg Mountain"
+	quest.261F027ED342FEE3.quest_desc: [
+		"Craft a solar panel from lapis, polished stone and a resonating crystal."
+		""
+		"[\"\", {\"text\": \"Solar panels give grid power during the day. Polished stone comes from chiseled stone bricks. Grid power is shared through the whole grid, not sent by cables.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.261F027ED342FEE3.title: "Solar Panel"
+	quest.268E39911F880526.quest_desc: [
+		"Deliver 64 adamant ingots. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"Smelt adamant dust in a blast furnace, or break adamant blocks back into ingots on the crafting table. Set up a steady supply before you start.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.268E39911F880526.title: "Adamant"
+	quest.26ED54D2A356942C.quest_desc: [
+		"Deliver 16 nether stars. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Nether Star Chicken\", \"color\": \"gold\"}, {\"text\": \" lays them in a roost fed with tier 7 seeds or better. An Oritech particle collision recipe can also make them from netherite and an overcharged crystal.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.26ED54D2A356942C.title: "Star Gift"
+	quest.26FBF727F52C0A38.quest_desc: [
+		"Craft a crusher."
+		""
+		"[\"\", {\"text\": \"The crusher grinds ingots back into dust and is a step in the bigger ore chain. Look up its recipe in JEI. It is also handy for turning spare ingots into dust for other recipes.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.26FBF727F52C0A38.title: "Crusher"
+	quest.27016F6E5F172D03.quest_desc: [
+		"Pay one gold coin for 8 raw replica."
+		""
+		"[\"\", {\"text\": \"Replica ore does not exist on the islands. Smelt the raw replica into replica ingots for the Replication machines in the Applied Energistics chapter. Buy more when you expand your matter network.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.27016F6E5F172D03.quest_subtitle: "Price: 1 Gold Coin"
+	quest.27016F6E5F172D03.title: "Replica Ore"
+	quest.277F9A21D6A73180.quest_desc: [
+		"Collect 8 blaze rods and 16 soul sand. Tip: a nether prediction crafted with a bone gives a blaze rod, and with sand it gives soul sand. The soul sand chicken also lays soul sand."
+		""
+		"[\"\", {\"text\": \"Pick one pair of fire and soul wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.277F9A21D6A73180.title: "Fire and Soul"
+	quest.27BF14DEB5A54291.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Cyan Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.27BF14DEB5A54291.quest_subtitle: "Lays Lead Ingot"
+	quest.27BF14DEB5A54291.title: "Lead Chicken"
+	quest.280E3EE0F5A09D4C.quest_desc: [
+		"Breed a &6Coal Chicken&r from a &6Flint Chicken&r and any wood chicken, for example your &6Oak Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 2 and lays coal. \", \"color\": \"#90DBDB\"}, {\"text\": \"Coal\", \"color\": \"gold\"}, {\"text\": \" feeds your furnaces and, later, your first Powah generator.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.280E3EE0F5A09D4C.title: "Coal Chicken"
+	quest.284433F97D7D98AE.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Copper Chicken&r and a &6Tin Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.284433F97D7D98AE.quest_subtitle: "Lays Bronze Ingot"
+	quest.284433F97D7D98AE.title: "Bronze Chicken"
+	quest.28520FB719A9CA19.quest_desc: [
+		"Pay 2 gold coins for fire and soul wings, the same 3 choices as in quest 9.12."
+		""
+		"[\"\", {\"text\": \"A pair with a fiery look. They do not burn anything and fly like every other pair; they are only for looks.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.28520FB719A9CA19.quest_subtitle: "Price: 2 Gold Coins"
+	quest.28520FB719A9CA19.title: "Wings: Fire and Soul"
+	quest.28AB8743AB1C3742.quest_desc: [
+		"Pay one gold coin for 8 fluorite gems."
+		""
+		"[\"\", {\"text\": \"Fluorite\", \"color\": \"gold\"}, {\"text\": \" is a Mekanism material that only comes from ore. You need it for the fuel of the fission reactor, so buy it once your reactor plans get serious.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.28AB8743AB1C3742.quest_subtitle: "Price: 1 Gold Coin"
+	quest.28AB8743AB1C3742.title: "Fluorite"
+	quest.28C566E333E9CAA2.quest_desc: [
+		"Collect 64 glowstone dust. Your glowstone chicken lays it, so a few roosts make this quick."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of light wings. They suit night flights over your islands.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.28C566E333E9CAA2.title: "Wings of Light"
+	quest.292C95077C499CED.quest_desc: [
+		"Pay one silver coin and the sky clears up right away. Rain and thunder stop at once."
+		""
+		"[\"\", {\"text\": \"Useful when the weather spoils a screenshot, a build or a quiet flight between the islands. You can buy clear skies as often as you need them.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.292C95077C499CED.quest_subtitle: "Price: 1 Silver Coin"
+	quest.292C95077C499CED.title: "Fair Weather"
+	quest.29627FFF92682C24.quest_desc: [
+		"Pay 3 gold coins for dragon wings, the same 16 colours as in quest 9.11."
+		""
+		"[\"\", {\"text\": \"Big, bold wings for a proud flyer. They fly exactly like every other pair. Wings cannot be crafted, so quests and this stall are the only sources.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.29627FFF92682C24.quest_subtitle: "Price: 3 Gold Coins"
+	quest.29627FFF92682C24.title: "Wings: Dragon"
+	quest.2A15E7BAE37B601F.quest_desc: [
+		"Craft a &6Brown Chicken Egg&r from an egg and cocoa beans. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2A15E7BAE37B601F.quest_subtitle: "Lays Brown Dye"
+	quest.2A15E7BAE37B601F.title: "Brown Chicken"
+	quest.2A195EC5EFBFE3F6.quest_desc: [
+		"Pay 3 gold coins for the sculk feathered wings from quest 9.14."
+		""
+		"[\"\", {\"text\": \"Deep blue and a little eerie, like the sculk in ancient cities. All wings fly the same, so this is just about the look.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2A195EC5EFBFE3F6.quest_subtitle: "Price: 3 Gold Coins"
+	quest.2A195EC5EFBFE3F6.title: "Wings: Sculk"
+	quest.2BADC8244994855A.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Gold Chicken&r and a &6Lava Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2BADC8244994855A.quest_subtitle: "Lays Blaze Rod"
+	quest.2BADC8244994855A.title: "Blaze Rod Chicken"
+	quest.2BDC29861187648F.quest_desc: [
+		"Craft a replication terminal from glass panes, a diamond and replica ingots."
+		""
+		"[\"\", {\"text\": \"The terminal shows everything your network has learned and the matter that is stored. Here you choose what to build.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2BDC29861187648F.title: "Replication Terminal"
+	quest.2C24F23ADA181A77.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Flint Chicken&r and an &6Iron Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2C24F23ADA181A77.quest_subtitle: "Lays Aluminum Ingot"
+	quest.2C24F23ADA181A77.title: "Aluminium Chicken"
+	quest.2C3464C9B1594AE2.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Redstone Chicken&r and a &6Black Quartz Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2C3464C9B1594AE2.quest_subtitle: "Lays Restonia Crystal"
+	quest.2C3464C9B1594AE2.title: "Restonia Crystal Chicken"
+	quest.2C3D6B597174D7CB.quest_desc: [
+		"Craft a heat generator from copper, iron, osmium, planks and a furnace."
+		""
+		"[\"\", {\"text\": \"It burns fuel or uses the heat of lava next to it. A simple first power source for your Mekanism machines.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2C3D6B597174D7CB.title: "Heat Generator"
+	quest.2C961E7B62C5B880.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Yellow Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2C961E7B62C5B880.quest_subtitle: "Lays Gold Ingot"
+	quest.2C961E7B62C5B880.title: "Gold Chicken"
+	quest.2CA9706BEB6E652C.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Red Chicken&r and a &6Pink Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2CA9706BEB6E652C.quest_subtitle: "Lays Beetroot"
+	quest.2CA9706BEB6E652C.title: "Beetroot Chicken"
+	quest.2D3E8269736B4E20.quest_desc: [
+		"Craft a memory chip from replica ingots, gold and redstone."
+		""
+		"[\"\", {\"text\": \"Memory chips store what the identification chamber has learned. Look up in JEI where they go in your matter network. More chips mean room for more learned items.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2D3E8269736B4E20.title: "Memory Chip"
+	quest.2DD1E75622649C45.quest_desc: [
+		"Craft horseshoes for your horse."
+		""
+		"[\"\", {\"text\": \"Icy's Better Horses adds gear for horses. Horseshoes soften hard landings and let your horse walk safely over snow and frost. Equip it on the horse like any other gear.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2DD1E75622649C45.title: "Horseshoes"
+	quest.2DEDEAA05550F090.quest_desc: [
+		"Craft 16 matter network pipes from replica ingots, glass panes and redstone."
+		""
+		"[\"\", {\"text\": \"The pipes carry matter between the Replication machines, a bit like cables in your ME network, but only for matter.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2DEDEAA05550F090.title: "Matter Pipes"
+	quest.2EA454B8C7ACD4D0.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Silver Chicken&r and a &6Gold Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2EA454B8C7ACD4D0.quest_subtitle: "Lays Electrum Ingot"
+	quest.2EA454B8C7ACD4D0.title: "Electrum Chicken"
+	quest.2EF7020C5FEE26CA.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6String Chicken&r and a &6Brown Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2EF7020C5FEE26CA.quest_subtitle: "Lays Leather"
+	quest.2EF7020C5FEE26CA.title: "Leather Chicken"
+	quest.2F0B8F08B6D8EB2E.quest_desc: [
+		"Hand in one pair of feathered wings and one silver coin, and pick feathered wings in one of 16 colours."
+		""
+		"[\"\", {\"text\": \"Any feathered wings are accepted, whatever their colour. Good when you want a new colour without buying a whole new pair.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2F0B8F08B6D8EB2E.quest_subtitle: "Price: 1 Silver Coin and your old wings"
+	quest.2F0B8F08B6D8EB2E.title: "Recolor: Feathers"
+	quest.2F51896A69B46715.quest_desc: [
+		"Visit a dark forest biome. The quest completes by itself as soon as you step into one."
+		""
+		"[\"\", {\"text\": \"Use your nature's compass to find it. Bring a light, it is dark under the trees. You get 4 bones.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2F51896A69B46715.title: "Dark Island"
+	quest.2F597F54FBFA98B5.quest_desc: [
+		"Craft a 1024k ME storage cell. It holds sixteen times as much as a 64k cell."
+		""
+		"[\"\", {\"text\": \"You need a 1024k storage component plus an item cell housing, or the component with a diamond, fluix dust and quartz glass.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2F597F54FBFA98B5.title: "Huge Cells"
+	quest.2F658A367A943F32.quest_desc: [
+		"Pay 3 gold coins and choose one of the four presses for the inscriber: silicon, logic, calculation or engineering."
+		""
+		"[\"\", {\"text\": \"The inscriber can copy a press, so you need each one only once. Buy the one you are missing.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2F658A367A943F32.quest_subtitle: "Price: 3 Gold Coins"
+	quest.2F658A367A943F32.title: "AE2 Press"
+	quest.2FCBF4CDCD5C2075.quest_desc: [
+		"Craft a parallel processor Mk I from copper, a diamond, nether quartz and redstone. As the name says, it lets your ore setup work faster."
+		""
+		"[\"\", {\"text\": \"A good upgrade once your ore data is running.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2FCBF4CDCD5C2075.title: "Faster"
+	quest.2FCDE4B68BD9A124.quest_desc: [
+		"Make 4 magical wood: a bookshelf and lapis in the enchanter."
+		""
+		"[\"\", {\"text\": \"Magical wood is a pretty building block and a part of the builder's wand. It needs power while it works.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.2FCDE4B68BD9A124.title: "Magical Wood"
+	quest.3012A7AC78ACF956.quest_desc: [
+		"Put a tier 2 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 2. Craft the soul with 2 tier 1 seeds. With 8 tier 1 seeds, one soul makes 4."
+		""
+		"[\"\", {\"text\": \"Tier 2 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3012A7AC78ACF956.quest_subtitle: "Food for tier 2 chickens"
+	quest.3012A7AC78ACF956.title: "Chicken Seeds Tier 2"
+	quest.305858F723295C9D.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Brown Chicken&r and a &6Glowstone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.305858F723295C9D.quest_subtitle: "Lays Nether Wart"
+	quest.305858F723295C9D.title: "Nether Wart Chicken"
+	quest.3058E743C04A29AE.quest_desc: [
+		"Craft 4 angel blocks from gold, a feather and obsidian."
+		""
+		"[\"\", {\"text\": \"You can place an angel block in mid-air, with nothing below it. Perfect for starting a bridge or a new island. Break it and it drops straight into your inventory.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3058E743C04A29AE.quest_subtitle: "Building in the sky"
+	quest.3058E743C04A29AE.title: "Angel Block"
+	quest.30CC73F48793851C.quest_desc: [
+		"Craft an ME drive and a 1k item storage cell. The drive holds storage cells, and the cells hold your items inside the network instead of in chests."
+		""
+		"[\"\", {\"text\": \"As a reward you get a second 1k cell to fill.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.30CC73F48793851C.quest_subtitle: "Digital storage"
+	quest.30CC73F48793851C.title: "Storage"
+	quest.30EC83F68103C798.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Orange Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.30EC83F68103C798.quest_subtitle: "Lays Carrot"
+	quest.30EC83F68103C798.title: "Carrot Chicken"
+	quest.3127B6A817C71B1C.quest_desc: [
+		"Breed a honey chicken and collect 12 honeycomb. Its parents are the sugar chicken and the lava chicken, and it lays honeycomb."
+		""
+		"[\"\", {\"text\": \"Your reward is a pair of honey membrane wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3127B6A817C71B1C.title: "Honey Chicken"
+	quest.312B51B5E77D0BCC.quest_desc: [
+		"Craft a fluid transfer node."
+		""
+		"[\"\", {\"text\": \"Like the item node, but for fluids. It pulls fluid from a tank and sends it through the pipes. It works with tanks, drums and machines.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.312B51B5E77D0BCC.title: "Fluid Node"
+	quest.31C3C8564A8B06EE.quest_desc: [
+		"&6Ring&r 3: the shoulder. It completes by itself as soon as the three deliveries are in: predictions, diamonds and golden essence."
+		""
+		"[\"\", {\"text\": \"You get 48 yellow and 32 orange shell blocks, and one crystal coin. Right-click the straw of your nest with them.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.31C3C8564A8B06EE.quest_subtitle: "Ring three"
+	quest.31C3C8564A8B06EE.title: "Ring 3: Shoulder"
+	quest.31CB24EFBDE28A25.quest_desc: ["Finish all 54 chicken quests of this tree. Then you can pick a pair of wings."]
+	quest.31CB24EFBDE28A25.quest_subtitle: "The top of the tree"
+	quest.31CB24EFBDE28A25.title: "Every Intermediate Chicken"
+	quest.31FAA25F1C94DE8D.quest_desc: [
+		"Craft a redstone writer."
+		""
+		"[\"\", {\"text\": \"It sends a redstone signal when a rule is true. Turn machines on or off depending on what the network reads. Use it to start a machine only when a chest is nearly empty.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.31FAA25F1C94DE8D.title: "Redstone Writer"
+	quest.320B771B7F8450C1.quest_desc: [
+		"&6Lava power!&r"
+		""
+		"Craft a Starter Magmator from a bucket, a tiny basic capacitor, a dielectric casing and dielectric paste."
+		""
+		"[\"\", {\"text\": \"Lava Chicken\", \"color\": \"gold\"}, {\"text\": \", collector and lava eggs feed it lava: power without refuelling.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.320B771B7F8450C1.quest_subtitle: "Power without refuelling"
+	quest.320B771B7F8450C1.title: "Lava Power"
+	quest.3225B0BDDEF20134.quest_desc: [
+		"Craft a mob slaughter factory."
+		""
+		"[\"\", {\"text\": \"It turns mobs into meat and pink slime. Pink slime is the fluid you need for the advanced machine frame. Mobs from your mob farm are a good source.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3225B0BDDEF20134.title: "Mob Slaughter Factory"
+	quest.3247F1E87272485A.quest_desc: [
+		"Craft an enchantment sorter."
+		""
+		"[\"\", {\"text\": \"It sorts enchanted books from plain ones, so your extractor setup can run on its own. Put it between the extractor and your storage.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3247F1E87272485A.title: "Enchantment Sorter"
+	quest.32A5A5F9F753F910.quest_desc: [
+		"Craft an enchantment factory."
+		""
+		"[\"\", {\"text\": \"It enchants books and items with liquid experience instead of levels. Liquid experience comes from your mob crusher. More essence gives higher enchantment levels.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.32A5A5F9F753F910.title: "Enchantment Factory"
+	quest.32AC8AA258AB95DF.quest_desc: [
+		"Craft 2 entangled blocks from a chest, ender pearls and obsidian."
+		""
+		"[\"\", {\"text\": \"Bind an entangled block to a chest with the Entangled Binder. Items you put into the block land in that chest, even on another island within range.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.32AC8AA258AB95DF.quest_subtitle: "One chest, two islands"
+	quest.32AC8AA258AB95DF.title: "Entangled Chests"
+	quest.32DC283D81841AB3.quest_desc: [
+		"Deliver 64 nitro crystals. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"Nitro crystals are made in the Powah energizing orb from a nether star, a redstone block and a blazing crystal block. A nitro crystal block also crafts back into crystals.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.32DC283D81841AB3.title: "Nitro"
+	quest.339C4881455220D4.quest_desc: [
+		"Breed a &6Lead Chicken&r from an &6Iron Chicken&r and a &6Cyan Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 3 and lays lead ingots. You need lead later for the casing of the fission reactor in the Mekanism workshop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.339C4881455220D4.title: "Lead Chicken"
+	quest.33AD457367BEC7E7.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sand Chicken&r and a &6White Chicken&r. The breeder needs tier 4 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.33AD457367BEC7E7.quest_subtitle: "Lays End Stone"
+	quest.33AD457367BEC7E7.title: "Endstone Chicken"
+	quest.33B8CC70266F8E40.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6String Chicken&r and a &6White Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.33B8CC70266F8E40.quest_subtitle: "Lays White Wool"
+	quest.33B8CC70266F8E40.title: "Wool Chicken"
+	quest.341C8F1B16A92139.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Slime Chicken&r and a &6Sugar Chicken&r. The breeder needs tier 5 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.341C8F1B16A92139.quest_subtitle: "Lays Bio Fuel"
+	quest.341C8F1B16A92139.title: "Bio Fuel Chicken"
+	quest.3440F6612A01C80B.quest_desc: [
+		"Have a sea necklace. It is crafted from a sea crystal and an iron ingot. The mermaid quest in Island Hopping shows how to get one."
+		""
+		"[\"\", {\"text\": \"Your reward is a pair of sea foam feathered wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3440F6612A01C80B.title: "Sea Foam"
+	quest.348DC5328C050E79.quest_desc: [
+		"Make 8 Magnetic Coils from copper, nickel and steel in an assembling machine: the Oritech &6Assembler&r or the Energized Power Assembling Machine."
+		""
+		"[\"\", {\"text\": \"Nickel comes from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Nickel Chicken\", \"color\": \"gold\"}, {\"text\": \", steel from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Steel Chicken\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.348DC5328C050E79.title: "Coils"
+	quest.34977FAFBEF3DE6D.quest_desc: [
+		"Craft a machine frame, a placer block and a fertilizer block. The machine frame is made from nickel ingots and iron bars."
+		""
+		"[\"\", {\"text\": \"Placed on the frame, the machines plant and tend your crops on their own, so the harvest grows without you.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.34977FAFBEF3DE6D.quest_subtitle: "Farms that tend themselves"
+	quest.34977FAFBEF3DE6D.title: "Frame Farm"
+	quest.34CAC395E9A62588.quest_desc: [
+		"Craft an ME extended pattern provider and an ME extended drive. Both are made in the crystal assembler and need a capacity card and a concurrent processor."
+		""
+		"[\"\", {\"text\": \"They hold more patterns and more storage cells than the normal versions.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.34CAC395E9A62588.title: "Extended AE"
+	quest.35074A50C9B5A415.quest_desc: [
+		"Deliver 16 processing units and 16 superconductors. Both are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"Make them in an assembler. Processing units need carbon fibre, redstone dust, electrum and plastic. Superconductors need electrum, a dubious container, energite and a flux gate.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.35074A50C9B5A415.title: "Machine Heart"
+	quest.350B5F9C45B65AC9.quest_desc: [
+		"Visit a desert and a stony shore biome. Each part completes by itself as soon as you step into it."
+		""
+		"[\"\", {\"text\": \"Use your nature's compass to find both. You get 8 sand as a reward.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.350B5F9C45B65AC9.title: "Sand and Stone"
+	quest.351BB1BB9488FFBD.quest_desc: [
+		"Craft a metallurgic infuser from a furnace, osmium, iron and redstone."
+		""
+		"[\"\", {\"text\": \"The infuser fuses an ingot with an infusion material like redstone or coal. Almost every Mekanism part starts here. Give it power from any of your generators; it works with Powah power too.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.351BB1BB9488FFBD.title: "Metallurgic Infuser"
+	quest.35EC8EF529E957F4.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sugar Chicken&r and a &6White Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.35EC8EF529E957F4.quest_subtitle: "Lays Paper"
+	quest.35EC8EF529E957F4.title: "Paper Chicken"
+	quest.361E6143E6CF6021.quest_desc: [
+		"Craft a speed addon of tier 2 from Oritech Things."
+		""
+		"[\"\", {\"text\": \"Addons sit next to an Oritech machine and change how it works. This one makes the machine faster. Higher tiers follow the same idea.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.361E6143E6CF6021.title: "Speed Addon II"
+	quest.36715F13EF0D660D.quest_desc: [
+		"Craft a stone drum from cobblestone, a slab and a bowl."
+		""
+		"[\"\", {\"text\": \"A drum is a simple fluid tank. It keeps its fluid when you pick it up. Iron and bigger drums hold more fluid.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.36715F13EF0D660D.title: "Stone Drum"
+	quest.3680908D1B1EC2DD.quest_desc: [
+		"&6Wood forever!&r"
+		""
+		"Craft a &6Tree Cutter&r from electrum, plating, an iron axe and a motor."
+		""
+		"[\"\", {\"text\": \"Tree cutter plus pipes: wood without lifting a finger. \", \"color\": \"#90DBDB\"}, {\"text\": \"Motor\", \"color\": \"gold\"}, {\"text\": \" and plating come from the quests before.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3680908D1B1EC2DD.quest_subtitle: "Wood forever"
+	quest.3680908D1B1EC2DD.title: "Wood Forever"
+	quest.37014D9D58E11F2C.quest_desc: [
+		"&6Ores without mining!&r"
+		""
+		"Gold chicken, pulverizer and furnace: collect 256 gold ingots made by that chain."
+		""
+		"[\"\", {\"text\": \"Put the gold through the pulverizer, smelt the dust in your powered furnace, and enjoy the extra.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.37014D9D58E11F2C.quest_subtitle: "Ores without mining"
+	quest.37014D9D58E11F2C.title: "Ores Without Mining"
+	quest.374114E887CF6C1F.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Spruce Chicken&r and a &6Red Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.374114E887CF6C1F.quest_subtitle: "Lays Sweet Berries"
+	quest.374114E887CF6C1F.title: "Sweet Berries Chicken"
+	quest.381CD011B8E1EAE0.quest_desc: [
+		"Get a spirit compass. It points to your grave if you ever die."
+		""
+		"[\"\", {\"text\": \"Your items wait there for you, so you can collect them again. Keep the compass in your backpack or inventory, just in case.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.381CD011B8E1EAE0.title: "Just in Case"
+	quest.38655F50FFFA8D05.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Quartz Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.38655F50FFFA8D05.quest_subtitle: "Lays Osmium Ingot"
+	quest.38655F50FFFA8D05.title: "Osmium Chicken"
+	quest.3878D40431DDE6F9.quest_desc: [
+		"Collect 2 nether stars. Defeat the Wither, or let your nether star chicken lay them."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of star wings. They are the last wings in this chapter.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3878D40431DDE6F9.title: "Star Wings"
+	quest.387E6369ED5AA03D.quest_desc: [
+		"Craft a &6Breeder&r from a roost, a &6Vanilla Chicken&r and the Chicken &6Stick&r."
+		""
+		"[\"\", {\"text\": \"A breeder is a block where two parent chickens and chicken seeds make a new kind of chicken. Most chickens in this pack come from here.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.387E6369ED5AA03D.quest_subtitle: "Make new chickens"
+	quest.387E6369ED5AA03D.title: "Breeder"
+	quest.38CD3AA6BE01393D.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Nether Wart Chicken&r and an &6Oak Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.38CD3AA6BE01393D.quest_subtitle: "Lays Crimson Stem"
+	quest.38CD3AA6BE01393D.title: "Crimson Chicken"
+	quest.38D3EC1AED920271.quest_desc: [
+		"Pay one silver coin and choose 16 dye of a single colour. There are 16 colours to pick from."
+		""
+		"[\"\", {\"text\": \"Handy for wool, glass, beds and anything else you want to colour. Buy it again whenever your stock runs low.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.38D3EC1AED920271.quest_subtitle: "Price: 1 Silver Coin"
+	quest.38D3EC1AED920271.title: "Colors"
+	quest.394FB8949D6B99A2.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Endstone Chicken&r and a &6Purple Chicken&r. The breeder needs tier 4 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.394FB8949D6B99A2.quest_subtitle: "Lays Chorus Fruit"
+	quest.394FB8949D6B99A2.title: "Chorus Fruit Chicken"
+	quest.3983A56610D036B7.quest_desc: [
+		"Collect 16 generalized overworld predictions. They come out of your simulation chamber when you run it with a data model of an overworld mob."
+		""
+		"[\"\", {\"text\": \"Predictions are the raw material for your loot and for a few handy recipes.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3983A56610D036B7.title: "Predictions"
+	quest.398B4F57B18EDFC3.quest_desc: [
+		"Craft an energy transfer node."
+		""
+		"[\"\", {\"text\": \"It moves power through transfer pipes, so one pipe network can carry items, fluids and power. Use it to bring power to machines far away on your island.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.398B4F57B18EDFC3.title: "Energy Node"
+	quest.39CA5B689B9F4C8C.quest_desc: [
+		"Pay 2 gold coins for the gem membrane wings from quest 9.16."
+		""
+		"[\"\", {\"text\": \"A sparkling pair for anyone who loves shiny things. Like all wings, they are cosmetic only and fly the same as every other pair.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.39CA5B689B9F4C8C.quest_subtitle: "Price: 2 Gold Coins"
+	quest.39CA5B689B9F4C8C.title: "Wings: Gems"
+	quest.39D49C87D429DDF8.quest_desc: [
+		"Pay 5 silver coins for butterfly wings, the same 7 choices as in quest 9.8."
+		""
+		"[\"\", {\"text\": \"Light and colourful, they suit a garden island. Wings are cosmetic only: every pair flies the same, so pick your favourite pattern.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.39D49C87D429DDF8.quest_subtitle: "Price: 5 Silver Coins"
+	quest.39D49C87D429DDF8.title: "Wings: Butterfly"
+	quest.3A0357A4C1AD69E6.quest_desc: [
+		"Craft a culinary generator."
+		""
+		"[\"\", {\"text\": \"It turns food into power. Better food gives more power, so your kitchen can run your machines. Cooked food from your kitchen works better than raw food.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3A0357A4C1AD69E6.title: "Culinary Generator"
+	quest.3A841E130CD51CF7.quest_desc: [
+		"Craft a crafting interface from Integrated Crafting."
+		""
+		"[\"\", {\"text\": \"It adds autocrafting to the logic network. You already have autocrafting in your ME network, so this one is just for the curious. Have a look in JEI if you want to try it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3A841E130CD51CF7.title: "Crafting Interface"
+	quest.3A85B19028AF5980.quest_desc: [
+		"Bring a souvenir from three islands: an allium from the flower island, a dark oak sapling from the dark island and a cactus from the desert."
+		""
+		"[\"\", {\"text\": \"The islands are in the chapter Island Hopping. You keep the souvenirs and pick a pair of nature wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3A85B19028AF5980.title: "Nature's Wings"
+	quest.3AB7FA5AFB061E51.quest_desc: [
+		"Craft 8 basic mechanical pipes."
+		""
+		"[\"\", {\"text\": \"Pipes move fluids such as water or lava between tanks and machines. The thermal evaporation tower and the reactors later need a lot of fluid, so pipes come in handy.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3AB7FA5AFB061E51.title: "Mechanical Pipe"
+	quest.3B4B2BC389582E15.quest_desc: [
+		"Craft a wind generator."
+		""
+		"[\"\", {\"text\": \"It makes more power the higher it stands, and your islands are high up already. Several of them keep your machines running day and night. Put it on the highest point of your island.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3B4B2BC389582E15.quest_subtitle: "Power from the sky"
+	quest.3B4B2BC389582E15.title: "Wind Generator"
+	quest.3B5D119FA3837095.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Stone Chicken&r and a &6Yellow Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3B5D119FA3837095.quest_subtitle: "Lays Sand"
+	quest.3B5D119FA3837095.title: "Sand Chicken"
+	quest.3B5DA27A2F5FE4E2.quest_desc: [
+		"Deliver 16 singularities. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"A singularity is made in the AE2 matter condenser, which crushes huge amounts of unwanted items into one. Send all your spare cobblestone and junk there.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3B5DA27A2F5FE4E2.title: "Singularity"
+	quest.3BB36F4E4B001686.quest_desc: [
+		"Put a tier 8 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 8. Craft 4 souls with 4 tier 7 seeds and a block of diamond."
+		""
+		"[\"\", {\"text\": \"Tier 8 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3BB36F4E4B001686.quest_subtitle: "Food for tier 8 chickens"
+	quest.3BB36F4E4B001686.title: "Chicken Seeds Tier 8"
+	quest.3BC1BF7E4C9DAA74.quest_desc: [
+		"Craft a dissolution chamber."
+		""
+		"[\"\", {\"text\": \"It combines items and a fluid into new things. Better machine frames are made in it. It needs plastic, a pity frame, gold, a diamond gear, a chest and a bucket.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3BC1BF7E4C9DAA74.title: "Dissolution Chamber"
+	quest.3C2AD3780747316D.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Clay Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3C2AD3780747316D.quest_subtitle: "Lays Slimeball"
+	quest.3C2AD3780747316D.title: "Slime Chicken"
+	quest.3C733B4AD2EEE365.quest_desc: [
+		"Craft a &6Roost&r from planks and a composter."
+		""
+		"[\"\", {\"text\": \"A roost is a small home block: put a chicken inside and it lays its resource there again and again, while you do other things. The reward is a second roost.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3C733B4AD2EEE365.quest_subtitle: "A home for chickens"
+	quest.3C733B4AD2EEE365.title: "Roost"
+	quest.3C79AAEE92DE1859.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Lapis Chicken&r and any wood chicken, for example an &6Oak Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3C79AAEE92DE1859.quest_subtitle: "Lays Snowball"
+	quest.3C79AAEE92DE1859.title: "Snow Chicken"
+	quest.3C83D22EA89D71C0.quest_desc: [
+		"Craft a nether star chicken from a netherite chicken, a tier 7 chicken soul and a nether star. It is a tier 7 chicken that lays nether stars."
+		""
+		"[\"\", {\"text\": \"Feed it tier 7 seeds or better to keep it laying.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3C83D22EA89D71C0.quest_subtitle: "The rarest chicken"
+	quest.3C83D22EA89D71C0.title: "Nether Star Chicken"
+	quest.3D44FC952F5FA7E9.quest_desc: [
+		"Craft an enchantment extractor."
+		""
+		"[\"\", {\"text\": \"It takes enchantments off items and puts them on books. Old tools become useful enchanted books. It needs power and plain books.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3D44FC952F5FA7E9.quest_subtitle: "Enchanting without luck"
+	quest.3D44FC952F5FA7E9.title: "Enchantment Extractor"
+	quest.3D9AED7CAD6F84D0.quest_desc: [
+		"First breed a &6Silver Chicken&r from an &6Iron Chicken&r and a &6Bone Chicken&r. It is tier 3 and lays silver ingots."
+		""
+		"[\"\", {\"text\": \"Then breed an \", \"color\": \"#90DBDB\"}, {\"text\": \"Electrum Chicken\", \"color\": \"gold\"}, {\"text\": \" from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Silver Chicken\", \"color\": \"gold\"}, {\"text\": \" and a \", \"color\": \"#90DBDB\"}, {\"text\": \"Gold Chicken\", \"color\": \"gold\"}, {\"text\": \". It is tier 4 and lays electrum ingots for Oritech.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3D9AED7CAD6F84D0.title: "Electrum Chicken"
+	quest.3DC1DA616BA433EE.quest_desc: [
+		"Craft a &6Red Chicken Egg&r from an egg and red dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3DC1DA616BA433EE.quest_subtitle: "Lays Red Dye"
+	quest.3DC1DA616BA433EE.title: "Red Chicken"
+	quest.3DD5B1D72D8135C9.quest_desc: [
+		"Pay 3 silver coins for 4 phantom membranes. Wings no longer need them, but a few recipes still do."
+		""
+		"[\"\", {\"text\": \"You need them for the neon filter of decorative lamps, the Oritech gravity augment, the phantom trophy and potions of slow falling. Phantoms rarely show up on their own.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3DD5B1D72D8135C9.quest_subtitle: "Price: 3 Silver Coins"
+	quest.3DD5B1D72D8135C9.title: "Membranes"
+	quest.3E071968D549433D.quest_desc: [
+		"Craft a QED."
+		""
+		"[\"\", {\"text\": \"The QED is a crafting machine for the strongest Excessive Utilities items. It needs ender-infused obsidian and a computational matrix. It is the last big machine of this workshop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3E071968D549433D.title: "QED"
+	quest.3E1F5D49D72949B4.quest_desc: [
+		"Breed a &6Nickel Chicken&r from a &6Bone Chicken&r and a &6Green Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 2 and lays nickel ingots. Oritech uses nickel for coils, motors, item pipes and the pulverizer, so this chicken pays off later.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3E1F5D49D72949B4.title: "Nickel Chicken"
+	quest.3E2839E88A44F4F8.quest_desc: [
+		"Craft a Starter &6Energy Cell&r from iron ingots, a tiny basic capacitor and a dielectric casing."
+		""
+		"[\"\", {\"text\": \"An energy cell is a battery. It stores power, so your machines can keep running when the generator takes a break.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3E2839E88A44F4F8.title: "Battery"
+	quest.3EA1D60D416346FD.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Quartz Chicken&r and a &6Yellow Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3EA1D60D416346FD.quest_subtitle: "Lays Glowstone Dust"
+	quest.3EA1D60D416346FD.title: "Glowstone Chicken"
+	quest.3EBE14C02B67413A.quest_desc: [
+		"Visit a flower forest biome. The quest completes by itself as soon as you step into one."
+		""
+		"[\"\", {\"text\": \"Use your nature's compass to find it. You get 4 bone meal as a reward.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3EBE14C02B67413A.title: "Flower Island"
+	quest.3ECA82749B9EC3C2.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Light Gray Chicken&r. The breeder needs tier 4 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3ECA82749B9EC3C2.quest_subtitle: "Lays Chrome Ingot"
+	quest.3ECA82749B9EC3C2.title: "Chrome Chicken"
+	quest.3ECE1B46FF619E19.quest_desc: [
+		"Craft 32 oak roof pieces and 4 resizeable oak windows. Roofs are made from oak logs and sticks, windows from a window base and an oak log."
+		""
+		"[\"\", {\"text\": \"Give your island home a proper roof. You get 16 oak logs.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3ECE1B46FF619E19.quest_subtitle: "Make it a home"
+	quest.3ECE1B46FF619E19.title: "A Roof Over Your Head"
+	quest.3F2CA95407E7F145.quest_desc: [
+		"Put a tier 6 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 6. Craft 3 souls with 6 tier 5 seeds."
+		""
+		"[\"\", {\"text\": \"Tier 6 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3F2CA95407E7F145.quest_subtitle: "Food for tier 6 chickens"
+	quest.3F2CA95407E7F145.title: "Chicken Seeds Tier 6"
+	quest.3F8D93C4F602254A.quest_desc: [
+		"Get an &6Oak Chicken&r. It lives wild in forests and flower forests, or you can breed one from a &6Brown Chicken&r and a &6Green Chicken&r."
+		""
+		"[\"\", {\"text\": \"In a roost it lays \", \"color\": \"#90DBDB\"}, {\"text\": \"Wood Essence\", \"color\": \"gold\"}, {\"text\": \". 3 wood essences make 6 oak logs.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3F8D93C4F602254A.title: "Wood Chicken"
+	quest.3F9B541E8E59ADDB.quest_desc: [
+		"Craft 4 resonating redstone crystals from redstone and ender shards."
+		""
+		"[\"\", {\"text\": \"These crystals are a part of the solar panel and the resonator. Look up how to get ender shards in JEI. Ender shards are cut from ender pearls with a glass cutter.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3F9B541E8E59ADDB.title: "Resonating Crystal"
+	quest.3FC28EB23452B7FA.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Tin Chicken&r and a &6Glowstone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3FC28EB23452B7FA.quest_subtitle: "Lays Lumium Ingot"
+	quest.3FC28EB23452B7FA.title: "Lumium Chicken"
+	quest.3FCD0034D7A77480.quest_desc: [
+		"Craft a deep learner from redstone, glass panes, obsidian and a redstone repeater. This chapter is about Hostile Neural Networks: you collect data about mobs and later turn it into their drops."
+		""
+		"[\"\", {\"text\": \"The deep learner holds your data models.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3FCD0034D7A77480.quest_subtitle: "Learning from monsters"
+	quest.3FCD0034D7A77480.title: "Deep Learner"
+	quest.3FF04727EFD57740.quest_desc: [
+		"Craft 8 basic universal cables."
+		""
+		"[\"\", {\"text\": \"Universal cables carry power from your generators to your Mekanism machines. They also work with Powah and Oritech power. Cables connect on their own to every machine they touch.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.3FF04727EFD57740.title: "Universal Cable"
+	quest.409B775844D0DDA7.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Red Chicken&r and a &6Cobblestone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.409B775844D0DDA7.quest_subtitle: "Lays Netherrack"
+	quest.409B775844D0DDA7.title: "Netherrack Chicken"
+	quest.40D621A29BB0F25E.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Oak Chicken&r and a &6Brown Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.40D621A29BB0F25E.quest_subtitle: "Lays Wood Essence"
+	quest.40D621A29BB0F25E.title: "Spruce Chicken"
+	quest.413352F370B256C9.quest_desc: [
+		"Craft a lunar panel."
+		""
+		"[\"\", {\"text\": \"It is the night version of the solar panel. Put both on your roof and the grid has power all day long. The dust from the resonator is a part of it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.413352F370B256C9.title: "Lunar Panel"
+	quest.4154BDAF92F1DBA9.quest_desc: [
+		"Craft an upgrade rack and a power regulator Mk I. The rack uses a model framework, black stained glass, copper and obsidian. The regulator uses copper, a lightning rod and redstone."
+		""
+		"[\"\", {\"text\": \"These help you improve your ore setup.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4154BDAF92F1DBA9.title: "Upgrade Rack"
+	quest.41CB76EF993BDD7A.quest_desc: [
+		"Collect 4 echo shards. They come from ancient cities or the Island Market. The Oritech particle collision recipe makes them from ender pearls and amethyst."
+		""
+		"[\"\", {\"text\": \"Your reward is a pair of sculk feathered wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.41CB76EF993BDD7A.title: "Sculk"
+	quest.41D0D75C457CE447.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Oak Chicken&r and a &6Red Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.41D0D75C457CE447.quest_subtitle: "Lays Apple"
+	quest.41D0D75C457CE447.title: "Apple Chicken"
+	quest.41D925A1438ED9DD.quest_desc: [
+		"Breed a &6Redstone Chicken&r from a &6Red Chicken&r and a &6Sand Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 2 and lays redstone dust. Redstone goes into Powah capacitors and the collector pipes, so keep a roost of it running.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.41D925A1438ED9DD.title: "Redstone Chicken"
+	quest.422733878CD98352.quest_desc: [
+		"Craft a pity machine frame from logs, iron and a block of redstone."
+		""
+		"[\"\", {\"text\": \"This workshop is optional. Its machines farm, breed and enchant for you. The pity frame is the first and simplest frame.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.422733878CD98352.quest_subtitle: "Welcome to Industrial Foregoing"
+	quest.422733878CD98352.title: "Pity Frame"
+	quest.42BCE69533C6A103.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Emerald Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.42BCE69533C6A103.quest_subtitle: "Lays Bottle o' Enchanting"
+	quest.42BCE69533C6A103.title: "XP Chicken"
+	quest.4301AD3AF7459BAC.quest_desc: [
+		"&6The Giant Egg&r"
+		""
+		"Build a giant rainbow egg: 9 blocks wide, 13 blocks high, 242 shell blocks in seven colours. The shell blocks are the rewards for the four rings in this chapter. The deliveries are huge and only possible with automation."
+		""
+		"[\"\", {\"text\": \"Craft a Giant Egg Nest from 8 hay bales and an egg and place it on a free, flat spot of 11 by 11 blocks. It shows you where every block goes. Do the deliveries in any order. There is nothing to do here, just read and go on.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4301AD3AF7459BAC.quest_subtitle: "The end goal"
+	quest.4301AD3AF7459BAC.title: "The Giant Egg"
+	quest.4317A0C8D3377C51.quest_desc: [
+		"Make 8 Blazing Crystals."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Blaze Rod Chicken\", \"color\": \"gold\"}, {\"text\": \" helps here: breed it from a \", \"color\": \"#90DBDB\"}, {\"text\": \"Gold Chicken\", \"color\": \"gold\"}, {\"text\": \" and a \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava Chicken\", \"color\": \"gold\"}, {\"text\": \". The Powah manual shows how the crystal is made.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4317A0C8D3377C51.title: "Blazing Crystal"
+	quest.4355BE76C8C0B497.quest_desc: [
+		"Make a simple machine frame in the dissolution chamber."
+		""
+		"[\"\", {\"text\": \"The simple frame is the second frame tier. Many farming and mob machines need it. Put plastic and a pity frame into the dissolution chamber with the fluid shown in JEI.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4355BE76C8C0B497.title: "Simple Frame"
+	quest.43A884412FF5DD57.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6String Chicken&r and a &6Red Chicken&r. The breeder needs tier 2 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.43A884412FF5DD57.quest_subtitle: "Lays Spider Eye"
+	quest.43A884412FF5DD57.title: "Spider Eye Chicken"
+	quest.44BA6BB854C2658C.quest_desc: [
+		"Craft a steel casing from steel, osmium and glass."
+		""
+		"[\"\", {\"text\": \"The casing is the frame of most Mekanism machines. Steel from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Steel Chicken\", \"color\": \"gold\"}, {\"text\": \" counts, just like any other steel. You will need many of them, so keep your Steel and Osmium Chickens busy.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.44BA6BB854C2658C.title: "Steel Casing"
+	quest.44BC57BB0F3D1CBA.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Stone Chicken&r and a &6Gravel Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.44BC57BB0F3D1CBA.quest_subtitle: "Lays Stone Essence"
+	quest.44BC57BB0F3D1CBA.title: "Cobblestone Chicken"
+	quest.44DFA65364DCD21F.quest_desc: [
+		"Craft a basic energy cube."
+		""
+		"[\"\", {\"text\": \"The cube stores power. Put it between your generators and machines so nothing stops when the sun goes down. You can raise its tier later with a tier installer to store much more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.44DFA65364DCD21F.title: "Energy Cube"
+	quest.44FD2CA6EC7659FE.quest_desc: [
+		"Make 2 Motors from nickel, steel and a magnetic coil, in the same assembling machine as the coils."
+		""
+		"[\"\", {\"text\": \"Motors go into the \", \"color\": \"#90DBDB\"}, {\"text\": \"Pulverizer\", \"color\": \"gold\"}, {\"text\": \", the \", \"color\": \"#90DBDB\"}, {\"text\": \"Foundry\", \"color\": \"gold\"}, {\"text\": \" and the \", \"color\": \"#90DBDB\"}, {\"text\": \"Tree Cutter\", \"color\": \"gold\"}, {\"text\": \", so you will want more of them soon.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.44FD2CA6EC7659FE.title: "Motor"
+	quest.44FF3E2EB1068A48.quest_desc: [
+		"Get a &6Stone Chicken&r. It lives wild on stony shores and mountain peaks, or you can breed one from a &6Gray Chicken&r and a &6Light Gray Chicken&r."
+		""
+		"[\"\", {\"text\": \"In a roost it lays \", \"color\": \"#90DBDB\"}, {\"text\": \"Stone Essence\", \"color\": \"gold\"}, {\"text\": \". 3 stone essences make 6 stone.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.44FF3E2EB1068A48.title: "Stone Chicken"
+	quest.45255BFA7BFEC39E.quest_desc: [
+		"Deliver 4096 iron ingots. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Iron Chicken\", \"color\": \"gold\"}, {\"text\": \" from chapter 3 is the base. Add more roosts and let pipes carry the output into storage until the pile is big enough.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.45255BFA7BFEC39E.title: "Iron Rain"
+	quest.45EB02830011798E.quest_desc: [
+		"Pay one gold coin for 8 uraninite."
+		""
+		"[\"\", {\"text\": \"Uraninite\", \"color\": \"gold\"}, {\"text\": \" is a material from Powah, one of the energy mods in this pack. It fuels Powah reactors and goes into its stronger recipes. Buy more whenever your stock runs low.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.45EB02830011798E.quest_subtitle: "Price: 1 Gold Coin"
+	quest.45EB02830011798E.title: "Uraninite"
+	quest.4625735032F5ED33.quest_desc: [
+		"Craft a drawer controller from a diamond, a drawer, a redstone comparator and stone."
+		""
+		"[\"\", {\"text\": \"Place it next to your drawers and put items into the controller: it sends each item into the right drawer on its own. The reward upgrade makes a drawer hold more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4625735032F5ED33.quest_subtitle: "One click for every drawer"
+	quest.4625735032F5ED33.title: "Drawer Controller"
+	quest.4663066BE7C7CBEE.quest_desc: [
+		"Craft a thermal evaporation controller."
+		""
+		"[\"\", {\"text\": \"It is the heart of a tall tower that boils water into brine and lithium. Look up the tower in JEI before you build. Lithium is needed for the fusion reactor, which this workshop leaves out.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4663066BE7C7CBEE.title: "Thermal Evaporation"
+	quest.469D825C8680DCA2.quest_desc: [
+		"Breed a &6Gold Chicken&r from an &6Iron Chicken&r and a &6Yellow Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 3 and lays gold ingots. Gold opens the \", \"color\": \"#90DBDB\"}, {\"text\": \"Chicken Trainer\", \"color\": \"gold\"}, {\"text\": \", the \", \"color\": \"#90DBDB\"}, {\"text\": \"Collector\", \"color\": \"gold\"}, {\"text\": \" and several stronger chickens like Electrum and \", \"color\": \"#90DBDB\"}, {\"text\": \"Diamond\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.469D825C8680DCA2.quest_subtitle: "Gold from eggs"
+	quest.469D825C8680DCA2.title: "Gold Chicken"
+	quest.46AF72F357930E22.quest_desc: [
+		"Craft a filing cabinet from chests and iron."
+		""
+		"[\"\", {\"text\": \"It stores lots of items that do not stack, such as tools, books or eggs, in a single block. An advanced filing cabinet holds even more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.46AF72F357930E22.title: "Filing Cabinet"
+	quest.4700217C4FA94D69.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Redstone Chicken&r and an &6Ender Pearl Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4700217C4FA94D69.quest_subtitle: "Lays Uranium Ingot"
+	quest.4700217C4FA94D69.title: "Uranium Chicken"
+	quest.4726097AE0292266.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Bone Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4726097AE0292266.quest_subtitle: "Lays Nickel Ingot"
+	quest.4726097AE0292266.title: "Nickel Chicken"
+	quest.4793C21F0579FC6A.quest_desc: [
+		"Collect 12 eyes of ender, enter the End and defeat the ender dragon. The travel and the fight complete by themselves."
+		""
+		"[\"\", {\"text\": \"Eyes come from the ender eye chicken or from blaze powder and an ender pearl.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4793C21F0579FC6A.quest_subtitle: "The dragon awaits"
+	quest.4793C21F0579FC6A.title: "The End"
+	quest.479CC74685DA3081.quest_desc: [
+		"Pay 2 gold coins and pick one of 10 special black wings: bloody, burned, gilded, frostbitten or mossy, each as feathered or membrane wings."
+		""
+		"[\"\", {\"text\": \"The dark twins of the white special wings. Cosmetic only, and every pair flies the same.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.479CC74685DA3081.quest_subtitle: "Price: 2 Gold Coins"
+	quest.479CC74685DA3081.title: "Wings: Black Special"
+	quest.484F0C0A02307E77.quest_desc: [
+		"Craft a white elevator from an ender pearl and white wool."
+		""
+		"[\"\", {\"text\": \"Place two elevators above each other. Jump to go up, sneak to go down. The reward is a second elevator, so you can try it right away.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.484F0C0A02307E77.title: "Going Up"
+	quest.4884C2878DEAFEB9.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and a &6Bone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4884C2878DEAFEB9.quest_subtitle: "Lays Silver Ingot"
+	quest.4884C2878DEAFEB9.title: "Silver Chicken"
+	quest.488938F01225326E.quest_desc: [
+		"Craft a paintbrush from a stick and string."
+		""
+		"[\"\", {\"text\": \"Use it to paint blocks in other colours. It helps when you want a whole house in one colour scheme. JEI shows which colours it can paint.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.488938F01225326E.title: "Paintbrush"
+	quest.4893AC9F473B9881.quest_desc: [
+		"Pay 5 silver coins for 2 menril saplings."
+		""
+		"[\"\", {\"text\": \"Menril trees only grow in their own biome, which the islands do not have. Plant the saplings and the trees give you more saplings, so you only need to buy them once.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4893AC9F473B9881.quest_subtitle: "Price: 5 Silver Coins"
+	quest.4893AC9F473B9881.title: "Menril Sapling"
+	quest.49029198504627C9.quest_desc: [
+		"Pay one gold coin for gradient membrane wings, the same 10 choices as in quest 9.3."
+		""
+		"[\"\", {\"text\": \"Membrane wings have smooth skin instead of feathers. They fly exactly like every other pair, so choose by colour.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.49029198504627C9.quest_subtitle: "Price: 1 Gold Coin"
+	quest.49029198504627C9.title: "Wings: Gradient Membrane"
+	quest.495D9F7CFC6082AA.quest_desc: [
+		"Get a &6Red Chicken&r and a &6Yellow Chicken&r. Craft their coloured eggs and throw them, just like the white one."
+		""
+		"[\"\", {\"text\": \"Both lay dye, and both are parents for the Redstone and Gold chickens in the next chapter.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.495D9F7CFC6082AA.title: "Red and Yellow"
+	quest.499E3EE2E4337726.quest_desc: [
+		"Find a heart of the sea and craft a sea necklace from a sea crystal and an iron ingot."
+		""
+		"[\"\", {\"text\": \"A heart of the sea and a diamond make 4 sea crystals. The necklace also unlocks the sea foam wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.499E3EE2E4337726.title: "Mermaid"
+	quest.49E25921DF7ED91F.quest_desc: [
+		"Craft a &6White Chicken Egg&r from an egg and bone meal. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.49E25921DF7ED91F.quest_subtitle: "Lays White Dye"
+	quest.49E25921DF7ED91F.title: "White Chicken"
+	quest.4A814DB46A3D9F1C.quest_desc: [
+		"Collect 64 copper ingots and have a foundry. The foundry is made from copper, electrum, a cauldron and a motor."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of copper and steam wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4A814DB46A3D9F1C.title: "Copper and Steam"
+	quest.4A95B1B839C3DA0B.quest_desc: [
+		"Collect 16 menril logs from your menril trees."
+		""
+		"[\"\", {\"text\": \"Menril wood holds a blue resin. Everything in this workshop is made from it. The logs drop more saplings when the leaves decay, so plant a few more trees.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4A95B1B839C3DA0B.title: "Menril Logs"
+	quest.4B2C8A668AE9669B.quest_desc: [
+		"Pipe 256 gold ingots into a &6Task Screen&r. Any item that counts as a gold ingot is accepted."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Gold Chicken\", \"color\": \"gold\"}, {\"text\": \" from quest 3.4 makes this easy. Connect its output to the screen and let it fill up over time. Pays one gold.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4B2C8A668AE9669B.title: "Delivery: Gold"
+	quest.4B2F78831191B32C.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6White Chicken&r and a &6Vanilla Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4B2F78831191B32C.quest_subtitle: "Lays Feather"
+	quest.4B2F78831191B32C.title: "Feather Chicken"
+	quest.4B970EBEF6A52F50.quest_desc: [
+		"Craft a &6Purple Chicken Egg&r from an egg and purple dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4B970EBEF6A52F50.quest_subtitle: "Lays Purple Dye"
+	quest.4B970EBEF6A52F50.title: "Purple Chicken"
+	quest.4C065A70664BA95C.quest_desc: [
+		"Pay one gold coin for copper and steam wings, the same 4 choices as in quest 9.9."
+		""
+		"[\"\", {\"text\": \"A good match for a workshop full of machines. Like all wings they are only for looks, and they cannot be crafted.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4C065A70664BA95C.quest_subtitle: "Price: 1 Gold Coin"
+	quest.4C065A70664BA95C.title: "Wings: Copper and Steam"
+	quest.4C6E821CA7D11A27.quest_desc: [
+		"Craft a replicator from iron, a piston, redstone and replica ingots."
+		""
+		"[\"\", {\"text\": \"The replicator builds learned items from stored matter. Connect it to the pipes, pick an item in the terminal and let it work.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4C6E821CA7D11A27.quest_subtitle: "Build from matter"
+	quest.4C6E821CA7D11A27.title: "Replicator"
+	quest.4E4D8865D25C23ED.quest_desc: [
+		"Craft the Chicken &6Stick&r from an egg, a feather and a stick. It is the tool for picking up chickens, so you can carry them to a roost or a breeder."
+		""
+		"[\"\", {\"text\": \"There is no chicken book in this pack, but the recipe viewer (JEI) knows every chicken. Point at one and press R to see its two parents, or U to see what it lays.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4E4D8865D25C23ED.quest_subtitle: "Your chicken guide is JEI"
+	quest.4E4D8865D25C23ED.title: "Chicken Stick"
+	quest.4E5EB40E9FF798EF.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Flint Chicken&r and any wood chicken, for example an &6Oak Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4E5EB40E9FF798EF.quest_subtitle: "Lays Coal"
+	quest.4E5EB40E9FF798EF.title: "Coal Chicken"
+	quest.4F7763FD1A2B0A77.quest_desc: [
+		"Craft a &6Pink Chicken Egg&r from an egg and pink dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4F7763FD1A2B0A77.quest_subtitle: "Lays Pink Dye"
+	quest.4F7763FD1A2B0A77.title: "Pink Chicken"
+	quest.4F795FA41458F475.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Nickel Chicken&r and a &6Silver Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4F795FA41458F475.quest_subtitle: "Lays Platinum Ingot"
+	quest.4F795FA41458F475.title: "Platinum Chicken"
+	quest.4FE23A04EDBC35D1.quest_desc: [
+		"Craft a &6Dielectric Rod&r from iron bars and dielectric paste. Then craft a &6Dielectric Casing&r from an iron ingot and dielectric rods, upright and horizontal."
+		""
+		"[\"\", {\"text\": \"The casing is the frame that most Powah machines are built on.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4FE23A04EDBC35D1.title: "Casing"
+	quest.4FEA64A7386CBEB2.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Oak Chicken&r and a &6Lime Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.4FEA64A7386CBEB2.quest_subtitle: "Lays Wood Essence"
+	quest.4FEA64A7386CBEB2.title: "Jungle Chicken"
+	quest.5035B31DD3791663.quest_desc: [
+		"Craft a &6Lava Generator&r from electrum, plating, a basic generator and a magnetic coil."
+		""
+		"[\"\", {\"text\": \"It runs on lava, and your \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava Chicken\", \"color\": \"gold\"}, {\"text\": \" already makes that. So this generator can keep going with no digging at all.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5035B31DD3791663.title: "Lava Generator"
+	quest.507B6AA2A68ED57E.quest_desc: [
+		"Hand in one pair of mechanical wings, feathered or leather style, and one silver coin. Then pick a new pair from 32 mechanical wings."
+		""
+		"[\"\", {\"text\": \"A cheap way to try a different metal or colour. Can be repeated as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.507B6AA2A68ED57E.quest_subtitle: "Price: 1 Silver Coin and your old wings"
+	quest.507B6AA2A68ED57E.title: "Recolor: Mechanical"
+	quest.508CA9DEB11E2868.quest_desc: [
+		"Craft the &6Chicken Trainer&r from a &6Breeder&r, an anvil, a blaze rod, a clock and a golden carrot."
+		""
+		"[\"\", {\"text\": \"It trains your chickens so they level up, and chickens with higher levels lay more. Start with the chickens you use most.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.508CA9DEB11E2868.quest_subtitle: "Stronger chickens"
+	quest.508CA9DEB11E2868.title: "Chicken Trainer"
+	quest.5105348A4AC55111.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Ink Chicken&r and a &6Gray Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5105348A4AC55111.quest_subtitle: "Lays Black Dye"
+	quest.5105348A4AC55111.title: "Black Chicken"
+	quest.51297CEB7A6CD8DC.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Tungsten Chicken&r and a &6Steel Chicken&r. The breeder needs tier 6 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 7 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.51297CEB7A6CD8DC.quest_subtitle: "Lays Tungsten Steel Ingot"
+	quest.51297CEB7A6CD8DC.title: "Tungsten Steel Chicken"
+	quest.512A5B6CFE438FC4.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Glass Chicken&r and a &6Gold Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.512A5B6CFE438FC4.quest_subtitle: "Lays Diamond"
+	quest.512A5B6CFE438FC4.title: "Diamond Chicken"
+	quest.515B6F064F0C3ABB.quest_desc: [
+		"Get a menril sapling. Menril trees only grow in their own biome, so the Island Market sells saplings."
+		""
+		"[\"\", {\"text\": \"This workshop is optional. It adds logic to your islands: read values, show them and react to them.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.515B6F064F0C3ABB.quest_subtitle: "Welcome to Integrated Dynamics"
+	quest.515B6F064F0C3ABB.title: "Menril Sapling"
+	quest.51DC1342A7E1F49E.quest_desc: [
+		"Craft 16 fission reactor casings from lead and steel casings."
+		""
+		"[\"\", {\"text\": \"The fission reactor burns uranium from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Uranium Chicken\", \"color\": \"gold\"}, {\"text\": \". \", \"color\": \"#90DBDB\"}, {\"text\": \"Fluorite\", \"color\": \"gold\"}, {\"text\": \" comes from the Island Market. Read up before you build it: it needs cooling.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.51DC1342A7E1F49E.quest_subtitle: "Late game power"
+	quest.51DC1342A7E1F49E.title: "Fission Reactor"
+	quest.51E8C6A5219D5461.quest_desc: [
+		"Craft a Basic Energizing Rod from a quartz block, a basic capacitor, a dielectric casing and your starter rod."
+		""
+		"[\"\", {\"text\": \"Also craft a Basic \", \"color\": \"#90DBDB\"}, {\"text\": \"Energy Cell\", \"color\": \"gold\"}, {\"text\": \". You can upgrade your starter cell with an iron ingot and a dielectric casing.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.51E8C6A5219D5461.quest_subtitle: "The next power tier"
+	quest.51E8C6A5219D5461.title: "Basic Tier"
+	quest.5201869E648F8C6D.quest_desc: [
+		"Craft a latex processing unit and make 8 dry rubber with it."
+		""
+		"[\"\", {\"text\": \"It turns latex and water into dry rubber. That is the first step towards plastic. Give it power and water and it works on its own.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5201869E648F8C6D.title: "Dry Rubber"
+	quest.520999D51D53C222.quest_desc: [
+		"Craft an &6Orange Chicken Egg&r from an egg and orange dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.520999D51D53C222.quest_subtitle: "Lays Orange Dye"
+	quest.520999D51D53C222.title: "Orange Chicken"
+	quest.520DE7E7F370A494.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Gravel Chicken&r and an &6Ink Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.520DE7E7F370A494.quest_subtitle: "Lays Flint"
+	quest.520DE7E7F370A494.title: "Flint Chicken"
+	quest.52C7999B3D9F40C0.quest_desc: [
+		"Make a generalized nether prediction by crafting an overworld prediction with netherrack."
+		""
+		"[\"\", {\"text\": \"Nether predictions are useful in other recipes. For example, they turn bones into blaze rods and sand into soul sand, which helps in the Wings chapter.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.52C7999B3D9F40C0.title: "Nether Data"
+	quest.5315D08DEC67658A.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Steel Chicken&r and an &6Obsidian Chicken&r. The breeder needs tier 5 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5315D08DEC67658A.quest_subtitle: "Lays Tungsten Ingot"
+	quest.5315D08DEC67658A.title: "Tungsten Chicken"
+	quest.531D445709BBFF4D.quest_desc: [
+		"Craft 8 Starter Energy Cables from iron nuggets, a tiny basic capacitor and horizontal dielectric rods."
+		""
+		"[\"\", {\"text\": \"Cables carry power from your generator to the machines and batteries that need it. Lay them in a line between the blocks.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.531D445709BBFF4D.title: "Cables"
+	quest.531E5ACE7CADE9AC.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Leather Chicken&r and a &6Snow Chicken&r. The breeder needs tier 2 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.531E5ACE7CADE9AC.quest_subtitle: "Lays Rabbit Hide"
+	quest.531E5ACE7CADE9AC.title: "Rabbit Chicken"
+	quest.536EFAD761BB5EFE.quest_desc: [
+		"Craft a display panel."
+		""
+		"[\"\", {\"text\": \"It shows a value on the side of a cable, like a little screen. Put a card into it and you see the number. A display panel can show numbers, text and even items.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.536EFAD761BB5EFE.title: "Display Panel"
+	quest.53BC47CE8C285ECA.quest_desc: [
+		"Craft an ore model framework from a model framework and a piece of raw copper. This special framework learns about ores instead of mobs."
+		""
+		"[\"\", {\"text\": \"It is the first step towards getting ores from data, without any mining.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.53BC47CE8C285ECA.quest_subtitle: "Ores without mining"
+	quest.53BC47CE8C285ECA.title: "Ore Framework"
+	quest.53BFC1E4BEA42E7E.quest_desc: [
+		"Breed a &6Tin Chicken&r from a &6Bone Chicken&r and a &6Clay Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 4 and lays tin ingots. Every kind of tin counts as tin in recipes, so the chicken covers what Mekanism and other mods ask for.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.53BFC1E4BEA42E7E.title: "Tin Chicken"
+	quest.542D41866EE57A3F.quest_desc: [
+		"Pay 2 silver coins for a name tag. Use it on an anvil to write a name, then put it on an animal or a chicken."
+		""
+		"[\"\", {\"text\": \"Named animals never despawn. A nice way to give your favourite chickens a personal touch.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.542D41866EE57A3F.quest_subtitle: "Price: 2 Silver Coins"
+	quest.542D41866EE57A3F.title: "Name Tag"
+	quest.549DAC2417EDAA88.quest_desc: [
+		"Fly 100 blocks with your starting wings. Then choose your first pair of feathered wings."
+		""
+		"[\"\", {\"text\": \"Wings are only for looks: all of them fly the same. They cannot be crafted. You get them from these quests (pick one pair) and from the shop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.549DAC2417EDAA88.quest_subtitle: "Wings for everyone"
+	quest.549DAC2417EDAA88.title: "Your First Wings"
+	quest.551CD36714569F1B.quest_desc: ["Finish all 30 chicken quests of this tree. Then you can pick a pair of wings."]
+	quest.551CD36714569F1B.quest_subtitle: "The top of the tree"
+	quest.551CD36714569F1B.title: "Every Beginner Chicken"
+	quest.553324443CD85847.quest_desc: [
+		"Craft a &6Foundry&r from copper, electrum, a cauldron and a motor."
+		""
+		"[\"\", {\"text\": \"The foundry makes steel and electrum by itself, so you are no longer limited to what your chickens lay.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.553324443CD85847.quest_subtitle: "Alloys made for you"
+	quest.553324443CD85847.title: "Foundry"
+	quest.553E66AC647E3C5B.quest_desc: [
+		"Craft a teleportation core and a teleporter."
+		""
+		"[\"\", {\"text\": \"Build a teleporter frame on two islands, give both the same frequency and step through. Look up the frame in JEI. A teleporter needs a lot of power for each trip, so connect an energy cube.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.553E66AC647E3C5B.quest_subtitle: "Jump between islands"
+	quest.553E66AC647E3C5B.title: "Teleporter"
+	quest.555A8535B1884929.quest_desc: ["Finish all 42 chicken quests of this tree. Then you can pick a pair of wings."]
+	quest.555A8535B1884929.quest_subtitle: "The top of the tree"
+	quest.555A8535B1884929.title: "Every Expert Chicken"
+	quest.5570A96A976346A2.quest_desc: [
+		"Craft a starter reactor from a tiny basic capacitor, a dielectric casing and uraninite. The starter is a ready-made Powah reactor that gives a lot of power."
+		""
+		"[\"\", {\"text\": \"Uraninite\", \"color\": \"gold\"}, {\"text\": \" comes from the Island Market.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5570A96A976346A2.quest_subtitle: "Real power"
+	quest.5570A96A976346A2.title: "Reactor"
+	quest.5587A1B382C5E29E.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Bone Chicken&r and a &6Clay Chicken&r. The breeder needs tier 1 seeds or better. The same parents can also give a &6Tin Chicken&r. Which one you get is random."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5587A1B382C5E29E.quest_subtitle: "Lays Zinc Ingot"
+	quest.5587A1B382C5E29E.title: "Zinc Chicken"
+	quest.55EFADC12B6EC9E8.quest_desc: [
+		"Craft a plant fertilizer."
+		""
+		"[\"\", {\"text\": \"It uses fertilizer on the plants around it, so everything grows faster. Feed it fertilizer and put it in the middle of your field, close to the sower and the gatherer. JEI shows how to make fertilizer.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.55EFADC12B6EC9E8.title: "Plant Fertilizer"
+	quest.567CB73092F3FCCA.quest_desc: [
+		"Make 4 basic control circuits: osmium in the metallurgic infuser with redstone."
+		""
+		"[\"\", {\"text\": \"Circuits are the brains of the machines. Better circuits later unlock better machines and upgrades. The infuser needs redstone in its tank for this, the same as for infused alloy.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.567CB73092F3FCCA.title: "Control Circuit"
+	quest.5686DDD2D75797B4.quest_desc: [
+		"Collect 16 chorus fruit. The chorus fruit chicken lays it, or you can craft it from an ender prediction and an apple."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of void wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5686DDD2D75797B4.title: "The Void"
+	quest.569FDD6EDEA78293.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Palis Crystal Chicken&r and an &6Emerald Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.569FDD6EDEA78293.quest_subtitle: "Lays Emeradic Crystal"
+	quest.569FDD6EDEA78293.title: "Emeradic Crystal Chicken"
+	quest.57305E95B4F17E9D.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Iron Chicken&r and an &6Aluminium Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 9 seeds.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.57305E95B4F17E9D.quest_subtitle: "Lays Titanium Ingot"
+	quest.57305E95B4F17E9D.title: "Titanium Chicken"
+	quest.574383C459925E43.quest_desc: [
+		"&6Ring&r 2: the belly. It completes by itself as soon as the four deliveries are in: machine parts, adamant, singularities and storage."
+		""
+		"[\"\", {\"text\": \"You get 44 light blue and 48 green shell blocks, and one crystal coin. Right-click the straw of your nest with them and watch the egg grow.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.574383C459925E43.quest_subtitle: "Ring two"
+	quest.574383C459925E43.title: "Ring 2: Belly"
+	quest.577025731528E125.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Bone Chicken&r and a &6Brown Chicken&r. The breeder needs tier 3 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.577025731528E125.quest_subtitle: "Lays Rotten Flesh"
+	quest.577025731528E125.title: "Rotten Chicken"
+	quest.57E67BAA3E8CD7EF.quest_desc: [
+		"Craft a kite."
+		""
+		"[\"\", {\"text\": \"Fly it on a windy day from the edge of your island. It needs no power and no machine, it is just for fun. There is a kite reel too; JEI shows how both are made.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.57E67BAA3E8CD7EF.title: "Kite"
+	quest.5802AFFD3AE3D861.quest_desc: [
+		"Craft a &6Yellow Chicken Egg&r from an egg and yellow dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5802AFFD3AE3D861.quest_subtitle: "Lays Yellow Dye"
+	quest.5802AFFD3AE3D861.title: "Yellow Chicken"
+	quest.58263D6EA75D5D60.quest_desc: [
+		"Craft an animal feeder."
+		""
+		"[\"\", {\"text\": \"It feeds the animals in its area so they breed. Give it wheat, seeds or carrots. Put it in the middle of a fenced pen so all animals are in range.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.58263D6EA75D5D60.title: "Animal Feeder"
+	quest.586ACC87104A9275.quest_desc: [
+		"Pay 2 gold coins and pick one of 10 special white wings: bloody, burned, gilded, frostbitten or mossy, each as feathered or membrane wings."
+		""
+		"[\"\", {\"text\": \"Rare looks you cannot get from any other quest. Like all wings, they are only for looks.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.586ACC87104A9275.quest_subtitle: "Price: 2 Gold Coins"
+	quest.586ACC87104A9275.title: "Wings: White Special"
+	quest.595859AD12884DD4.quest_desc: [
+		"Craft a pitiful generator from a pity frame, gold, cobblestone, iron bars and a furnace."
+		""
+		"[\"\", {\"text\": \"It burns fuel for power. Small, but enough for your first Industrial Foregoing machines. Later you can switch to biofuel or one of the mycelial generators.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.595859AD12884DD4.title: "Pitiful Generator"
+	quest.59ACB2B2675A21FC.quest_desc: [
+		"Breed a &6Lapis Chicken&r from a &6Redstone Chicken&r and a &6Blue Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 3 and lays lapis lazuli. You will need lapis for the solar panel in the Powah chapter.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.59ACB2B2675A21FC.title: "Lapis Chicken"
+	quest.59B0BC3BFE571E78.quest_desc: [
+		"Craft an ME import bus. Place it on the collector of your chicken roosts and it pulls the drops straight into your network."
+		""
+		"[\"\", {\"text\": \"Now your chickens fill your digital storage by themselves, with no more emptying chests by hand.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.59B0BC3BFE571E78.quest_subtitle: "Chickens into the network"
+	quest.59B0BC3BFE571E78.title: "Chicken Input"
+	quest.5A909FB8F44E4BE6.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Void Crystal Chicken&r and an &6Iron Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5A909FB8F44E4BE6.quest_subtitle: "Lays Enori Crystal"
+	quest.5A909FB8F44E4BE6.title: "Enori Crystal Chicken"
+	quest.5B9B2D29B6FA56AE.quest_desc: [
+		"Craft a world block importer."
+		""
+		"[\"\", {\"text\": \"It breaks the block in front of it and pulls it into the network. Together with the placer it can farm blocks. Point it at a cobblestone generator for endless stone.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5B9B2D29B6FA56AE.title: "Block Breaker"
+	quest.5BC813D58ECB8A19.quest_desc: [
+		"Pipe 64 diamonds into a &6Task Screen&r. This pays two gold, the best of the early deliveries."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Diamond Chicken\", \"color\": \"gold\"}, {\"text\": \" from quest 3.13 is the steady source. Mining helps too: Alpine diamond ore can be smelted in a blast furnace.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5BC813D58ECB8A19.title: "Delivery: Diamonds"
+	quest.5BD650D1BD579D00.quest_desc: [
+		"&6It runs by itself!&r"
+		""
+		"Collect 64 &6Wood Essence&r and 64 &6Stone Essence&r. Only roosts make them, so let your Oak and &6Stone&r chickens work for a while."
+		""
+		"[\"\", {\"text\": \"You can still chop and mine whenever you like. Your chickens just keep a steady supply coming.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5BD650D1BD579D00.quest_subtitle: "Wood and stone from chickens"
+	quest.5BD650D1BD579D00.title: "It Runs by Itself"
+	quest.5C0242FF28E60BE9.quest_desc: [
+		"Craft a squeezer from planks, sticks, iron and a block of iron."
+		""
+		"[\"\", {\"text\": \"Put menril logs in it and jump on it to squeeze out menril resin. It is slow by hand, but the mechanical squeezer later does it with power.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5C0242FF28E60BE9.title: "Squeezer"
+	quest.5C619578E912A62B.quest_desc: [
+		"Deliver 4 storage components of 256k. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"Craft each one from sky stone dust, a calculation processor, a 64k storage component and quartz glass. Your AE2 network can do the work for you.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5C619578E912A62B.title: "Deep Storage"
+	quest.5D85D53ACABC52D7.quest_desc: [
+		"Welcome to the market. Quest rewards go straight into your coin pouch, counted in silver: one gold is 10 silver, one crystal is 50 silver. Take one silver coin out of the pouch now. You keep it."
+		""
+		"[\"\", {\"text\": \"Deliveries turn surplus into coins. Offers trade coins for goods, and you pay with coins from your inventory. Offers repeat.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5D85D53ACABC52D7.quest_subtitle: "Coins for your surplus"
+	quest.5D85D53ACABC52D7.title: "Market Stall"
+	quest.5DF91C3028072B27.quest_desc: [
+		"Craft an item transfer node."
+		""
+		"[\"\", {\"text\": \"Put it on a chest or machine and connect pipes. It pulls items out and sends them along the pipes to the next inventory. Upgrades can make it faster.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5DF91C3028072B27.title: "Item Node"
+	quest.5E358EC9BC4943F5.quest_desc: [
+		"Craft a &6Collector&r from logs, an ender pearl and a block of gold. Also craft 8 Tier 1 Chicken Pipes from black wool and a block of redstone."
+		""
+		"[\"\", {\"text\": \"The collector pulls the eggs out of nearby roosts, and the pipes carry them away.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5E358EC9BC4943F5.quest_subtitle: "Automatic collecting"
+	quest.5E358EC9BC4943F5.title: "Collector"
+	quest.5E3B86D9D48851D0.quest_desc: [
+		"Collect 16 flowers of any kind. Every flower counts, and you can mix different ones."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of butterfly wings. A flower forest island is a lovely place to gather them.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5E3B86D9D48851D0.title: "Butterfly"
+	quest.5E461D363328244C.quest_desc: [
+		"Craft a &6Soul Extractor&r. Put a chicken into it to get a Chicken Soul. The soul has the same tier as the chicken."
+		""
+		"[\"\", {\"text\": \"This uses up the chicken. Every chicken quest gives you a second one that you can use here. Souls turn seeds into better seeds, up to tier 9.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5E461D363328244C.quest_subtitle: "Souls for better seeds"
+	quest.5E461D363328244C.title: "Soul Extractor"
+	quest.5EDBC12B880059AD.quest_desc: [
+		"Craft a world block exporter."
+		""
+		"[\"\", {\"text\": \"It places blocks from the network into the world in front of it. Good for builds that rebuild themselves. Use it to place saplings or blocks again and again.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5EDBC12B880059AD.title: "Block Placer"
+	quest.5F0B17A71C49457A.quest_desc: [
+		"Craft a hydroponic bed."
+		""
+		"[\"\", {\"text\": \"Put a plant on top of it and it grows and harvests that plant for you. A small farm in one block; JEI shows what it needs. It needs no field at all.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5F0B17A71C49457A.title: "Hydroponic Bed"
+	quest.5F66A679212DA28F.quest_desc: [
+		"Collect 16 steel ingots and 16 electrum ingots. Any steel and any electrum count, so ingots from your &6Steel Chicken&r and &6Electrum Chicken&r are fine."
+		""
+		"[\"\", {\"text\": \"Oritech, the machine mod of this chapter, uses both a lot.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5F66A679212DA28F.quest_subtitle: "Machines with Oritech"
+	quest.5F66A679212DA28F.title: "Steel and Electrum"
+	quest.5F851751D72B8598.quest_desc: [
+		"Pay 3 gold coins and pick one chicken with a long breeding path, for example the &6Feather&r, Wool, &6Paper&r or &6Ender Eye Chicken&r."
+		""
+		"[\"\", {\"text\": \"This is only a shortcut: every chicken can also be bred. Breed your new chicken with itself to get more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5F851751D72B8598.quest_subtitle: "Price: 3 Gold Coins"
+	quest.5F851751D72B8598.title: "Rare Chicken"
+	quest.5FE499084F6BFEC6.quest_desc: [
+		"Pay 5 silver coins and get an Island Crate. It holds a random surprise: decoration, dyes, wing ingredients and, rarely, a chicken."
+		""
+		"[\"\", {\"text\": \"Take the coins out of your coin pouch first. You can buy crates as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.5FE499084F6BFEC6.quest_subtitle: "Price: 5 Silver Coins"
+	quest.5FE499084F6BFEC6.title: "Island Crate"
+	quest.602BB7CEEB566BBA.quest_desc: [
+		"Craft a builder's wand from gold and magical wood."
+		""
+		"[\"\", {\"text\": \"Right-click the face of a wall and it extends the whole face by one block at once. Big builds go much faster. It uses blocks from your inventory, so carry enough.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.602BB7CEEB566BBA.quest_subtitle: "Build faster"
+	quest.602BB7CEEB566BBA.title: "Builder's Wand"
+	quest.60A8DA01311D92FB.quest_desc: [
+		"Craft a data center from obsidian, a loot fabricator, a simulation chamber, an echo shard and a nether star. It combines simulation and loot making in one big machine."
+		""
+		"[\"\", {\"text\": \"Echo shards come from ancient cities or the shop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.60A8DA01311D92FB.quest_subtitle: "Data center"
+	quest.60A8DA01311D92FB.title: "Data Center"
+	quest.60B11087ED83AAAD.quest_desc: [
+		"Have a zombie data model with you, the same as in the zombie model quest."
+		""
+		"[\"\", {\"text\": \"You keep the model. As a reward you pick one pair of monster wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.60B11087ED83AAAD.title: "Monster Collector"
+	quest.60B1F6FFED320CAB.quest_desc: [
+		"Craft a mega torch and 8 luminous glass. A mega torch keeps monsters away from your island."
+		""
+		"[\"\", {\"text\": \"The mega torch needs diamond, a block of gold, logs and a torch. Luminous glass is glass with glowstone.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.60B1F6FFED320CAB.title: "Bright Island"
+	quest.61D20008A38A031F.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Diamond Chicken&r and a &6Basalt Chicken&r. The breeder needs tier 6 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 7 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.61D20008A38A031F.quest_subtitle: "Lays Netherite Scrap"
+	quest.61D20008A38A031F.title: "Netherite Chicken"
+	quest.61E23ABAB4412F03.quest_desc: [
+		"Send 1,000,000,000 FE, a billion units of energy, into a &6Task Screen&r, just like the power delivery in the market."
+		""
+		"[\"\", {\"text\": \"This takes a power plant that runs day and night. Fill it up step by step while you work on the other deliveries.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.61E23ABAB4412F03.quest_subtitle: "A billion units of power"
+	quest.61E23ABAB4412F03.title: "Full Battery"
+	quest.62425E99E4A26393.quest_desc: [
+		"Pay one gold coin for 4 echo shards."
+		""
+		"[\"\", {\"text\": \"Echo shards are rare, because they normally come only from ancient cities deep underground. Here you can buy them instead. They are used in a few late recipes. Can be bought again.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.62425E99E4A26393.quest_subtitle: "Price: 1 Gold Coin"
+	quest.62425E99E4A26393.title: "Echo Shards"
+	quest.62979A00EB0279B8.quest_desc: [
+		"Craft 8 &6Dielectric Paste&r from 3 coal, 2 clay balls and 1 lava bucket. Blaze powder can replace the lava bucket."
+		""
+		"[\"\", {\"text\": \"Your chickens make all of it: coal from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Coal Chicken\", \"color\": \"gold\"}, {\"text\": \", clay from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Clay Chicken\", \"color\": \"gold\"}, {\"text\": \", lava from \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava\", \"color\": \"gold\"}, {\"text\": \" Eggs.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.62979A00EB0279B8.title: "Dielectric Paste"
+	quest.62A95A34FBB312A5.quest_desc: [
+		"Deliver 512 diamonds. They are taken away when the quest completes."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Diamond Chicken\", \"color\": \"gold\"}, {\"text\": \" from chapter 3 is your steady source. Give it many roosts and let pipes gather everything into storage until the count is reached.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.62A95A34FBB312A5.title: "Ore Memory"
+	quest.62E3509CEF2F2F6B.quest_desc: [
+		"Craft a cooking table and a stove. The stove is made from bricks, a campfire and an iron ingot."
+		""
+		"[\"\", {\"text\": \"Together they make a cosy kitchen for your island home. You get the first Cooking for Blockheads book as a reward.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.62E3509CEF2F2F6B.title: "Kitchen"
+	quest.6404B7E9D802E2F3.quest_desc: [
+		"Breed a &6Steel Chicken&r from an &6Iron Chicken&r and a &6Coal Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 3 and lays steel ingots, which count as steel in every recipe. Steel is a main ingredient for Oritech machines.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6404B7E9D802E2F3.title: "Steel Chicken"
+	quest.64115593DFF284A9.quest_desc: [
+		"Craft a trowel from iron, a stick and a stone button."
+		""
+		"[\"\", {\"text\": \"The trowel places a random block from your hotbar. Paths and walls look more natural that way. Mix stone, cobblestone and andesite in the hotbar for a nice old path.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.64115593DFF284A9.title: "Trowel"
+	quest.6414B5571BA06B70.quest_desc: [
+		"Pipe 256 wood essence into a &6Task Screen&r. That is a block you place and connect to pipes; it accepts items or energy for this quest."
+		""
+		"[\"\", {\"text\": \"Wood essence comes from wood chickens in a roost, for example the Acacia or \", \"color\": \"#90DBDB\"}, {\"text\": \"Birch Chicken\", \"color\": \"gold\"}, {\"text\": \", fed with seeds.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6414B5571BA06B70.quest_subtitle: "Your first delivery"
+	quest.6414B5571BA06B70.title: "Delivery: Wood"
+	quest.645D08A88B614911.quest_desc: [
+		"Lost some blocks of &6Ring&r 1? Tick the box and take 29 violet and 20 blue shell blocks again."
+		""
+		"[\"\", {\"text\": \"You can do this as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.645D08A88B614911.quest_subtitle: "As often as you need"
+	quest.645D08A88B614911.title: "Lost and Found: Ring 1"
+	quest.646EBE36F1D923F5.quest_desc: [
+		"Have 2 motors in your inventory. Motors are made in the Oritech assembler from nickel, steel and a magnetic coil, or the way you learned in the motor quest."
+		""
+		"[\"\", {\"text\": \"Pick one pair of mechanical wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.646EBE36F1D923F5.title: "Mechanical Wings"
+	quest.648DD67B3FA57BBE.quest_desc: [
+		"Craft an &6Ink Chicken Egg&r from an egg and black dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.648DD67B3FA57BBE.quest_subtitle: "Lays Ink Sac"
+	quest.648DD67B3FA57BBE.title: "Ink Chicken"
+	quest.64DCFEE349681F44.quest_desc: [
+		"Craft a Starter Furnator from a furnace, a tiny basic capacitor, a dielectric casing and dielectric paste."
+		""
+		"[\"\", {\"text\": \"A furnator is a generator: it burns coal from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Coal Chicken\", \"color\": \"gold\"}, {\"text\": \" and turns it into power.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.64DCFEE349681F44.quest_subtitle: "Your first power"
+	quest.64DCFEE349681F44.title: "First Generator"
+	quest.64E2AA4F2100ECAE.quest_desc: [
+		"Craft an osmium compressor."
+		""
+		"[\"\", {\"text\": \"It presses dust into special ingots with osmium as fuel, for example refined obsidian and refined glowstone. Look them up in JEI. Refined obsidian is needed for strong Mekanism parts later.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.64E2AA4F2100ECAE.title: "Osmium Compressor"
+	quest.650EEB72079AF5AA.quest_desc: [
+		"Pay 2 gold coins for one flawless budding certus quartz and 16 certus quartz crystals."
+		""
+		"[\"\", {\"text\": \"Flawless budding quartz is a block that slowly grows new certus crystals on its sides. Place it somewhere safe and it supplies your AE2 crafting for a long time.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.650EEB72079AF5AA.quest_subtitle: "Price: 2 Gold Coins"
+	quest.650EEB72079AF5AA.title: "Certus"
+	quest.651F1D030F387617.quest_desc: [
+		"Send 1,000,000 FE into a &6Task Screen&r. FE is the energy unit most machines in this pack use. A &6Task Screen&r accepts energy as well as items, so connect your power to it."
+		""
+		"[\"\", {\"text\": \"Build up your power first; the battery from quest 4.7 helps store it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.651F1D030F387617.quest_subtitle: "Selling energy"
+	quest.651F1D030F387617.title: "Delivery: Power"
+	quest.65BF67B8D7050522.quest_desc: [
+		"Craft a fluid extractor."
+		""
+		"[\"\", {\"text\": \"Place it facing a log and it taps latex from the wood. Several extractors on a row of logs give a steady flow. Pipe the latex straight into the processing unit next to it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.65BF67B8D7050522.title: "Fluid Extractor"
+	quest.65EA0806EC8C327B.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Diamond Chicken&r and a &6Green Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.65EA0806EC8C327B.quest_subtitle: "Lays Emerald"
+	quest.65EA0806EC8C327B.title: "Emerald Chicken"
+	quest.65EC85FC30B1A82A.quest_desc: [
+		"Defeat the Wither and have a nether star. The kill completes by itself."
+		""
+		"[\"\", {\"text\": \"The nether star opens the way to the nether star chicken and the data center. You get 50 silver and plenty of XP.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.65EC85FC30B1A82A.title: "Wither"
+	quest.6708D79BF62437D2.quest_desc: [
+		"Pay 3 gold coins for void wings, the same 2 choices as in quest 9.13."
+		""
+		"[\"\", {\"text\": \"Dark wings with a touch of the End. Like every pair, they are cosmetic only and cannot be crafted, so this offer is the way to get another.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6708D79BF62437D2.quest_subtitle: "Price: 3 Gold Coins"
+	quest.6708D79BF62437D2.title: "Wings: The Void"
+	quest.675C586FEC147E00.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sugar Chicken&r and a &6Lava Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.675C586FEC147E00.quest_subtitle: "Lays Honeycomb"
+	quest.675C586FEC147E00.title: "Honey Chicken"
+	quest.6786EE488CEFE4E5.quest_desc: [
+		"Craft a logic programmer from a block of crystalized menril and a crafting table."
+		""
+		"[\"\", {\"text\": \"Here you write variable cards, for example \\\"is this chest full?\\\". It looks hard at first, but small steps work fine.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6786EE488CEFE4E5.title: "Logic Programmer"
+	quest.679691C6AA927B7D.quest_desc: [
+		"Craft a 64k item storage cell. It holds far more than the 1k cell, so your drive fills up much more slowly."
+		""
+		"[\"\", {\"text\": \"You need a 64k storage component plus an item cell housing, or the component with redstone, copper, iron and quartz glass.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.679691C6AA927B7D.title: "Bigger Cells"
+	quest.67D560A3FB1B09F7.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Flint Chicken&r and a &6Bone Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.67D560A3FB1B09F7.quest_subtitle: "Lays Iron Ingot"
+	quest.67D560A3FB1B09F7.title: "Iron Chicken"
+	quest.67E9F7AAFAAB38F5.quest_desc: [
+		"Put a tier 3 chicken into the &6Soul Extractor&r to get a Chicken Soul Tier 3. Craft the soul with 3 tier 2 seeds. With 6 tier 2 seeds, one soul makes 2."
+		""
+		"[\"\", {\"text\": \"Tier 3 chickens need these seeds or better to lay in a roost. You can plant the seeds on farmland to grow more.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.67E9F7AAFAAB38F5.quest_subtitle: "Food for tier 3 chickens"
+	quest.67E9F7AAFAAB38F5.title: "Chicken Seeds Tier 3"
+	quest.67EC7020C73A16DA.quest_desc: [
+		"Craft an &6Energizing Orb&r from glass, a dielectric casing and a horizontal dielectric rod."
+		""
+		"[\"\", {\"text\": \"Also craft a Starter Energizing Rod from nether quartz, a tiny basic capacitor, a dielectric casing and a dielectric rod. Together they energize items into new materials.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.67EC7020C73A16DA.quest_subtitle: "Charging new materials"
+	quest.67EC7020C73A16DA.title: "Energizing"
+	quest.6825F6CFF9488DD9.quest_desc: [
+		"Craft a centrifuge. One recipe uses steel, plating, a glass bottle, a motor and a processing unit. The other uses copper, a block of iron, a glass bottle and a motor."
+		""
+		"[\"\", {\"text\": \"The centrifuge splits materials into their parts.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6825F6CFF9488DD9.title: "Centrifuge"
+	quest.6826769FBB8B70D6.quest_desc: [
+		"Make a tier 5 chicken seed. Craft it from a tier 5 chicken soul and a tier 4 seed."
+		""
+		"[\"\", {\"text\": \"Better seeds are needed to keep stronger chickens happy and laying. The ender pearl chicken, for example, needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6826769FBB8B70D6.title: "Better Seeds"
+	quest.684E78BD7E5B22B5.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Slime Chicken&r and a &6Blaze Rod Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.684E78BD7E5B22B5.quest_subtitle: "Lays Magma Cream"
+	quest.684E78BD7E5B22B5.title: "Magma Cream Chicken"
+	quest.687D360765B0DCB2.quest_desc: [
+		"Lost some blocks of &6Ring&r 4? Tick the box and take 21 red shell blocks again."
+		""
+		"[\"\", {\"text\": \"You can do this as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.687D360765B0DCB2.quest_subtitle: "As often as you need"
+	quest.687D360765B0DCB2.title: "Lost and Found: Ring 4"
+	quest.68E2A07737EB45B1.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Blaze Rod Chicken&r and an &6Orange Chicken&r. The breeder needs tier 3 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.68E2A07737EB45B1.quest_subtitle: "Lays Blaze Powder"
+	quest.68E2A07737EB45B1.title: "Blaze Powder Chicken"
+	quest.68FE52FF5DBB9AC0.quest_desc: [
+		"Craft a &6Powered Furnace&r from copper, electrum, a furnace, silicon and a magnetic coil."
+		""
+		"[\"\", {\"text\": \"The silicon comes from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Silicon Chicken\", \"color\": \"gold\"}, {\"text\": \". This furnace runs on power instead of coal or wood.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.68FE52FF5DBB9AC0.title: "Powered Furnace"
+	quest.69239A2AF1A958CA.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Bone Chicken&r and a &6Blaze Rod Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.69239A2AF1A958CA.quest_subtitle: "Lays Ghast Tear"
+	quest.69239A2AF1A958CA.title: "Ghast Tear Chicken"
+	quest.693CC0078F760123.quest_desc: [
+		"Craft 16 logic cables from menril chunks, redstone and sticks."
+		""
+		"[\"\", {\"text\": \"Logic cables connect readers, writers and displays into one network. They carry values, not items or power. You can build them through walls and around corners like other cables.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.693CC0078F760123.title: "Logic Cable"
+	quest.69C1BFA47A1943E8.quest_desc: [
+		"Breed a &6Lava Chicken&r from a &6Coal Chicken&r and a &6Quartz Chicken&r. The &6Quartz Chicken&r lives wild in the Nether Wastes, or breed it from a &6Netherrack Chicken&r and a &6White Chicken&r."
+		""
+		"[\"\", {\"text\": \"Then collect one \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava Egg\", \"color\": \"gold\"}, {\"text\": \". A bucket plus a lava egg makes a lava bucket.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.69C1BFA47A1943E8.quest_subtitle: "Lava from a chicken"
+	quest.69C1BFA47A1943E8.title: "Lava Chicken"
+	quest.69C922AA654CA87D.quest_desc: [
+		"Make a flawless budding certus quartz and a growth accelerator. Together they let certus quartz grow on its own, so you never run short."
+		""
+		"[\"\", {\"text\": \"The flawless budding quartz is made from a flawed one and a charged certus crystal in the crystal fixer.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.69C922AA654CA87D.quest_subtitle: "Endless certus"
+	quest.69C922AA654CA87D.title: "Growing Quartz"
+	quest.6A0FE02FAD506E58.quest_desc: [
+		"Make 64 iron clumps in the purification chamber. Raw iron comes from your ore data in the Neural Networks chapter."
+		""
+		"[\"\", {\"text\": \"Crush the clumps, enrich the dirty dust and smelt it: you get more iron from every raw ore.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6A0FE02FAD506E58.quest_subtitle: "More from every ore"
+	quest.6A0FE02FAD506E58.title: "More from Every Ore"
+	quest.6A12F472E437815D.quest_desc: [
+		"Craft an enchanter from a machine block, iron, a diamond and an enchanted book."
+		""
+		"[\"\", {\"text\": \"It is a machine that turns two items into a magic one with power. Magical wood is the first thing you make in it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6A12F472E437815D.title: "Enchanter"
+	quest.6A7FF26219925D65.quest_desc: [
+		"Craft a &6Pulverizer&r from nickel, a copper block or plating, an iron ingot and a motor."
+		""
+		"[\"\", {\"text\": \"It grinds ores and ingots into dust. That gives you more output than smelting alone.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6A7FF26219925D65.quest_subtitle: "More from every ore"
+	quest.6A7FF26219925D65.title: "Pulverizer"
+	quest.6A9A193322709B15.quest_desc: [
+		"Craft a horse cart from a wheel, planks and wooden slabs."
+		""
+		"[\"\", {\"text\": \"Your horse can pull the cart, so you carry more on a ride across your island. Equip it like any other horse gear.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6A9A193322709B15.title: "Horse Cart"
+	quest.6AC1F83C6C30C02E.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Ghast Tear Chicken&r and a &6Purple Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 7 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6AC1F83C6C30C02E.quest_subtitle: "Lays Amethyst Shard"
+	quest.6AC1F83C6C30C02E.title: "Amethyst Shard Chicken"
+	quest.6AF01B365F48EC84.quest_desc: [
+		"Craft a crafting table from planks and a furnace from cobblestone or other stone."
+		""
+		"[\"\", {\"text\": \"The table opens all bigger recipes, the furnace cooks food and smelts ore. Both are the base for almost every quest that follows. Place them close to your home.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6AF01B365F48EC84.quest_subtitle: "The first workshop"
+	quest.6AF01B365F48EC84.title: "Basic Tools"
+	quest.6AF465BA9FF73438.quest_desc: [
+		"Collect 16 plastic. Smelt dry rubber in a furnace to get it."
+		""
+		"[\"\", {\"text\": \"Any plastic counts, the plastic sheets from Oritech too. Almost every better Industrial Foregoing machine needs plastic. \", \"color\": \"#90DBDB\"}, {\"text\": \"Plastic\", \"color\": \"gold\"}, {\"text\": \" is also sold to the Island Market in big deliveries.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6AF465BA9FF73438.quest_subtitle: "Plastic"
+	quest.6AF465BA9FF73438.title: "Plastic"
+	quest.6B41EA4426667590.quest_desc: [
+		"Craft a wind vane."
+		""
+		"[\"\", {\"text\": \"It points where the wind comes from. Put it on a roof or a tower so you always see the weather from afar. There is also a redstone version, if you like small gadgets.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6B41EA4426667590.title: "Wind Vane"
+	quest.6B58B9A315905604.quest_desc: [
+		"Craft a &6Basic Capacitor&r from an iron ingot, a block of redstone and dielectric paste."
+		""
+		"[\"\", {\"text\": \"Capacitors are the parts inside Powah machines that handle energy. Iron comes from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Iron Chicken\", \"color\": \"gold\"}, {\"text\": \", redstone from your \", \"color\": \"#90DBDB\"}, {\"text\": \"Redstone Chicken\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6B58B9A315905604.title: "Capacitor"
+	quest.6C4589BC2629271B.quest_desc: [
+		"Craft a drying basin."
+		""
+		"[\"\", {\"text\": \"Fill it with menril resin and it slowly dries into crystalized menril. Several basins work faster. Pipe the resin from the squeezer straight into the basin.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6C4589BC2629271B.title: "Drying Basin"
+	quest.6C87FCF82F0B9FE6.quest_desc: [
+		"Welcome to the floating islands. Below you lies the cloud sea."
+		""
+		"[\"\", {\"text\": \"Your starting wings sit in the back slot. The goal of this pack: let machines and chickens do the work while you build and fly. There is nothing to do here, just read and go on.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6C87FCF82F0B9FE6.quest_subtitle: "Welcome to the islands"
+	quest.6C87FCF82F0B9FE6.title: "Welcome!"
+	quest.6CA44262DA2ABC35.quest_desc: [
+		"Pay 2 silver coins for a building pack. Pick one stack from the list: roofs, borderless glass, glass lights, lamps, path planks, picket fences or rope bridges."
+		""
+		"[\"\", {\"text\": \"Good for decorating your island without gathering every material yourself. Can be bought again.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6CA44262DA2ABC35.quest_subtitle: "Price: 2 Silver Coins"
+	quest.6CA44262DA2ABC35.title: "Builder's Pack"
+	quest.6CB64103DFDB47C9.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Gray Chicken&r and a &6Light Gray Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6CB64103DFDB47C9.quest_subtitle: "Lays Stone Essence"
+	quest.6CB64103DFDB47C9.title: "Stone Chicken"
+	quest.6CD4103DA3F076B7.quest_desc: [
+		"Pay 3 silver coins for a pair of beer wings. A little joke offer that opens after your first soup sale."
+		""
+		"[\"\", {\"text\": \"They fly exactly like every other pair; wings are only for looks. Good for a laugh on stream or a party on your island.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6CD4103DA3F076B7.quest_subtitle: "Price: 3 Silver Coins"
+	quest.6CD4103DA3F076B7.title: "Wings: Beer!"
+	quest.6D29D02EDA7F42DF.quest_desc: [
+		"Craft a magnum torch in the QED."
+		""
+		"[\"\", {\"text\": \"No monsters spawn in a very large area around it. One torch can keep a whole island safe at night. Monsters from spawners still appear, so it does not stop mob farms.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6D29D02EDA7F42DF.quest_subtitle: "No more monsters"
+	quest.6D29D02EDA7F42DF.title: "Magnum Torch"
+	quest.6E1DAB965D2C1927.quest_desc: [
+		"Lost some blocks of &6Ring&r 2? Tick the box and take 44 light blue and 48 green shell blocks again."
+		""
+		"[\"\", {\"text\": \"You can do this as often as you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6E1DAB965D2C1927.quest_subtitle: "As often as you need"
+	quest.6E1DAB965D2C1927.title: "Lost and Found: Ring 2"
+	quest.6E327A93E105C29A.quest_desc: [
+		"Make 8 &6Copper Reinforced Plating&r from copper, steel and a plastic plate in an assembling machine."
+		""
+		"[\"\", {\"text\": \"Plating is a building part for bigger machines like the \", \"color\": \"#90DBDB\"}, {\"text\": \"Tree Cutter\", \"color\": \"gold\"}, {\"text\": \" and the \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava Generator\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6E327A93E105C29A.title: "Plating"
+	quest.6E67B71905A6C84A.quest_desc: [
+		"Pay one gold coin for wings of light, the same 16 colours as in quest 9.6."
+		""
+		"[\"\", {\"text\": \"A bright pair for flights over the cloud sea. Like every pair, they are only for looks and fly the same as all the others.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6E67B71905A6C84A.quest_subtitle: "Price: 1 Gold Coin"
+	quest.6E67B71905A6C84A.title: "Wings: Light"
+	quest.6E833F81C2524B8F.quest_desc: [
+		"Pay one crystal coin for star wings, the same 4 choices as in quest 9.17."
+		""
+		"[\"\", {\"text\": \"The most expensive wings in the stall. They fly exactly like every other pair; you pay for the look alone. Wings cannot be crafted.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6E833F81C2524B8F.quest_subtitle: "Price: 1 Crystal Coin"
+	quest.6E833F81C2524B8F.title: "Wings: Stars"
+	quest.6EA6AE03C366E0BB.quest_desc: [
+		"Find a village. The quest completes by itself as soon as you reach one."
+		""
+		"[\"\", {\"text\": \"Villagers make good neighbours, and you can trade with them. You get an emerald to start trading.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6EA6AE03C366E0BB.title: "Neighbours"
+	quest.6EBA6D784CEFBD04.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Sugar Chicken&r and a &6Vanilla Chicken&r. The breeder needs tier 4 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 5 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6EBA6D784CEFBD04.quest_subtitle: "Lays Cake"
+	quest.6EBA6D784CEFBD04.title: "Chickenosto"
+	quest.6FF845B2BA6C52B5.quest_desc: [
+		"Collect 4 dragon's breath. Gather it in the End with an empty glass bottle."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of dragon wings in any colour.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.6FF845B2BA6C52B5.title: "Dragon's Breath"
+	quest.7097324372FE416E.quest_desc: [
+		"Craft a &6White Chicken Egg&r from an egg and bone meal. Throw it to get a &6White Chicken&r."
+		""
+		"[\"\", {\"text\": \"Other colours work the same way with other dyes. That is how you get the coloured chickens you need for breeding later.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7097324372FE416E.quest_subtitle: "Chickens in colour"
+	quest.7097324372FE416E.title: "Coloured Eggs"
+	quest.70B00D3C0B8C8908.quest_desc: [
+		"Make 16 &6Energized Steel&r by putting iron and gold ingots into the energizing orb."
+		""
+		"[\"\", {\"text\": \"Both come from your chickens: iron from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Iron Chicken\", \"color\": \"gold\"}, {\"text\": \", gold from the \", \"color\": \"#90DBDB\"}, {\"text\": \"Gold Chicken\", \"color\": \"gold\"}, {\"text\": \". Energized steel leads to the next Powah tier.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.70B00D3C0B8C8908.title: "Energized Steel"
+	quest.70B2E2FFDEB7FAA4.quest_desc: [
+		"Craft a survivalist generator from cobblestone, redstone, iron and a furnace."
+		""
+		"[\"\", {\"text\": \"It burns any fuel for power. A simple start before the more interesting generators. Its power works with machines from other mods too.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.70B2E2FFDEB7FAA4.title: "Survivalist Generator"
+	quest.70BBA0C276917406.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Red Chicken&r and a &6Sand Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.70BBA0C276917406.quest_subtitle: "Lays Redstone Dust"
+	quest.70BBA0C276917406.title: "Redstone Chicken"
+	quest.71313B2C95926DC7.quest_desc: [
+		"Fly 100 km with your wings. This quest completes by itself once you have flown far enough, so just keep flying between your islands."
+		""
+		"[\"\", {\"text\": \"As a reward you pick one pair of gradient membrane wings.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.71313B2C95926DC7.title: "Long Haul"
+	quest.719DAECB6249097A.quest_desc: [
+		"&6Hatching!&r"
+		""
+		"When all four rings are built, the tip of the egg breaks open and a giant Rainbow Chicken looks out. Stay close to the egg while it hatches."
+		""
+		"[\"\", {\"text\": \"The reward is a Rainbow Chicken of your own and three crystal coins. In a roost with tier 9 seeds it lays enchanted golden apples. Thank you for flying with us across the islands.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.719DAECB6249097A.quest_subtitle: "The egg is finished"
+	quest.719DAECB6249097A.title: "Hatching"
+	quest.71EA7BFBA6119F55.quest_desc: [
+		"Craft the &6Soul Extractor&r from the Chicken &6Stick&r, a bone, a crafting table, a furnace and a glass bottle."
+		""
+		"[\"\", {\"text\": \"It gets a chicken soul out of a chicken. You need that soul to make chicken seeds in the next quest.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.71EA7BFBA6119F55.quest_subtitle: "Souls for seeds"
+	quest.71EA7BFBA6119F55.title: "Soul Extractor"
+	quest.7234C861EA8D7EC2.quest_desc: [
+		"Craft any bed or a sleeping bag and sleep in it once to set your spawn."
+		""
+		"[\"\", {\"text\": \"If you fall into the cloud sea, you wake up at your bed. Keep it on your home island so every fall ends somewhere safe.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7234C861EA8D7EC2.quest_subtitle: "A safe place to land"
+	quest.7234C861EA8D7EC2.title: "A Place to Sleep"
+	quest.72705AAC09249B05.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Tungsten Steel Chicken&r and a &6Netherite Chicken&r. The breeder needs tier 7 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 8 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.72705AAC09249B05.quest_subtitle: "Lays Adamantium Ingot"
+	quest.72705AAC09249B05.title: "Adamantium Chicken"
+	quest.73F3A1F9712F887C.quest_desc: [
+		"Craft a flag."
+		""
+		"[\"\", {\"text\": \"Flags wave in the wind. Hang them on your house or mark your islands with them. Put a few along a bridge or on top of a tower, and the island looks alive even when nobody is around.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.73F3A1F9712F887C.title: "Flag"
+	quest.7440DD3CE093CB40.quest_desc: [
+		"Craft an inventory reader."
+		""
+		"[\"\", {\"text\": \"Put it on a cable next to a chest. It reads how many items are inside, which slots are full and more. Open it to pick a value, such as the item count, and write it onto a card.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7440DD3CE093CB40.title: "Inventory Reader"
+	quest.74F843A7EB52C341.quest_desc: [
+		"Craft a resonator from a block of coal, iron, redstone and a resonating crystal."
+		""
+		"[\"\", {\"text\": \"The resonator turns items into new ones with grid power. Lapis becomes lunar reactive dust here. Each item you make costs some grid power.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.74F843A7EB52C341.title: "Resonator"
+	quest.752E9036E879B3DE.quest_desc: [
+		"&6Drone port!&r"
+		""
+		"Drones fly items between two islands. Craft a drone port from plating, an advanced computing engine, a motor, a superconductor and either unholy intelligence or a super AI chip."
+	]
+	quest.752E9036E879B3DE.quest_subtitle: "Items that fly"
+	quest.752E9036E879B3DE.title: "Drone Port"
+	quest.75A445924ADCDFEA.quest_desc: [
+		"Craft a mechanical squeezer and a mechanical drying basin."
+		""
+		"[\"\", {\"text\": \"They do the same work with power and without jumping. Your menril now turns into crystal on its own. Both run on normal power (FE) from any generator.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.75A445924ADCDFEA.title: "Mechanical Squeezer"
+	quest.75F056C5D0A41C33.quest_desc: [
+		"Craft the Powah manual from a book and dielectric paste. The next quest shows how to make the paste."
+		""
+		"[\"\", {\"text\": \"Powah is the mod that makes power, the energy your machines run on. The manual explains every Powah machine.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.75F056C5D0A41C33.quest_subtitle: "Power for your islands"
+	quest.75F056C5D0A41C33.title: "The Powah Manual"
+	quest.76121891548B682F.quest_desc: [
+		"Craft a solar generator."
+		""
+		"[\"\", {\"text\": \"It makes power from sunlight with no fuel at all. On a sky island nothing blocks the sun. The advanced solar generator is the bigger version, once you have more alloys.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.76121891548B682F.title: "Solar Generator"
+	quest.7639A8CE1A8A5AC3.quest_desc: [
+		"Craft an enchantment applicator."
+		""
+		"[\"\", {\"text\": \"It puts enchanted books on tools and armour, like an anvil that runs by itself. It also needs essence, the liquid experience from your mob crusher.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7639A8CE1A8A5AC3.title: "Enchantment Applicator"
+	quest.763B9518FB61B6A9.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Netherrack Chicken&r and a &6Gray Chicken&r. The breeder needs tier 2 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.763B9518FB61B6A9.quest_subtitle: "Lays Basalt"
+	quest.763B9518FB61B6A9.title: "Basalt Chicken"
+	quest.763E057DBF0B1AED.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Platinum Chicken&r and an &6Enderium Chicken&r. The breeder needs tier 7 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 8 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.763E057DBF0B1AED.quest_subtitle: "Lays Iridium Ingot"
+	quest.763E057DBF0B1AED.title: "Iridium Chicken"
+	quest.7698AE3AEAA6B454.quest_desc: [
+		"Read a chest with an inventory reader, save the value on a variable card and put the card into a display panel."
+		""
+		"[\"\", {\"text\": \"Now the panel shows how full your chest is. The quest notices the card in the panel by itself.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7698AE3AEAA6B454.quest_subtitle: "Show your storage"
+	quest.7698AE3AEAA6B454.title: "Show Your Storage"
+	quest.76C9817339FBD98B.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Oak Chicken&r and a &6White Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 1 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.76C9817339FBD98B.quest_subtitle: "Lays Wood Essence"
+	quest.76C9817339FBD98B.title: "Birch Chicken"
+	quest.77047F21BC2E41A7.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Yellow Chicken&r and a &6Brown Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.77047F21BC2E41A7.quest_subtitle: "Lays Copper Ingot"
+	quest.77047F21BC2E41A7.title: "Copper Chicken"
+	quest.771944C66FE21C74.quest_desc: [
+		"Hand in one pair of dragon wings and one silver coin. Then choose dragon wings in one of 16 colours."
+		""
+		"[\"\", {\"text\": \"Much cheaper than buying a new pair for 3 gold coins. Handy when your dragon should match a new build. Can be repeated.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.771944C66FE21C74.quest_subtitle: "Price: 1 Silver Coin and your old wings"
+	quest.771944C66FE21C74.title: "Recolor: Dragon"
+	quest.7755E89AF82B1D8B.quest_desc: [
+		"Pay 5 silver coins for another pair of feathered wings, the same choice as in quest 9.1: 16 colours."
+		""
+		"[\"\", {\"text\": \"Wings cannot be crafted. They come only from quests and this stall. All wings fly the same, so pick whatever you like.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7755E89AF82B1D8B.quest_subtitle: "Price: 5 Silver Coins"
+	quest.7755E89AF82B1D8B.title: "Wings: Feathers"
+	quest.77616599D6F727A3.quest_desc: [
+		"&6Pump&r 100 buckets of lava into a &6Task Screen&r. The screen accepts fluids from pipes as well, so connect a lava source to it and let it run."
+		""
+		"[\"\", {\"text\": \"This offer opens after quest 4.10, \", \"color\": \"#90DBDB\"}, {\"text\": \"Lava\", \"color\": \"gold\"}, {\"text\": \" Power. Any lava counts, wherever it comes from.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.77616599D6F727A3.title: "Delivery: Lava"
+	quest.77E11D019BE7ACD6.quest_desc: [
+		"Craft a feeder from a block of diamond, an ender pearl and a block of redstone. The feeder feeds your roosts by itself, so you no longer refill seeds by hand."
+		""
+		"[\"\", {\"text\": \"Your diamond chicken helps with the diamonds.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.77E11D019BE7ACD6.quest_subtitle: "Automation begins"
+	quest.77E11D019BE7ACD6.title: "Feeder"
+	quest.782F0971FF60D190.quest_desc: [
+		"Breed a &6Glowstone Chicken&r from a &6Quartz Chicken&r and a &6Yellow Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 2 and lays glowstone dust. Put it in a roost and you never have to gather glowstone by hand.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.782F0971FF60D190.title: "Glowstone Chicken"
+	quest.78A22724253DB460.quest_desc: [
+		"Craft a purification chamber."
+		""
+		"[\"\", {\"text\": \"It needs oxygen and turns raw ores into clumps. Clumps give more ingots than raw ores do. Oxygen comes from water in an electrolytic separator. Clumps then go into the crusher and the enrichment chamber.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.78A22724253DB460.title: "Purification Chamber"
+	quest.792CCBC9828C85F3.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Snow Chicken&r and a &6Sand Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.792CCBC9828C85F3.quest_subtitle: "Lays Clay Ball"
+	quest.792CCBC9828C85F3.title: "Clay Chicken"
+	quest.795A93A998517DD9.quest_desc: [
+		"Craft the Powah &6Wrench&r from iron ingots and dielectric paste."
+		""
+		"[\"\", {\"text\": \"A wrench is the usual tool for setting up Powah machines and cables. The Powah manual explains what it can do in detail.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.795A93A998517DD9.title: "Wrench"
+	quest.79B2FE6287285855.quest_desc: [
+		"Craft a windmill from oak planks, iron bars and an iron ingot."
+		""
+		"[\"\", {\"text\": \"It turns with the wind and needs no power. A small, moving decoration for any roof or garden on your island.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.79B2FE6287285855.quest_subtitle: "Wind for your island"
+	quest.79B2FE6287285855.title: "Windmill"
+	quest.7A1FF684AE574D36.quest_desc: [
+		"Craft a loot fabricator from diamond, gold, netherite, obsidian and a redstone comparator. It turns predictions into the real drops of the mob you simulated."
+		""
+		"[\"\", {\"text\": \"With this, you get mob loot without ever fighting.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7A1FF684AE574D36.quest_subtitle: "Turning data into loot"
+	quest.7A1FF684AE574D36.title: "Loot Fabricator"
+	quest.7A3189F2FD0064D0.quest_desc: [
+		"Craft a &6Light Blue Chicken Egg&r from an egg and light blue dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7A3189F2FD0064D0.quest_subtitle: "Lays Light Blue Dye"
+	quest.7A3189F2FD0064D0.title: "Light Blue Chicken"
+	quest.7A4BA17CCB42BC06.quest_desc: [
+		"Breed a &6Uranium Chicken&r from a &6Redstone Chicken&r and an &6Ender Pearl Chicken&r."
+		""
+		"[\"\", {\"text\": \"It is tier 6 and lays uranium ingots. Uranium is the fuel for the fission reactor in the Mekanism workshop.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7A4BA17CCB42BC06.title: "Uranium Chicken"
+	quest.7A6FEFF6613D05F6.quest_desc: [
+		"Hand in one pair of wings of light and one silver coin. Then choose wings of light in one of 16 colours."
+		""
+		"[\"\", {\"text\": \"Perfect when your glowing wings should match a new build or season. Can be repeated whenever you want a change.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7A6FEFF6613D05F6.quest_subtitle: "Price: 1 Silver Coin and your old wings"
+	quest.7A6FEFF6613D05F6.title: "Recolor: Light"
+	quest.7AFAFFA0050731BC.quest_desc: [
+		"Craft a &6Cyan Chicken Egg&r from an egg and cyan dye. Throw it to get the chicken."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7AFAFFA0050731BC.quest_subtitle: "Lays Cyan Dye"
+	quest.7AFAFFA0050731BC.title: "Cyan Chicken"
+	quest.7B38D236B7B9641F.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Coal Chicken&r and a &6Palis Crystal Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7B38D236B7B9641F.quest_subtitle: "Lays Void Crystal"
+	quest.7B38D236B7B9641F.title: "Void Crystal Chicken"
+	quest.7BF2E65841672EFD.quest_desc: [
+		"Gather 16 logs. Any kind of wood counts, oak, birch, spruce or anything else."
+		""
+		"[\"\", {\"text\": \"Logs are the start of almost everything: planks, sticks, tools and your first crafting table. Later, wood chickens will make wood for you, but for now it is the axe.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7BF2E65841672EFD.title: "Timber!"
+	quest.7C222A3346EB2D3D.quest_desc: [
+		"Pay 2 gold coins for monster wings, the same 5 choices as in quest 9.15."
+		""
+		"[\"\", {\"text\": \"Wings inspired by the creatures of the night. They are only for looks and fly like every other pair. Wings cannot be crafted.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7C222A3346EB2D3D.quest_subtitle: "Price: 2 Gold Coins"
+	quest.7C222A3346EB2D3D.title: "Wings: Monsters"
+	quest.7C6F20B89077A4BB.quest_desc: [
+		"Pipe 512 steel ingots into a &6Task Screen&r. Any item that counts as a steel ingot is accepted."
+		""
+		"[\"\", {\"text\": \"The \", \"color\": \"#90DBDB\"}, {\"text\": \"Steel Chicken\", \"color\": \"gold\"}, {\"text\": \" from quest 3.9 is the easiest source. A few of them in a roost line fill the screen over time and earn you 3 silver.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7C6F20B89077A4BB.title: "Delivery: Steel"
+	quest.7CFA9860A82FBF50.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Water Chicken&r and a &6Lapis Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 4 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7CFA9860A82FBF50.quest_subtitle: "Lays Prismarine Shard"
+	quest.7CFA9860A82FBF50.title: "Prismarine Shard Chicken"
+	quest.7D52B3232B6C8227.quest_desc: [
+		"Catch a wild plain chicken with the Chicken &6Stick&r. This &6Vanilla Chicken&r lays ordinary eggs."
+		""
+		"[\"\", {\"text\": \"It is tier 1. Tier is a chicken's level: chickens for rarer things have higher tiers. You will need this one for the \", \"color\": \"#90DBDB\"}, {\"text\": \"Breeder\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7D52B3232B6C8227.quest_subtitle: "Your first chicken"
+	quest.7D52B3232B6C8227.title: "A Plain Chicken"
+	quest.7D978206F25AABD4.quest_desc: [
+		"Craft an item importer from Integrated Tunnels."
+		""
+		"[\"\", {\"text\": \"It pulls items out of a chest or machine into the network. Together with an exporter it moves items anywhere along the cables. A variable card can tell it which items to take.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7D978206F25AABD4.title: "Item Importer"
+	quest.7DAFFE53D80F7572.quest_desc: [
+		"Make 8 infused alloys: iron in the metallurgic infuser with redstone as infusion."
+		""
+		"[\"\", {\"text\": \"Infused alloy is the first of the Mekanism alloys. Many machines and tools ask for it. Put redstone into the infusion slot first; it fills a small tank inside the machine.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7DAFFE53D80F7572.title: "Infused Alloy"
+	quest.7E6CE57B2851B8DB.quest_desc: [
+		"&6Ring&r 4: the tip. It completes by itself as soon as the star delivery is in."
+		""
+		"[\"\", {\"text\": \"You get 21 red shell blocks and one crystal coin. When all 242 blocks are in place, the egg hatches. Step back a little and enjoy the view.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7E6CE57B2851B8DB.quest_subtitle: "Ring four"
+	quest.7E6CE57B2851B8DB.title: "Ring 4: Tip"
+	quest.7EFE29AD34679B2E.quest_desc: [
+		"&6Ores from data!&r"
+		""
+		"Make an ore data model for iron ore: use the ore model framework on an iron ore block. Then have 16 raw iron with you."
+		""
+		"[\"\", {\"text\": \"In the simulation chamber and loot fabricator the model makes 16 raw iron per run, all on its own.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7EFE29AD34679B2E.quest_subtitle: "Ores from data"
+	quest.7EFE29AD34679B2E.title: "Ores from Data"
+	quest.7F00E9C936FAEEB9.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Quartz Chicken&r and a &6Black Chicken&r. The breeder needs tier 1 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 2 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7F00E9C936FAEEB9.quest_subtitle: "Lays Black Quartz"
+	quest.7F00E9C936FAEEB9.title: "Black Quartz Chicken"
+	quest.7F2D05B618FCEED8.quest_desc: [
+		"Craft an identification chamber from glass panes, a diamond and replica ingots."
+		""
+		"[\"\", {\"text\": \"Put an item inside and it learns how to build it from matter. Learned items can be replicated later. One learned item is enough; you never have to teach it again.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7F2D05B618FCEED8.title: "Identification Chamber"
+	quest.7F49A34D95A2B426.quest_desc: [
+		"Breed it in a &6Breeder&r from an &6Ender Pearl Chicken&r and a &6Blaze Powder Chicken&r. The breeder needs tier 5 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 6 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7F49A34D95A2B426.quest_subtitle: "Lays Eye of Ender"
+	quest.7F49A34D95A2B426.title: "Ender Eye Chicken"
+	quest.7F5A425761BB519A.quest_desc: [
+		"Breed it in a &6Breeder&r from a &6Water Chicken&r and a &6Yellow Chicken&r. The breeder needs tier 2 seeds or better."
+		""
+		"[\"\", {\"text\": \"To lay in a roost it needs tier 3 seeds or better.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7F5A425761BB519A.quest_subtitle: "Lays Sponge"
+	quest.7F5A425761BB519A.title: "Sponge Chicken"
+	quest.7F9526172D993B17.quest_desc: [
+		"Make 4 reinforced alloys in the metallurgic infuser."
+		""
+		"[\"\", {\"text\": \"Reinforced alloy is the second alloy. You need it for better circuits, tier installers and upgrades. Infuse infused alloy with diamond dust to make it.\", \"color\": \"#90DBDB\"}]"
+	]
+	quest.7F9526172D993B17.title: "Reinforced Alloy"
+	reward_table.02C6131F16CDB944.title: "Copper and Steam Wings"
+	reward_table.16C37E9161C70865.title: "Feathered Wings"
+	reward_table.1B11BE57206CC429.title: "Colors"
+	reward_table.1FE9F7E2E66B164D.title: "Star Wings"
+	reward_table.248397FA1678DE1F.title: "Gradient Membrane Wings"
+	reward_table.26F96AFAECADD6DD.title: "Builder's Pack"
+	reward_table.340E284077F9E609.title: "Butterfly Wings"
+	reward_table.341B75D3778BE4AC.title: "Gradient Feathered Wings"
+	reward_table.376A5041CBC70EB9.title: "Mechanical Wings"
+	reward_table.423653AF5B9EAECD.title: "AE2 Press"
+	reward_table.50917D3034C6A8DC.title: "White Special Wings"
+	reward_table.55E98F3D426F369F.title: "Monster Wings"
+	reward_table.5DE78FAB9B6838D8.title: "Black Special Wings"
+	reward_table.659B74E741DC884A.title: "Nature Wings"
+	reward_table.69C23A401F3D74B7.title: "Island Crate"
+	reward_table.6C8EDF9A4EEDC9BD.title: "Dragon Wings"
+	reward_table.733C57AF0F690EC2.title: "Fire and Soul Wings"
+	reward_table.752E3DE20BDA48B3.title: "Void Wings"
+	reward_table.7853BA00AFF81815.title: "Rare Chicken"
+	reward_table.7E8AC898B2AA8C54.title: "Light Wings"
+	task.024B1260D700C62F.title: "All three deliveries are in"
+	task.0FDA7DC465D5609C.title: "All four deliveries are in"
+	task.10843CDA7A5390BE.title: "Feathered Wings (any colour)"
+	task.139850820FB171F5.title: "Any Osmium Ingot"
+	task.1806E541A20642E5.title: "Zombie data model"
+	task.1BD111FB06C21F8B.title: "All 42 chickens"
+	task.1E8B3CB7180A20ED.title: "One Oak Chair"
+	task.1FD2E7A15B4A0ABC.title: "Chicken data model"
+	task.20CE6EF9A5252392.title: "Mechanical Wings (any colour)"
+	task.2EF32A11E4CD12EC.title: "Iron Ingots"
+	task.3145AEDEA372BAF7.title: "Any Flowers"
+	task.3AF020539C33F1EE.title: "Any Electrum Ingot"
+	task.3B81862DFAC28BD9.title: "Dragon Wings (any colour)"
+	task.3EB988C0E6BDB105.title: "Any Logs"
+	task.41DED772CB330C8D.title: "All 30 chickens"
+	task.4222DFC3BC7F6B7A.title: "Fall into the clouds"
+	task.47B811273C8DA5DB.title: "Light Wings (any colour)"
+	task.510B10170DD2CA42.title: "Any Bed or Sleeping Bag"
+	task.51A5293BC1AB70F1.title: "Steel Ingots"
+	task.581534360E91EB02.title: "All four deliveries are in"
+	task.5989CF8D5FF508EF.title: "Build the whole egg and let it hatch"
+	task.637CC00CF2A5D6D2.title: "Any Plastic"
+	task.6DA8D5229AB10AFC.title: "Plastic"
+	task.6F7173FA4E541616.title: "Any Steel Ingot"
+	task.70EE512ECA44F35F.title: "Iron ore data model"
+	task.7501200472AB8CBD.title: "Zombie data model"
+	task.7D17C30553EC7109.title: "All 54 chickens"
+	task.7D624747679B41D7.title: "The star delivery is in"
+	task.7D825352EB317D7B.title: "Gold Ingots"
+	task.7DAF782ABDF5C3E4.title: "Tame a horse"
+	task.7DD64DF18A55366C.title: "Put a variable card into a display panel"
+}

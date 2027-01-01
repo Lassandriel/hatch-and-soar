@@ -1,0 +1,190 @@
+{
+	icon: {
+		id: "mcwlights:white_lamp"
+	}
+	id: "69C23A401F3D74B7"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 2
+			id: "18376AB6078C48A9"
+			item: {
+				count: 1
+				id: "mcwlights:white_lamp"
+			}
+		}
+		{
+			count: 4
+			id: "1B268AAD79B96E2F"
+			item: {
+				count: 1
+				id: "glassential:glass_light"
+			}
+		}
+		{
+			count: 8
+			id: "74420FFD35C40A01"
+			item: {
+				count: 1
+				id: "connectedglass:borderless_glass"
+			}
+		}
+		{
+			count: 8
+			id: "4C2084685B8BAFBA"
+			item: {
+				count: 1
+				id: "mcwroofs:oak_roof"
+			}
+		}
+		{ id: "4CBC2912A3F373E6", item: { count: 1, id: "minecraft:phantom_membrane" } }
+		{ id: "044ED1FCA60F4A02", item: { count: 1, id: "minecraft:name_tag" } }
+		{
+			count: 4
+			id: "17B2AEDD5E323462"
+			item: {
+				count: 1
+				id: "minecraft:honeycomb"
+			}
+		}
+		{
+			count: 16
+			id: "323E6BE8E4B21A1C"
+			item: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+		}
+		{ id: "739B9F903002BD39", item: { count: 1, id: "chicken_roost:c_vanilla" } }
+		{
+			count: 4
+			id: "3EDBC141824A1A30"
+			item: {
+				count: 1
+				id: "minecraft:white_dye"
+			}
+		}
+		{
+			count: 4
+			id: "010F752A34AD6452"
+			item: {
+				count: 1
+				id: "minecraft:orange_dye"
+			}
+		}
+		{
+			count: 4
+			id: "6220AFBD777421BB"
+			item: {
+				count: 1
+				id: "minecraft:magenta_dye"
+			}
+		}
+		{
+			count: 4
+			id: "5382DC9E15907CB9"
+			item: {
+				count: 1
+				id: "minecraft:light_blue_dye"
+			}
+		}
+		{
+			count: 4
+			id: "4F7883A23D8D071C"
+			item: {
+				count: 1
+				id: "minecraft:yellow_dye"
+			}
+		}
+		{
+			count: 4
+			id: "19EC6CB351CD998F"
+			item: {
+				count: 1
+				id: "minecraft:lime_dye"
+			}
+		}
+		{
+			count: 4
+			id: "648B541ACCAD66CE"
+			item: {
+				count: 1
+				id: "minecraft:pink_dye"
+			}
+		}
+		{
+			count: 4
+			id: "0FFE91E5913540D6"
+			item: {
+				count: 1
+				id: "minecraft:gray_dye"
+			}
+		}
+		{
+			count: 4
+			id: "78B255F795DBC785"
+			item: {
+				count: 1
+				id: "minecraft:light_gray_dye"
+			}
+		}
+		{
+			count: 4
+			id: "7F36CB2C0BE2DF6C"
+			item: {
+				count: 1
+				id: "minecraft:cyan_dye"
+			}
+		}
+		{
+			count: 4
+			id: "12442AC8905EACEC"
+			item: {
+				count: 1
+				id: "minecraft:purple_dye"
+			}
+		}
+		{
+			count: 4
+			id: "1E58D74757536E92"
+			item: {
+				count: 1
+				id: "minecraft:blue_dye"
+			}
+		}
+		{
+			count: 4
+			id: "61433B9C6CF444B2"
+			item: {
+				count: 1
+				id: "minecraft:brown_dye"
+			}
+		}
+		{
+			count: 4
+			id: "7CBDF249CF52D96D"
+			item: {
+				count: 1
+				id: "minecraft:green_dye"
+			}
+		}
+		{
+			count: 4
+			id: "09CA2EA5C71E5B6B"
+			item: {
+				count: 1
+				id: "minecraft:red_dye"
+			}
+		}
+		{
+			count: 4
+			id: "5F41D3A795950C90"
+			item: {
+				count: 1
+				id: "minecraft:black_dye"
+			}
+		}
+	]
+	use_title: true
+}

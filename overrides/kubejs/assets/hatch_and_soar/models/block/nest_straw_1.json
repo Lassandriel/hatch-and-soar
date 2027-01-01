@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "hatch_and_soar:block/nest_straw_top_1",
+  "bottom": "hatch_and_soar:block/nest_straw_top_1",
+  "side": "hatch_and_soar:block/nest_straw_1"
+ }
+}

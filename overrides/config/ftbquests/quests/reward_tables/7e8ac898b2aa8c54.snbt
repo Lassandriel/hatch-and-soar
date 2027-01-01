@@ -1,0 +1,27 @@
+{
+	icon: {
+		id: "icarus:white_light_wings"
+	}
+	id: "7E8AC898B2AA8C54"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ id: "278FB6FDD6AF16BA", item: { count: 1, id: "icarus:white_light_wings" } }
+		{ id: "2FEF8B3855D23B62", item: { count: 1, id: "icarus:orange_light_wings" } }
+		{ id: "1FF4413FB9E381C1", item: { count: 1, id: "icarus:magenta_light_wings" } }
+		{ id: "10E92B1C637AF7D9", item: { count: 1, id: "icarus:light_blue_light_wings" } }
+		{ id: "61A193C256EFA65A", item: { count: 1, id: "icarus:yellow_light_wings" } }
+		{ id: "79D8DCA04093115B", item: { count: 1, id: "icarus:lime_light_wings" } }
+		{ id: "0F2DE5BB320045FF", item: { count: 1, id: "icarus:pink_light_wings" } }
+		{ id: "599FCED0FF0E98C4", item: { count: 1, id: "icarus:gray_light_wings" } }
+		{ id: "4F0D39FE238BFA54", item: { count: 1, id: "icarus:light_gray_light_wings" } }
+		{ id: "7E36B9B7E6ABBF9C", item: { count: 1, id: "icarus:cyan_light_wings" } }
+		{ id: "1BEBBEC86748ED17", item: { count: 1, id: "icarus:purple_light_wings" } }
+		{ id: "019D77B2ED240B05", item: { count: 1, id: "icarus:blue_light_wings" } }
+		{ id: "16150717E996C50B", item: { count: 1, id: "icarus:brown_light_wings" } }
+		{ id: "5689473F6356B850", item: { count: 1, id: "icarus:green_light_wings" } }
+		{ id: "2916EC06E745E17C", item: { count: 1, id: "icarus:red_light_wings" } }
+		{ id: "75B5383374B528E8", item: { count: 1, id: "icarus:black_light_wings" } }
+	]
+	use_title: true
+}

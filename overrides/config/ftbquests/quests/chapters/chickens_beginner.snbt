@@ -1,0 +1,1474 @@
+{
+	autofocus_id: "0C19E0373D6E11D6"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "chickens_beginner"
+	group: "6B72CEF7EFE86141"
+	icon: {
+		id: "chicken_roost:c_vanilla"
+	}
+	id: "6FEDF90DBE16959B"
+	images: [
+		{
+			alpha: 255
+			height: 32.521d
+			id: "45D232C8454EFA33"
+			image: "hatch_and_soar:textures/quests/chapter_17.png"
+			order: -2
+			rotation: 0.0d
+			width: 31.354d
+			x: 13.438d
+			y: 13.938d
+		}
+		{
+			alpha: 255
+			color: 2957380
+			height: 0.583d
+			id: "03BA2AD29B64954D"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 2.543d
+			x: 9.938d
+			y: 16.812d
+		}
+		{
+			alpha: 255
+			color: 1975879
+			height: 0.583d
+			id: "403A7C94D0C2C413"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 1.983d
+			x: 19.438d
+			y: 16.812d
+		}
+		{
+			alpha: 255
+			color: 1913929
+			height: 0.583d
+			id: "4FA60B38F82CD941"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 2.263d
+			x: 9.25d
+			y: 11.562d
+		}
+		{
+			alpha: 255
+			color: 2242091
+			height: 0.583d
+			id: "510E71873D1F405C"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.783d
+			x: 17.5d
+			y: 11.562d
+		}
+		{
+			alpha: 255
+			color: 4405799
+			height: 0.583d
+			id: "2AF6810C4F12AD5C"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 2.543d
+			x: 7.969d
+			y: 6.312d
+		}
+		{
+			alpha: 255
+			color: 4336676
+			height: 0.583d
+			id: "4A9960C1F43E2338"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 4.223d
+			x: 14.906d
+			y: 6.312d
+		}
+		{
+			alpha: 255
+			color: 10517084
+			height: 0.583d
+			id: "5086EF8C6E41D7F5"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 2
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 2.263d
+			x: 13.779d
+			y: 18.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5E461D363328244C"
+			rewards: [
+				{
+					count: 8
+					id: "11D40DE77D44ACB6"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "57EE0221F45FB7E7"
+					type: "currency"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [
+				{
+					id: "60ED0F712B2D4729"
+					item: {
+						count: 1
+						id: "chicken_roost:soul_extractor"
+					}
+					type: "item"
+				}
+			]
+			x: 12.625d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5E461D363328244C"]
+			id: "0C19E0373D6E11D6"
+			rewards: [
+				{
+					count: 16
+					id: "66A0DD8D9256987C"
+					item: {
+						count: 1
+						id: "chicken_roost:chicken_food_tier_1"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "34E810C7E331F510"
+					type: "currency"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [
+				{
+					id: "24354705FA826C8F"
+					item: {
+						count: 1
+						id: "chicken_roost:chicken_food_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 15.375d
+			y: 18.0d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "49E25921DF7ED91F"
+			rewards: [
+				{
+					id: "3AE4ED5F737BE042"
+					item: {
+						count: 1
+						id: "chicken_roost:c_white"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "556C034D6C3287BE"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "3D7A60E7817EC4ED"
+					item: {
+						count: 1
+						id: "chicken_roost:c_white"
+					}
+					type: "item"
+				}
+			]
+			x: 8.625d
+			y: 17.875d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "5802AFFD3AE3D861"
+			rewards: [
+				{
+					id: "79A75735DB140136"
+					item: {
+						count: 1
+						id: "chicken_roost:c_yellow"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "2D8175BF3D4EFA31"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "4E58BE7FB273876E"
+					item: {
+						count: 1
+						id: "chicken_roost:c_yellow"
+					}
+					type: "item"
+				}
+			]
+			x: 9.9375d
+			y: 17.875d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "3DC1DA616BA433EE"
+			rewards: [
+				{
+					id: "4DEABCC315657783"
+					item: {
+						count: 1
+						id: "chicken_roost:c_red"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "44ED4ECEABC9CA4C"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "7EFC2EA1AA0CFC20"
+					item: {
+						count: 1
+						id: "chicken_roost:c_red"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 17.875d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "0EF0AF43B2BBCDDA"
+			rewards: [
+				{
+					id: "0F06901DD659F603"
+					item: {
+						count: 1
+						id: "chicken_roost:c_green"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "0AED5C7222C35FA9"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "406826B32BFE549A"
+					item: {
+						count: 1
+						id: "chicken_roost:c_green"
+					}
+					type: "item"
+				}
+			]
+			x: 8.625d
+			y: 19.25d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "0A90ECC8AE411468"
+			rewards: [
+				{
+					id: "5FABE407B1DB0986"
+					item: {
+						count: 1
+						id: "chicken_roost:c_blue"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "119195BE7BEA3322"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "5A2C8FA091D30484"
+					item: {
+						count: 1
+						id: "chicken_roost:c_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 9.9375d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"648DD67B3FA57BBE"
+				"040380302D9EDA1A"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "5105348A4AC55111"
+			rewards: [
+				{
+					id: "615C4E124953E189"
+					item: {
+						count: 1
+						id: "chicken_roost:c_black"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "02163FCB1792BD74"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "1E6CC443F1F74411"
+					item: {
+						count: 1
+						id: "chicken_roost:c_black"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"2A15E7BAE37B601F"
+				"0EF0AF43B2BBCDDA"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "11FC9D72BF4471DD"
+			rewards: [
+				{
+					id: "6E12719BFFF8ABDD"
+					item: {
+						count: 1
+						id: "chicken_roost:c_oakwood"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "012264BE697BF0B1"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "2FE2D162BC314AFE"
+					item: {
+						count: 1
+						id: "chicken_roost:c_oakwood"
+					}
+					type: "item"
+				}
+			]
+			x: 18.125d
+			y: 17.875d
+		}
+		{
+			dependencies: [
+				"11FC9D72BF4471DD"
+				"49E25921DF7ED91F"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "76C9817339FBD98B"
+			rewards: [
+				{
+					id: "72D3438939833303"
+					item: {
+						count: 1
+						id: "chicken_roost:c_birchwood"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "12713466C6CAE586"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "3AC0C2492389D896"
+					item: {
+						count: 1
+						id: "chicken_roost:c_birchwood"
+					}
+					type: "item"
+				}
+			]
+			x: 19.4375d
+			y: 17.875d
+		}
+		{
+			dependencies: [
+				"11FC9D72BF4471DD"
+				"2A15E7BAE37B601F"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "40D621A29BB0F25E"
+			rewards: [
+				{
+					id: "1EB592D2DCE3012C"
+					item: {
+						count: 1
+						id: "chicken_roost:c_sprucewood"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "2664199110CC500D"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "69F8A317249F3BB7"
+					item: {
+						count: 1
+						id: "chicken_roost:c_sprucewood"
+					}
+					type: "item"
+				}
+			]
+			x: 20.75d
+			y: 17.875d
+		}
+		{
+			dependencies: [
+				"11FC9D72BF4471DD"
+				"0C005DDAAD829B62"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "4FEA64A7386CBEB2"
+			rewards: [
+				{
+					id: "681EB582E0A2FB1C"
+					item: {
+						count: 1
+						id: "chicken_roost:c_junglewood"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "6581553564E4A793"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "1B406F7D213B4527"
+					item: {
+						count: 1
+						id: "chicken_roost:c_junglewood"
+					}
+					type: "item"
+				}
+			]
+			x: 18.125d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"11FC9D72BF4471DD"
+				"520999D51D53C222"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "1B0A4C56F498F734"
+			rewards: [
+				{
+					id: "6C75F7636A33FF9F"
+					item: {
+						count: 1
+						id: "chicken_roost:c_acaciawood"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "4E1BFEF9A9FBA76A"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "4B789BF43D2A6CF5"
+					item: {
+						count: 1
+						id: "chicken_roost:c_acaciawood"
+					}
+					type: "item"
+				}
+			]
+			x: 19.4375d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"11FC9D72BF4471DD"
+				"5105348A4AC55111"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "02BA530EA56B0C4D"
+			rewards: [
+				{
+					id: "71254681459D34E8"
+					item: {
+						count: 1
+						id: "chicken_roost:c_darkoak"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "287FAF5FA9B94392"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "00F774643D894BCD"
+					item: {
+						count: 1
+						id: "chicken_roost:c_darkoak"
+					}
+					type: "item"
+				}
+			]
+			x: 20.75d
+			y: 19.25d
+		}
+		{
+			dependencies: [
+				"040380302D9EDA1A"
+				"027073FD3CB12353"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "6CB64103DFDB47C9"
+			rewards: [
+				{
+					id: "3D406DB49C4082DC"
+					item: {
+						count: 1
+						id: "chicken_roost:c_stone"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "160EEC516CB1C43C"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "408F8BD2EBEE67E8"
+					item: {
+						count: 1
+						id: "chicken_roost:c_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 7.9375d
+			y: 12.625d
+		}
+		{
+			dependencies: [
+				"6CB64103DFDB47C9"
+				"17E3BC0470CDE2C6"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "44BC57BB0F3D1CBA"
+			rewards: [
+				{
+					id: "391BD26F0D10EEA7"
+					item: {
+						count: 1
+						id: "chicken_roost:c_cobble"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "50CC2E32FA7296CA"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "769386CDA21DE20D"
+					item: {
+						count: 1
+						id: "chicken_roost:c_cobble"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 12.625d
+		}
+		{
+			dependencies: [
+				"13A4FCADCB879813"
+				"44BC57BB0F3D1CBA"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "0B7A48E8CB524C6A"
+			rewards: [
+				{
+					id: "2DCB3ED4FB3B62B8"
+					item: {
+						count: 1
+						id: "chicken_roost:c_andesite"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "17E3A5D45A306ACF"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "07600D5B0C0B296C"
+					item: {
+						count: 1
+						id: "chicken_roost:c_andesite"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5625d
+			y: 12.625d
+		}
+		{
+			dependencies: [
+				"44BC57BB0F3D1CBA"
+				"49E25921DF7ED91F"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "13A4FCADCB879813"
+			rewards: [
+				{
+					id: "3A7A1E782FC2B165"
+					item: {
+						count: 1
+						id: "chicken_roost:c_diorite"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "207013790DFED5B7"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "32112A646DC0F742"
+					item: {
+						count: 1
+						id: "chicken_roost:c_diorite"
+					}
+					type: "item"
+				}
+			]
+			x: 7.9375d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"13A4FCADCB879813"
+				"4F7763FD1A2B0A77"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "145FB3A75B007C21"
+			rewards: [
+				{
+					id: "0D216049ABB93218"
+					item: {
+						count: 1
+						id: "chicken_roost:c_granit"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "42F5ECB63C43E7EE"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "4ED913C7D00F5797"
+					item: {
+						count: 1
+						id: "chicken_roost:c_granit"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"0B7A48E8CB524C6A"
+				"040380302D9EDA1A"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "0A848868CB1C3988"
+			rewards: [
+				{
+					id: "61BD962D06402706"
+					item: {
+						count: 1
+						id: "chicken_roost:c_tuff"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "7FE8E14B405DB615"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "25F7EF9586004F4A"
+					item: {
+						count: 1
+						id: "chicken_roost:c_tuff"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5625d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"6CB64103DFDB47C9"
+				"5802AFFD3AE3D861"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "3B5D119FA3837095"
+			rewards: [
+				{
+					id: "6975EF4391D9F37C"
+					item: {
+						count: 1
+						id: "chicken_roost:c_sand"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "33DA89DD323C0221"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "451335000B130F70"
+					item: {
+						count: 1
+						id: "chicken_roost:c_sand"
+					}
+					type: "item"
+				}
+			]
+			x: 16.1875d
+			y: 12.625d
+		}
+		{
+			dependencies: [
+				"3B5D119FA3837095"
+				"5105348A4AC55111"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "17A1E333C1EF32F9"
+			rewards: [
+				{
+					id: "37B238728F29AA96"
+					item: {
+						count: 1
+						id: "chicken_roost:c_soulsand"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "6D1FFAEE4C499392"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "6D9EF0DC5B0F94C3"
+					item: {
+						count: 1
+						id: "chicken_roost:c_soulsand"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 12.625d
+		}
+		{
+			dependencies: [
+				"6CB64103DFDB47C9"
+				"040380302D9EDA1A"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "17E3BC0470CDE2C6"
+			rewards: [
+				{
+					id: "1A4F2017727BA241"
+					item: {
+						count: 1
+						id: "chicken_roost:c_gravel"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "66103A1F41B1B675"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "67B16C95848A9B01"
+					item: {
+						count: 1
+						id: "chicken_roost:c_gravel"
+					}
+					type: "item"
+				}
+			]
+			x: 18.8125d
+			y: 12.625d
+		}
+		{
+			dependencies: [
+				"17E3BC0470CDE2C6"
+				"648DD67B3FA57BBE"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "520DE7E7F370A494"
+			rewards: [
+				{
+					id: "0DB4D25B4A21D7D4"
+					item: {
+						count: 1
+						id: "chicken_roost:c_flint"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "039BAF565C19A511"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "42964D9030E261BF"
+					item: {
+						count: 1
+						id: "chicken_roost:c_flint"
+					}
+					type: "item"
+				}
+			]
+			x: 16.1875d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"409B775844D0DDA7"
+				"49E25921DF7ED91F"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "117EB636F538FFD0"
+			rewards: [
+				{
+					id: "61B1A1372AE5C6AF"
+					item: {
+						count: 1
+						id: "chicken_roost:c_quartz"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "76B8D2BCB2D0F76D"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "01C7F369ECE7291C"
+					item: {
+						count: 1
+						id: "chicken_roost:c_quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 14.0d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "22625CF4CD261FDF"
+			rewards: [
+				{
+					id: "0374BFB6B42DA6E3"
+					item: {
+						count: 1
+						id: "chicken_roost:c_vanilla"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "4AE56E9EB889CC80"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "6A10706B6438D5E0"
+					item: {
+						count: 1
+						id: "chicken_roost:c_vanilla"
+					}
+					type: "item"
+				}
+			]
+			x: 7.3125d
+			y: 7.375d
+		}
+		{
+			dependencies: [
+				"49E25921DF7ED91F"
+				"22625CF4CD261FDF"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "4B2F78831191B32C"
+			rewards: [
+				{
+					id: "18A99F6235EA1234"
+					item: {
+						count: 1
+						id: "chicken_roost:c_feather"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "45A11D796E2F411C"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "33E748FD7EE21AAD"
+					item: {
+						count: 1
+						id: "chicken_roost:c_feather"
+					}
+					type: "item"
+				}
+			]
+			x: 8.625d
+			y: 7.375d
+		}
+		{
+			dependencies: [
+				"015A17DF1BA702A3"
+				"49E25921DF7ED91F"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "33B8CC70266F8E40"
+			rewards: [
+				{
+					id: "7D0DAEEA6911DCB0"
+					item: {
+						count: 1
+						id: "chicken_roost:c_wool"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "0E8093BD61CC57C1"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "60ED7DFABF5FD603"
+					item: {
+						count: 1
+						id: "chicken_roost:c_wool"
+					}
+					type: "item"
+				}
+			]
+			x: 7.3125d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"0595B880792FBBCF"
+				"0935806B2330325E"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "675C586FEC147E00"
+			rewards: [
+				{
+					id: "1CF06302E4F34E45"
+					item: {
+						count: 1
+						id: "chicken_roost:c_honeycomb"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "2625FA7F76DDCC54"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "072A3A96BB42F7FD"
+					item: {
+						count: 1
+						id: "chicken_roost:c_honeycomb"
+					}
+					type: "item"
+				}
+			]
+			x: 8.625d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"4B2F78831191B32C"
+				"49E25921DF7ED91F"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "1399E38D84F34A80"
+			rewards: [
+				{
+					id: "7B63DF03F5301FDE"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bone"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "0859D0F437A55D1E"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "3A387F26D731ACAE"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bone"
+					}
+					type: "item"
+				}
+			]
+			x: 14.25d
+			y: 7.375d
+		}
+		{
+			dependencies: [
+				"1399E38D84F34A80"
+				"22625CF4CD261FDF"
+				"666808A4FA3E7559"
+			]
+			dependency_requirement: "one_started"
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "1D663FA0139DBA20"
+			rewards: [
+				{
+					id: "3B51BE65F6916052"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bonemeal"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "5ED2B6C54B98C5BA"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "4E823F7063A5862F"
+					item: {
+						count: 1
+						id: "chicken_roost:c_bonemeal"
+					}
+					type: "item"
+				}
+			]
+			x: 15.5625d
+			y: 7.375d
+		}
+		{
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			id: "648DD67B3FA57BBE"
+			rewards: [
+				{
+					id: "5A5D98FB8FEB3779"
+					item: {
+						count: 1
+						id: "chicken_roost:c_ink"
+					}
+					type: "item"
+				}
+				{
+					amount: 1L
+					id: "5CA53D9627B9EBAE"
+					type: "currency"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tags: ["nh_chicken"]
+			tasks: [
+				{
+					id: "565872CE8BDC295A"
+					item: {
+						count: 1
+						id: "chicken_roost:c_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 14.25d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"49E25921DF7ED91F"
+				"5802AFFD3AE3D861"
+				"3DC1DA616BA433EE"
+				"0EF0AF43B2BBCDDA"
+				"0A90ECC8AE411468"
+				"5105348A4AC55111"
+				"11FC9D72BF4471DD"
+				"76C9817339FBD98B"
+				"40D621A29BB0F25E"
+				"4FEA64A7386CBEB2"
+				"1B0A4C56F498F734"
+				"02BA530EA56B0C4D"
+				"6CB64103DFDB47C9"
+				"44BC57BB0F3D1CBA"
+				"0B7A48E8CB524C6A"
+				"13A4FCADCB879813"
+				"145FB3A75B007C21"
+				"0A848868CB1C3988"
+				"3B5D119FA3837095"
+				"17A1E333C1EF32F9"
+				"17E3BC0470CDE2C6"
+				"520DE7E7F370A494"
+				"117EB636F538FFD0"
+				"22625CF4CD261FDF"
+				"4B2F78831191B32C"
+				"33B8CC70266F8E40"
+				"675C586FEC147E00"
+				"1399E38D84F34A80"
+				"1D663FA0139DBA20"
+				"648DD67B3FA57BBE"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "icarusrewinged:zanzas_butterfly_yellow_wings"
+			}
+			id: "551CD36714569F1B"
+			progression_mode: "linear"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "283F3EEEA197A7AD"
+					table_id: 3750979797002085897L
+					type: "choice"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [
+				{
+					id: "41DED772CB330C8D"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
+				}
+			]
+			x: 12.25d
+			y: 3.1875d
+		}
+	]
+}

@@ -1,0 +1,1 @@
+Fixed: The quest "Mob Farm" asked for an item you cannot get in survival. It now asks for an Enduring Capture Net.

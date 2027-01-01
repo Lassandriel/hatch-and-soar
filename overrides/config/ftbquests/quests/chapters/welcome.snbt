@@ -1,0 +1,417 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "welcome"
+	group: ""
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "666808A4FA3E7559"
+	images: [
+		{
+			height: 20.125d
+			id: "427B7AB68CAA0D2E"
+			image: "hatch_and_soar:textures/quests/chapter_01.png"
+			order: -2
+			rotation: 0.0d
+			width: 28.0d
+			x: 9.5d
+			y: 5.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "3A8E65474F651501"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.663d
+			x: 1.97d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "66D44692909E0C68"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.663d
+			x: 9.97d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "263D8FADDB03B2AB"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.543d
+			x: 15.49d
+			y: 0.67d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "6C87FCF82F0B9FE6"
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				id: "35614CA0AFB9E5E9"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6C87FCF82F0B9FE6"]
+			id: "7BF2E65841672EFD"
+			rewards: [
+				{
+					amount: 2L
+					id: "0478BF80B7D29611"
+					type: "currency"
+				}
+				{
+					count: 8
+					id: "57016C18D454E9C4"
+					item: {
+						count: 1
+						id: "mcwpaths:oak_planks_path"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "26A1490CCB7F5F40"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				count: 16L
+				icon: {
+					id: "minecraft:oak_log"
+				}
+				id: "3EB988C0E6BDB105"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7BF2E65841672EFD"]
+			id: "6AF01B365F48EC84"
+			rewards: [
+				{
+					amount: 2L
+					id: "10858866687D04D0"
+					type: "currency"
+				}
+				{
+					count: 16
+					id: "38C91EA579A836E0"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [
+				{
+					id: "2866207C7539E7E2"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+				{
+					id: "73A7A5E131130177"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			id: "7234C861EA8D7EC2"
+			rewards: [
+				{
+					amount: 1L
+					id: "1605685F10FC6FA8"
+					type: "currency"
+				}
+				{
+					id: "006F37F508506A08"
+					item: {
+						count: 1
+						id: "camping:tent_white"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:red_bed"
+				}
+				id: "510B10170DD2CA42"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(minecraft:beds)item_tag(comforts:sleeping_bags))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7234C861EA8D7EC2"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "0253A59579BF6238"
+			rewards: [
+				{
+					amount: 1L
+					id: "42AAA20F7E9627A9"
+					type: "currency"
+				}
+				{
+					id: "2E9E51928F8944B1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				advancement: "hatch_and_soar:into_the_clouds"
+				criterion: ""
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "4222DFC3BC7F6B7A"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			hide_dependency_lines: true
+			id: "01BDDD1F79E99A64"
+			rewards: [
+				{
+					amount: 1L
+					id: "44F8F7CAD3C0198B"
+					type: "currency"
+				}
+				{
+					id: "4958240257EC3885"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "52EE380A3C7986B9"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			hide_dependency_lines: true
+			id: "1A6092DE85888F4D"
+			rewards: [
+				{
+					amount: 1L
+					id: "44E57534C427C5D1"
+					type: "currency"
+				}
+				{
+					id: "7DC1A256859519D1"
+					item: {
+						count: 1
+						id: "storagedrawers:upgrade_template"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				count: 4L
+				id: "715580C047255503"
+				item: { count: 1, id: "storagedrawers:oak_full_drawers_1" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A6092DE85888F4D"]
+			id: "4625735032F5ED33"
+			rewards: [
+				{
+					amount: 1L
+					id: "65D5AB596D610F46"
+					type: "currency"
+				}
+				{
+					id: "1F2510AE8430F9DC"
+					item: {
+						count: 1
+						id: "storagedrawers:obsidian_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "272EB88E274D31F6"
+				item: { count: 1, id: "storagedrawers:controller" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			id: "02BE6E64B1A0538A"
+			rewards: [
+				{
+					amount: 1L
+					id: "0CF26C15454C32CF"
+					type: "currency"
+				}
+				{
+					id: "07E0A9B45ABEC9A5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "7A8B655BCE70D602"
+				item: { count: 1, id: "trashcans:item_trash_can" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			id: "484F0C0A02307E77"
+			rewards: [
+				{
+					amount: 1L
+					id: "0E46DCC31B51E1EA"
+					type: "currency"
+				}
+				{
+					id: "1FD8CB39C1C06C9D"
+					item: {
+						count: 1
+						id: "elevatorid:elevator_white"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "48ECA88ADB4BADC9"
+				item: { count: 1, id: "elevatorid:elevator_white" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6AF01B365F48EC84"]
+			id: "381CD011B8E1EAE0"
+			rewards: [
+				{
+					amount: 1L
+					id: "42557622FFF83E9B"
+					type: "currency"
+				}
+				{
+					id: "41A5817A3F72D88D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "570A6C41DF8AEBFD"
+				item: { count: 1, id: "graveless:spirit_compass" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 8.0d
+		}
+	]
+}

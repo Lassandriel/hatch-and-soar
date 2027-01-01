@@ -1,0 +1,139 @@
+{
+	icon: {
+		id: "minecraft:white_dye"
+	}
+	id: "1B11BE57206CC429"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 16
+			id: "266A70C215ECBCA0"
+			item: {
+				count: 1
+				id: "minecraft:white_dye"
+			}
+		}
+		{
+			count: 16
+			id: "65E898EA9F4A57C4"
+			item: {
+				count: 1
+				id: "minecraft:orange_dye"
+			}
+		}
+		{
+			count: 16
+			id: "408FFCB08B349EEF"
+			item: {
+				count: 1
+				id: "minecraft:magenta_dye"
+			}
+		}
+		{
+			count: 16
+			id: "0D9BDAC5A307E8A0"
+			item: {
+				count: 1
+				id: "minecraft:light_blue_dye"
+			}
+		}
+		{
+			count: 16
+			id: "7AA75CEF431B470B"
+			item: {
+				count: 1
+				id: "minecraft:yellow_dye"
+			}
+		}
+		{
+			count: 16
+			id: "220D4D320BC847F1"
+			item: {
+				count: 1
+				id: "minecraft:lime_dye"
+			}
+		}
+		{
+			count: 16
+			id: "4BCB3DDC896C074F"
+			item: {
+				count: 1
+				id: "minecraft:pink_dye"
+			}
+		}
+		{
+			count: 16
+			id: "3E8704067AF24D5A"
+			item: {
+				count: 1
+				id: "minecraft:gray_dye"
+			}
+		}
+		{
+			count: 16
+			id: "67A2AC0FB45E5E3A"
+			item: {
+				count: 1
+				id: "minecraft:light_gray_dye"
+			}
+		}
+		{
+			count: 16
+			id: "6B9A98AB1C4A992E"
+			item: {
+				count: 1
+				id: "minecraft:cyan_dye"
+			}
+		}
+		{
+			count: 16
+			id: "043EE0F4A8A8D0FB"
+			item: {
+				count: 1
+				id: "minecraft:purple_dye"
+			}
+		}
+		{
+			count: 16
+			id: "492585E9B5236C44"
+			item: {
+				count: 1
+				id: "minecraft:blue_dye"
+			}
+		}
+		{
+			count: 16
+			id: "5432A2CD57D0876E"
+			item: {
+				count: 1
+				id: "minecraft:brown_dye"
+			}
+		}
+		{
+			count: 16
+			id: "7E15753435011626"
+			item: {
+				count: 1
+				id: "minecraft:green_dye"
+			}
+		}
+		{
+			count: 16
+			id: "6FDB70CBE96BBBE6"
+			item: {
+				count: 1
+				id: "minecraft:red_dye"
+			}
+		}
+		{
+			count: 16
+			id: "3B970CBF4B7CE981"
+			item: {
+				count: 1
+				id: "minecraft:black_dye"
+			}
+		}
+	]
+	use_title: true
+}

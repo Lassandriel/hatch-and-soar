@@ -1,0 +1,16 @@
+{
+	icon: {
+		id: "icarusrewinged:membrane_bone_wings"
+	}
+	id: "55E98F3D426F369F"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ id: "6C10CB4C4BBD4DD4", item: { count: 1, id: "icarusrewinged:membrane_bone_wings" } }
+		{ id: "6E4EB0F429B4667D", item: { count: 1, id: "icarusrewinged:membrane_undead_wings" } }
+		{ id: "037E90138D806409", item: { count: 1, id: "icarusrewinged:membrane_spider_web_wings" } }
+		{ id: "20CAEF80A33F73AA", item: { count: 1, id: "icarusrewinged:membrane_slime_wings" } }
+		{ id: "6F725595B8E1A005", item: { count: 1, id: "icarusrewinged:membrane_scaly_wings" } }
+	]
+	use_title: true
+}

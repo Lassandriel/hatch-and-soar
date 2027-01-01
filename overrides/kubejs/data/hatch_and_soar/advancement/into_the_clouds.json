@@ -1,0 +1,93 @@
+{
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "dimension": "minecraft:overworld"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "dimension": "ftbteambases:lobby"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "cloud_sea:cloud"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": -2,
+                "predicate": {
+                  "block": {
+                    "blocks": "cloud_sea:cloud"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": -3,
+                "predicate": {
+                  "block": {
+                    "blocks": "cloud_sea:cloud"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": -4,
+                "predicate": {
+                  "block": {
+                    "blocks": "cloud_sea:cloud"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": -5,
+                "predicate": {
+                  "block": {
+                    "blocks": "cloud_sea:cloud"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetY": -6,
+                "predicate": {
+                  "block": {
+                    "blocks": "cloud_sea:cloud"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

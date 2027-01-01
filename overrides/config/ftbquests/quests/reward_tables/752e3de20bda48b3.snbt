@@ -1,0 +1,13 @@
+{
+	icon: {
+		id: "icarusrewinged:membrane_the_end_wings"
+	}
+	id: "752E3DE20BDA48B3"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{ id: "06A88C784DE1E49B", item: { count: 1, id: "icarusrewinged:membrane_the_end_wings" } }
+		{ id: "7A763671DE8C22D5", item: { count: 1, id: "icarusrewinged:membrane_ghostly_wings" } }
+	]
+	use_title: true
+}

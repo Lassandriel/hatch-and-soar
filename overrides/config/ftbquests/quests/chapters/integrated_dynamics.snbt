@@ -1,0 +1,605 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "integrated_dynamics"
+	group: "0D324324198E5133"
+	icon: {
+		id: "integrateddynamics:logic_programmer"
+	}
+	id: "1796E77FDAB63F26"
+	images: [
+		{
+			height: 17.792d
+			id: "020B63FF5C7E1A46"
+			image: "hatch_and_soar:textures/quests/chapter_15.png"
+			order: -2
+			rotation: 0.0d
+			width: 46.667d
+			x: 17.5d
+			y: 4.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "1B87CC3BCE89AD07"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.263d
+			x: 1.37d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "14C66BE1A5E58601"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.343d
+			x: 14.69d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "1211BDA54D22717E"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.383d
+			x: 23.85d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "28A8AE9E2D02AD60"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.223d
+			x: 30.21d
+			y: 0.67d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0BA593007704C009"]
+			id: "515B6F064F0C3ABB"
+			rewards: [
+				{
+					amount: 2L
+					id: "213E7D35C5D77EF0"
+					type: "currency"
+				}
+				{
+					id: "059616A36AD3B710"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "291979B820D3D03E"
+				item: { count: 1, id: "integrateddynamics:menril_sapling" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["515B6F064F0C3ABB"]
+			id: "4A95B1B839C3DA0B"
+			rewards: [
+				{
+					amount: 2L
+					id: "17F0A1E74760621F"
+					type: "currency"
+				}
+				{
+					id: "44B7112B9D3657ED"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				count: 16L
+				id: "1095A850CE4A9D5E"
+				item: { count: 1, id: "integrateddynamics:menril_log" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4A95B1B839C3DA0B"]
+			id: "5C0242FF28E60BE9"
+			rewards: [
+				{
+					amount: 2L
+					id: "0792CFFEE06C5CAC"
+					type: "currency"
+				}
+				{
+					id: "4FA4FADF89610860"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "7DF66540F4F17A41"
+				item: { count: 1, id: "integrateddynamics:squeezer" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5C0242FF28E60BE9"]
+			id: "6C4589BC2629271B"
+			rewards: [
+				{
+					amount: 2L
+					id: "02533CFEECBD315F"
+					type: "currency"
+				}
+				{
+					id: "53D24A4E96EDB205"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "31571A9A59182DC0"
+				item: { count: 1, id: "integrateddynamics:drying_basin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6C4589BC2629271B"]
+			id: "0955AD72A1707E51"
+			rewards: [
+				{
+					amount: 2L
+					id: "742A4245FBAB41D2"
+					type: "currency"
+				}
+				{
+					id: "4B6B138734329326"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 16L
+				id: "64E5179C4C026D3B"
+				item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0955AD72A1707E51"]
+			id: "693CC0078F760123"
+			rewards: [
+				{
+					amount: 2L
+					id: "6343C12DAABDB079"
+					type: "currency"
+				}
+				{
+					id: "5264AE422FD98980"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				count: 16L
+				id: "65423C809142409B"
+				item: { count: 1, id: "integrateddynamics:cable" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0955AD72A1707E51"]
+			id: "121A5D9E62A3F50C"
+			rewards: [
+				{
+					amount: 2L
+					id: "2537D39449E44748"
+					type: "currency"
+				}
+				{
+					id: "241C64E7CB561286"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 8L
+				id: "079D280D18C37BD1"
+				item: { count: 1, id: "integrateddynamics:variable" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["121A5D9E62A3F50C"]
+			id: "6786EE488CEFE4E5"
+			rewards: [
+				{
+					amount: 2L
+					id: "38855B5CF1367796"
+					type: "currency"
+				}
+				{
+					id: "7D7C22C9AFD2F69E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "63DD6EA21ACB2CB2"
+				item: { count: 1, id: "integrateddynamics:logic_programmer" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["693CC0078F760123"]
+			id: "7440DD3CE093CB40"
+			rewards: [
+				{
+					amount: 2L
+					id: "21DC2BCA518488ED"
+					type: "currency"
+				}
+				{
+					id: "7B89E64239A94F8C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "2415E8FC4D5E1393"
+				item: { count: 1, id: "integrateddynamics:part_inventory_reader" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6786EE488CEFE4E5"
+				"7440DD3CE093CB40"
+			]
+			id: "536EFAD761BB5EFE"
+			rewards: [
+				{
+					amount: 2L
+					id: "145C6F25D0D50822"
+					type: "currency"
+				}
+				{
+					id: "10396DF3A4337CD4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "2E823B5F07245C41"
+				item: { count: 1, id: "integrateddynamics:part_display_panel" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"6786EE488CEFE4E5"
+				"7440DD3CE093CB40"
+			]
+			id: "31FAA25F1C94DE8D"
+			rewards: [
+				{
+					amount: 2L
+					id: "0FAD3CEAC6E4424A"
+					type: "currency"
+				}
+				{
+					id: "0D930E46B1CC9172"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "1C718CEF4588731E"
+				item: { count: 1, id: "integrateddynamics:part_redstone_writer" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6786EE488CEFE4E5"]
+			id: "0A63400D50F8FC38"
+			rewards: [
+				{
+					amount: 2L
+					id: "31FC97D27C5C179A"
+					type: "currency"
+				}
+				{
+					id: "4808582022C725E1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "14CA8D73E3F17611"
+				item: { count: 1, id: "integrateddynamics:variablestore" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6C4589BC2629271B"]
+			id: "75A445924ADCDFEA"
+			rewards: [
+				{
+					amount: 2L
+					id: "66B5F1BD42B3C7D2"
+					type: "currency"
+				}
+				{
+					id: "3179C7C7043F197A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [
+				{
+					id: "350817234FA0B9DF"
+					item: { count: 1, id: "integrateddynamics:mechanical_squeezer" }
+					type: "item"
+				}
+				{
+					id: "6995ECDD8178ABBA"
+					item: { count: 1, id: "integrateddynamics:mechanical_drying_basin" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["693CC0078F760123"]
+			hide_dependency_lines: true
+			id: "7D978206F25AABD4"
+			rewards: [
+				{
+					amount: 2L
+					id: "6FB9677BB32E1D83"
+					type: "currency"
+				}
+				{
+					id: "5470809FFD77AB02"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "53673AAC2AC5254E"
+				item: { count: 1, id: "integratedtunnels:part_importer_item" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7D978206F25AABD4"]
+			id: "0E0E38BBB1F8156D"
+			rewards: [
+				{
+					amount: 2L
+					id: "13D4C7F902D74467"
+					type: "currency"
+				}
+				{
+					id: "527352649433D0B2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "5624D08EE5ACFA9E"
+				item: { count: 1, id: "integratedtunnels:part_exporter_item" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0E0E38BBB1F8156D"]
+			id: "5EDBC12B880059AD"
+			rewards: [
+				{
+					amount: 2L
+					id: "471D491C4AC8455D"
+					type: "currency"
+				}
+				{
+					id: "6787E93708BDA27B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "19D6EA317DCB35CE"
+				item: { count: 1, id: "integratedtunnels:part_exporter_world_block" }
+				type: "item"
+			}]
+			x: 33.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0E0E38BBB1F8156D"]
+			id: "5B9B2D29B6FA56AE"
+			rewards: [
+				{
+					amount: 2L
+					id: "26CEACFBCAD3AEDB"
+					type: "currency"
+				}
+				{
+					id: "7C6F772A622B43B5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "2F0919CF8428180F"
+				item: { count: 1, id: "integratedtunnels:part_importer_world_block" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["536EFAD761BB5EFE"]
+			icon: {
+				id: "integrateddynamics:part_display_panel"
+			}
+			id: "7698AE3AEAA6B454"
+			rewards: [
+				{
+					amount: 10L
+					id: "2FA2BA886A8FC016"
+					type: "currency"
+				}
+				{
+					id: "3D07E0029FFC587C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tags: ["nh_item"]
+			tasks: [{
+				advancement: "hatch_and_soar:show_your_storage"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:part_display_panel"
+				}
+				id: "7DD64DF18A55366C"
+				type: "advancement"
+			}]
+			x: 23.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7698AE3AEAA6B454"]
+			id: "3A841E130CD51CF7"
+			rewards: [
+				{
+					amount: 2L
+					id: "6AC2FF93BE0F8FA9"
+					type: "currency"
+				}
+				{
+					id: "77BCB17160CB3F40"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "6F8449BF16A5620F"
+				item: { count: 1, id: "integratedcrafting:part_interface_crafting" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 4.0d
+		}
+	]
+}

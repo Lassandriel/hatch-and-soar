@@ -1,0 +1,14 @@
+{
+	icon: {
+		id: "icarusrewinged:feathered_flame_wings"
+	}
+	id: "733C57AF0F690EC2"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "4D3FAC6238B923C7", item: { count: 1, id: "icarusrewinged:feathered_flame_wings" } }
+		{ id: "6B2546082F0562AE", item: { count: 1, id: "icarusrewinged:feathered_soulflame_wings" } }
+		{ id: "5C6BF93A40CACA92", item: { count: 1, id: "icarusrewinged:membrane_demonic_wings" } }
+	]
+	use_title: true
+}

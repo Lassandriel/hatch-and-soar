@@ -1,0 +1,461 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "neural_networks"
+	group: "66C21EC468820699"
+	icon: {
+		id: "hostilenetworks:sim_chamber"
+	}
+	id: "71B6295A0B8F6396"
+	images: [
+		{
+			height: 20.125d
+			id: "6F128BE08573DB82"
+			image: "hatch_and_soar:textures/quests/chapter_07.png"
+			order: -2
+			rotation: 0.0d
+			width: 32.667d
+			x: 11.5d
+			y: 5.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "49C653846EEB14AC"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.663d
+			x: 1.97d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "13AA5CA11AF20962"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.383d
+			x: 7.85d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "40E7B7DD2082B8E2"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.503d
+			x: 18.33d
+			y: 0.67d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3E2839E88A44F4F8"]
+			id: "3FCD0034D7A77480"
+			rewards: [
+				{
+					amount: 2L
+					id: "5F70686F2B32650B"
+					type: "currency"
+				}
+				{
+					id: "1A61BC0821437857"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				id: "4766EB827F6D5905"
+				item: { count: 1, id: "hostilenetworks:deep_learner" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3FCD0034D7A77480"]
+			id: "1E924259DD60E82C"
+			rewards: [
+				{
+					amount: 2L
+					id: "714CDDB1A1840BC9"
+					type: "currency"
+				}
+				{
+					id: "3AEA893BC857BFBD"
+					item: {
+						count: 1
+						id: "hostilenetworks:blank_data_model"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "4E0DAAFB1BAAE4EC"
+				item: { count: 1, id: "hostilenetworks:blank_data_model" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1E924259DD60E82C"]
+			id: "1CC2179820EB0579"
+			rewards: [
+				{
+					amount: 2L
+					id: "1E7C35F221AB0CFB"
+					type: "currency"
+				}
+				{
+					id: "57F920943BAFF80C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "1FD2E7A15B4A0ABC"
+				item: { components: { "hostilenetworks:data_model": "hostilenetworks:chicken" }, count: 1, id: "hostilenetworks:data_model" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3FCD0034D7A77480"]
+			id: "0E95AFEDDD420C36"
+			rewards: [
+				{
+					amount: 2L
+					id: "142A9C6960BD37F1"
+					type: "currency"
+				}
+				{
+					id: "2DE7E60787BD3E76"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				count: 16L
+				id: "25EA70BC55273576"
+				item: { count: 1, id: "hostilenetworks:prediction_matrix" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0E95AFEDDD420C36"]
+			id: "22D3DE4508BC40AF"
+			rewards: [
+				{
+					amount: 2L
+					id: "2BC5E5F5EBEF47C3"
+					type: "currency"
+				}
+				{
+					count: 4
+					id: "30612CE3DC0CEEE8"
+					item: {
+						count: 1
+						id: "mcwlights:white_lamp"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [{
+				id: "24FA43B62D3018F9"
+				item: { count: 1, id: "hostilenetworks:sim_chamber" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22D3DE4508BC40AF"]
+			id: "3983A56610D036B7"
+			rewards: [
+				{
+					amount: 2L
+					id: "003118A9F355DBFB"
+					type: "currency"
+				}
+				{
+					id: "77011C844F080000"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				count: 16L
+				id: "6D0D7841419235DC"
+				item: { count: 1, id: "hostilenetworks:overworld_prediction" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3983A56610D036B7"]
+			id: "52C7999B3D9F40C0"
+			rewards: [
+				{
+					amount: 2L
+					id: "17D16ED859E1CEFC"
+					type: "currency"
+				}
+				{
+					id: "257F2A819AD06A78"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "5978C574F284153A"
+				item: { count: 1, id: "hostilenetworks:nether_prediction" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3983A56610D036B7"]
+			id: "7A1FF684AE574D36"
+			rewards: [
+				{
+					amount: 2L
+					id: "72BEED84ED7FC277"
+					type: "currency"
+				}
+				{
+					id: "4411844530CF82FF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [{
+				id: "7DBA0B789B8B2883"
+				item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E924259DD60E82C"]
+			id: "0D90D32E3DA87B62"
+			rewards: [
+				{
+					amount: 2L
+					id: "30403C67BE5D6211"
+					type: "currency"
+				}
+				{
+					id: "274928E21788493C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "1806E541A20642E5"
+				item: { components: { "hostilenetworks:data_model": "hostilenetworks:zombie" }, count: 1, id: "hostilenetworks:data_model" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1E924259DD60E82C"]
+			id: "53BC47CE8C285ECA"
+			rewards: [
+				{
+					amount: 2L
+					id: "559E528086356EB3"
+					type: "currency"
+				}
+				{
+					id: "26EE368256039BC5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "31FAC5CF0A68910D"
+				item: { count: 1, id: "neuralores:ore_model_framework" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"53BC47CE8C285ECA"
+				"7A1FF684AE574D36"
+			]
+			id: "7EFE29AD34679B2E"
+			rewards: [
+				{
+					amount: 30L
+					id: "77F7CDF154B8ED3E"
+					type: "currency"
+				}
+				{
+					count: 16
+					id: "786232BA3F074E4B"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [
+				{
+					id: "70EE512ECA44F35F"
+					item: { components: { "hostilenetworks:data_model": "neuralores:vanilla/iron_ore" }, count: 1, id: "hostilenetworks:data_model" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2B9CAADE0FB380CA"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7EFE29AD34679B2E"]
+			id: "4154BDAF92F1DBA9"
+			rewards: [
+				{
+					amount: 2L
+					id: "36354A69AC50E1AD"
+					type: "currency"
+				}
+				{
+					id: "01DB856B70E3C687"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [
+				{
+					id: "4BEF153493A36F21"
+					item: { count: 1, id: "neuralores:upgrade_rack" }
+					type: "item"
+				}
+				{
+					id: "7DE3A7298B8FB2E3"
+					item: { count: 1, id: "neuralores:power_regulator" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4154BDAF92F1DBA9"]
+			id: "2FCBF4CDCD5C2075"
+			rewards: [
+				{
+					amount: 2L
+					id: "4EFF3E91B77C1D9E"
+					type: "currency"
+				}
+				{
+					id: "1E042AA65794029B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "26F9530F609CA77A"
+				item: { count: 1, id: "neuralores:parallel_processor" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 4.0d
+		}
+	]
+}

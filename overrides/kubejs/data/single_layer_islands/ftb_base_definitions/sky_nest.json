@@ -1,0 +1,23 @@
+{
+ "id": "single_layer_islands:sky_nest",
+ "display": {
+  "description": "Sky Nest: your own island world",
+  "author": "Lassandriel",
+  "display_order": 0,
+  "preview_image": "single_layer_islands:textures/gui/sky_nest.png"
+ },
+ "construction": {
+  "structure_location": "single_layer_islands:start_nest",
+  "y_pos": 270,
+  "include_entities": false
+ },
+ "spawn_offset": [
+  0,
+  0,
+  0
+ ],
+ "dimension": {
+  "private": true,
+  "dimension_type": "minecraft:overworld"
+ }
+}

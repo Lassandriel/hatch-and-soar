@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "icarusrewinged:zanzas_butterfly_purple_wings"
+	}
+	id: "340E284077F9E609"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{ id: "45E281FF5BF32C1C", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_purple_wings" } }
+		{ id: "0F63C85FE981EB07", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_dark_wings" } }
+		{ id: "182D110CCA4C7CD6", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_darkpink_wings" } }
+		{ id: "08BB3E9AE249B3CD", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_pink_wings" } }
+		{ id: "60D740A3D17600A4", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_green_wings" } }
+		{ id: "7524F97D3FA1A881", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_yellow_wings" } }
+		{ id: "72C656AD035CFB14", item: { count: 1, id: "icarusrewinged:zanzas_butterfly_blue_wings" } }
+	]
+	use_title: true
+}

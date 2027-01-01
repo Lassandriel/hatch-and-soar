@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "icarusrewinged:feathered_bloody_black_wings"
+	}
+	id: "5DE78FAB9B6838D8"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "0D20DC8FDE159FC4", item: { count: 1, id: "icarusrewinged:feathered_bloody_black_wings" } }
+		{ id: "1795FC5F974DEF1A", item: { count: 1, id: "icarusrewinged:feathered_burned_black_wings" } }
+		{ id: "1C161D42A928CC2C", item: { count: 1, id: "icarusrewinged:feathered_gilded_black_wings" } }
+		{ id: "40596370E1198F70", item: { count: 1, id: "icarusrewinged:feathered_frostbitten_black_wings" } }
+		{ id: "46F3336A80FE9D1B", item: { count: 1, id: "icarusrewinged:feathered_mossy_black_wings" } }
+		{ id: "1376545B35066FEE", item: { count: 1, id: "icarusrewinged:membrane_bloody_black_wings" } }
+		{ id: "285282B6502D84AD", item: { count: 1, id: "icarusrewinged:membrane_burned_black_wings" } }
+		{ id: "66E832FF543D0D6A", item: { count: 1, id: "icarusrewinged:membrane_gilded_black_wings" } }
+		{ id: "2898C8033542A7C6", item: { count: 1, id: "icarusrewinged:membrane_frostbitten_black_wings" } }
+		{ id: "60632D0D4F0E2E43", item: { count: 1, id: "icarusrewinged:membrane_mossy_black_wings" } }
+	]
+	use_title: true
+}

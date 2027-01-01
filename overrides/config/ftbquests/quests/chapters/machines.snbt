@@ -1,0 +1,521 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "machines"
+	group: "66C21EC468820699"
+	icon: {
+		id: "oritech:pulverizer_block"
+	}
+	id: "675B50C162D688AE"
+	images: [
+		{
+			height: 22.458d
+			id: "47A2154ADE108385"
+			image: "hatch_and_soar:textures/quests/chapter_05.png"
+			order: -2
+			rotation: 0.0d
+			width: 28.0d
+			x: 9.5d
+			y: 6.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "2E2AB45934E944C0"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.983d
+			x: 1.25d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "09FF811EC5535116"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.823d
+			x: 9.61d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "3266F894A9E1A8AC"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.223d
+			x: 16.21d
+			y: 0.67d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3E2839E88A44F4F8"]
+			id: "5F66A679212DA28F"
+			rewards: [
+				{
+					amount: 2L
+					id: "5ECDCCEE31A6D369"
+					type: "currency"
+				}
+				{
+					count: 8
+					id: "5B62598D08554D96"
+					item: {
+						count: 1
+						id: "hearth_and_timber:dark_oak_beam"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [
+				{
+					count: 16L
+					icon: {
+						id: "ftbmaterials:steel_ingot"
+					}
+					id: "6F7173FA4E541616"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 16L
+					icon: {
+						id: "ftbmaterials:electrum_ingot"
+					}
+					id: "3AF020539C33F1EE"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/electrum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5F66A679212DA28F"]
+			id: "02D5917E1098DFBF"
+			rewards: [
+				{
+					amount: 2L
+					id: "1E24C8E6F94B4A15"
+					type: "currency"
+				}
+				{
+					id: "175377ECB09CE3C2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				count: 8L
+				id: "71521D523762D472"
+				item: { count: 1, id: "oritech:machine_core_1" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5F66A679212DA28F"
+				"3E1F5D49D72949B4"
+			]
+			id: "348DC5328C050E79"
+			rewards: [
+				{
+					amount: 2L
+					id: "7B746D5C5D1C852D"
+					type: "currency"
+				}
+				{
+					id: "429D357BD8D3BA66"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				count: 8L
+				id: "5A63678D439AF7EF"
+				item: { count: 1, id: "oritech:magnetic_coil" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["348DC5328C050E79"]
+			id: "44FD2CA6EC7659FE"
+			rewards: [
+				{
+					amount: 2L
+					id: "46B8921B188A2DD5"
+					type: "currency"
+				}
+				{
+					id: "4BB5AAF5587AF4AA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				count: 2L
+				id: "00DEF470F5CEFFAA"
+				item: { count: 1, id: "oritech:motor" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["348DC5328C050E79"]
+			id: "1F3FC193A1FCE556"
+			rewards: [
+				{
+					amount: 2L
+					id: "6785C2522093C303"
+					type: "currency"
+				}
+				{
+					count: 4
+					id: "1133AEEA5264197A"
+					item: {
+						count: 1
+						id: "mcwlights:white_lamp"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "1DD29FA18DD7857E"
+				item: { count: 1, id: "oritech:basic_generator_block" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5F66A679212DA28F"]
+			id: "2330AFD840934138"
+			rewards: [
+				{
+					amount: 2L
+					id: "165C09A26DB89B45"
+					type: "currency"
+				}
+				{
+					id: "557002ADE15F79D2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [
+				{
+					count: 16L
+					id: "2AFEF0CD970B388F"
+					item: { count: 1, id: "oritech:energy_pipe" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "45C29F7004705F02"
+					item: { count: 1, id: "oritech:item_pipe" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F66A679212DA28F"]
+			hide_dependent_lines: true
+			id: "6E327A93E105C29A"
+			rewards: [
+				{
+					amount: 2L
+					id: "4BE651C2F1F7C678"
+					type: "currency"
+				}
+				{
+					id: "36BBA74D227A2B96"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				count: 8L
+				id: "1D7805173D7AF208"
+				item: { count: 1, id: "oritech:machine_plating_block" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["44FD2CA6EC7659FE"]
+			id: "6A7FF26219925D65"
+			rewards: [
+				{
+					amount: 2L
+					id: "35FD49FE5F262532"
+					type: "currency"
+				}
+				{
+					id: "6857FC0B0A28C553"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: [
+				"nh_machine"
+				"nh_main"
+			]
+			tasks: [{
+				id: "286F33CC7E00F028"
+				item: { count: 1, id: "oritech:pulverizer_block" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"348DC5328C050E79"
+				"19F88413C8FFFA7B"
+			]
+			hide_dependency_lines: true
+			id: "68FE52FF5DBB9AC0"
+			rewards: [
+				{
+					amount: 2L
+					id: "4D18CBF01D907685"
+					type: "currency"
+				}
+				{
+					id: "242F2E9BEEAC412D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "1DCCF8D901F19532"
+				item: { count: 1, id: "oritech:powered_furnace_block" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["44FD2CA6EC7659FE"]
+			id: "553324443CD85847"
+			rewards: [
+				{
+					amount: 2L
+					id: "0BA522D176FFDC3C"
+					type: "currency"
+				}
+				{
+					id: "55C64F6A8621996D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "527FC0C8EE9CA498"
+				item: { count: 1, id: "oritech:foundry_block" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"44FD2CA6EC7659FE"
+				"6E327A93E105C29A"
+			]
+			hide_dependency_lines: true
+			id: "3680908D1B1EC2DD"
+			rewards: [
+				{
+					amount: 20L
+					id: "0BE5C136AA2FF032"
+					type: "currency"
+				}
+				{
+					count: 16
+					id: "25E579A769363294"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "32E65EEB9A7A7834"
+				item: { count: 1, id: "oritech:treefeller_block" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"1F3FC193A1FCE556"
+				"6E327A93E105C29A"
+				"69C1BFA47A1943E8"
+			]
+			id: "5035B31DD3791663"
+			rewards: [
+				{
+					amount: 2L
+					id: "3671CC15B38B823D"
+					type: "currency"
+				}
+				{
+					id: "0C2AEFDA0D1B456E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tags: ["nh_machine"]
+			tasks: [{
+				id: "69AC93BF929F695B"
+				item: { count: 1, id: "oritech:lava_generator_block" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5F66A679212DA28F"]
+			id: "1CC46608FB21A401"
+			rewards: [
+				{
+					amount: 2L
+					id: "6752CAC6D816CC75"
+					type: "currency"
+				}
+				{
+					id: "093444B0B7C39726"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [
+				{
+					id: "2DA2F975BE7A033E"
+					item: { count: 1, id: "easy_mob_farm:enduring_capture_net" }
+					type: "item"
+				}
+				{
+					id: "6A2A641A0BEC380E"
+					item: { count: 1, id: "easy_mob_farm:animal_plains_farm" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6A7FF26219925D65"
+				"68FE52FF5DBB9AC0"
+			]
+			id: "37014D9D58E11F2C"
+			rewards: [
+				{
+					amount: 20L
+					id: "1DE45C4D0EC4C549"
+					type: "currency"
+				}
+				{
+					count: 8
+					id: "699501995AF501C4"
+					item: {
+						count: 1
+						id: "connectedglass:borderless_glass"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tags: [
+				"nh_item"
+				"nh_main"
+			]
+			tasks: [{
+				count: 256L
+				id: "4BB95907D0165502"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 6.0d
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+	icon: {
+		id: "icarus:white_mechanical_feathered_wings"
+	}
+	id: "376A5041CBC70EB9"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ id: "0272CDAAA7ACD6B7", item: { count: 1, id: "icarus:white_mechanical_feathered_wings" } }
+		{ id: "32EE738FAC173F91", item: { count: 1, id: "icarus:orange_mechanical_feathered_wings" } }
+		{ id: "3587BFC5369DDEB8", item: { count: 1, id: "icarus:magenta_mechanical_feathered_wings" } }
+		{ id: "73832336D8AD9ECA", item: { count: 1, id: "icarus:light_blue_mechanical_feathered_wings" } }
+		{ id: "440F54786F81BB4A", item: { count: 1, id: "icarus:yellow_mechanical_feathered_wings" } }
+		{ id: "6B38043F3ADB6462", item: { count: 1, id: "icarus:lime_mechanical_feathered_wings" } }
+		{ id: "1F1843335CBB7D4A", item: { count: 1, id: "icarus:pink_mechanical_feathered_wings" } }
+		{ id: "74E50ADCAE6D567C", item: { count: 1, id: "icarus:gray_mechanical_feathered_wings" } }
+		{ id: "4585D4F0338A7744", item: { count: 1, id: "icarus:light_gray_mechanical_feathered_wings" } }
+		{ id: "38B4E4E2CBB8E59D", item: { count: 1, id: "icarus:cyan_mechanical_feathered_wings" } }
+		{ id: "1F1D9CDF18573FB5", item: { count: 1, id: "icarus:purple_mechanical_feathered_wings" } }
+		{ id: "5D9DA92762D3BE82", item: { count: 1, id: "icarus:blue_mechanical_feathered_wings" } }
+		{ id: "59D18B3614C4AC1F", item: { count: 1, id: "icarus:brown_mechanical_feathered_wings" } }
+		{ id: "2CDCDA07047826EA", item: { count: 1, id: "icarus:green_mechanical_feathered_wings" } }
+		{ id: "613F93E62A67C8D1", item: { count: 1, id: "icarus:red_mechanical_feathered_wings" } }
+		{ id: "4515AF64BB831E0C", item: { count: 1, id: "icarus:black_mechanical_feathered_wings" } }
+		{ id: "4F8B91D7C7B64B7F", item: { count: 1, id: "icarus:white_mechanical_leather_wings" } }
+		{ id: "73C4D639D60BE257", item: { count: 1, id: "icarus:orange_mechanical_leather_wings" } }
+		{ id: "234B90ED5C99A650", item: { count: 1, id: "icarus:magenta_mechanical_leather_wings" } }
+		{ id: "6E30458510F969DA", item: { count: 1, id: "icarus:light_blue_mechanical_leather_wings" } }
+		{ id: "7941A93EF6FCC9F4", item: { count: 1, id: "icarus:yellow_mechanical_leather_wings" } }
+		{ id: "37C8B85A0AF44B97", item: { count: 1, id: "icarus:lime_mechanical_leather_wings" } }
+		{ id: "41BA5C26F1FBC078", item: { count: 1, id: "icarus:pink_mechanical_leather_wings" } }
+		{ id: "1A51777B3C09D613", item: { count: 1, id: "icarus:gray_mechanical_leather_wings" } }
+		{ id: "096C3E03A402E1A5", item: { count: 1, id: "icarus:light_gray_mechanical_leather_wings" } }
+		{ id: "144BAF533B4048CD", item: { count: 1, id: "icarus:cyan_mechanical_leather_wings" } }
+		{ id: "06255191F39C3FE6", item: { count: 1, id: "icarus:purple_mechanical_leather_wings" } }
+		{ id: "2C8931F0CDE8559E", item: { count: 1, id: "icarus:blue_mechanical_leather_wings" } }
+		{ id: "17DB6FBB50843996", item: { count: 1, id: "icarus:brown_mechanical_leather_wings" } }
+		{ id: "0BFED9CD1F90A331", item: { count: 1, id: "icarus:green_mechanical_leather_wings" } }
+		{ id: "262A90CACDB84035", item: { count: 1, id: "icarus:red_mechanical_leather_wings" } }
+		{ id: "4FFC22E53A272643", item: { count: 1, id: "icarus:black_mechanical_leather_wings" } }
+	]
+	use_title: true
+}

@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "icarusrewinged:feathered_sunflower_wings"
+	}
+	id: "659B74E741DC884A"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{ id: "6B2BF2089DBD7C0A", item: { count: 1, id: "icarusrewinged:feathered_sunflower_wings" } }
+		{ id: "632F5AC4B9856978", item: { count: 1, id: "icarusrewinged:feathered_cherry_wings" } }
+		{ id: "63A0D44622E85EA1", item: { count: 1, id: "icarusrewinged:feathered_snowy_wings" } }
+		{ id: "18ED3F4F3DF722A7", item: { count: 1, id: "icarusrewinged:feathered_darkforest_wings" } }
+		{ id: "1E55B3F3B1F4CC50", item: { count: 1, id: "icarusrewinged:feathered_sand_wings" } }
+		{ id: "080401AA614C859B", item: { count: 1, id: "icarusrewinged:feathered_clearsky_wings" } }
+		{ id: "5401DA6030F9B8CA", item: { count: 1, id: "icarusrewinged:feathered_midnight_wings" } }
+	]
+	use_title: true
+}

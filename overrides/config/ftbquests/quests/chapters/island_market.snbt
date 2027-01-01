@@ -1,0 +1,1431 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	default_repeatable_quest: true
+	disable_toast: true
+	filename: "island_market"
+	group: ""
+	icon: {
+		id: "magic_coins:gold_coin"
+	}
+	id: "4558C821A143B208"
+	images: [
+		{
+			height: 22.458d
+			id: "05DE4E7440830264"
+			image: "hatch_and_soar:textures/quests/chapter_11.png"
+			order: -2
+			rotation: 0.0d
+			width: 46.083d
+			x: 17.25d
+			y: 6.025d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "2AE8C8C45DD3284F"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.383d
+			x: 1.85d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "62E3A5B7AB266983"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.943d
+			x: 8.09d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "0198C7D39214A044"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.223d
+			x: 14.21d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "717C70E77FDAEA20"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.663d
+			x: 19.97d
+			y: 0.67d
+		}
+		{
+			color: 10517084
+			height: 0.583d
+			id: "5178C313369A5FD8"
+			image: "minecraft:block/white_concrete"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "start"
+			text_inset: 2
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.983d
+			x: 24.75d
+			y: 0.67d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["5BD650D1BD579D00"]
+			hide_dependent_lines: true
+			id: "5D85D53ACABC52D7"
+			rewards: [{
+				amount: 5L
+				id: "144D0635D086228D"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 2.0d
+			tags: ["nh_item"]
+			tasks: [{
+				consume_items: false
+				id: "1D8A19B8EBE38B1D"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			id: "6414B5571BA06B70"
+			rewards: [{
+				amount: 2L
+				id: "35472A7BB6E3505D"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 256L
+				id: "20D8A2CA311717E3"
+				item: { count: 1, id: "chicken_roost:wood_essence" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"1693450F60551D86"
+			]
+			id: "1556B7D4F3532A5D"
+			rewards: [{
+				amount: 5L
+				id: "15AAA02EA908CC59"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 256L
+				icon: {
+					id: "minecraft:iron_ingot"
+				}
+				id: "2EF32A11E4CD12EC"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/iron)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"469D825C8680DCA2"
+			]
+			id: "4B2C8A668AE9669B"
+			rewards: [{
+				amount: 10L
+				id: "55FF337B8C248E72"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 256L
+				icon: {
+					id: "minecraft:gold_ingot"
+				}
+				id: "7D825352EB317D7B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/gold)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"224081A5BE6EC1F8"
+			]
+			id: "5BC813D58ECB8A19"
+			rewards: [{
+				amount: 20L
+				id: "2B95575E66B77D33"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 64L
+				id: "4E851D825136CDCB"
+				item: { count: 1, id: "minecraft:diamond" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			hide_dependent_lines: true
+			id: "220883AC4F080198"
+			rewards: [{
+				amount: 1L
+				id: "1C4AAC0DC56A4204"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 8L
+				id: "0DFD5881AB693201"
+				item: { count: 1, id: "farm_and_charm:potato_soup" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"3E2839E88A44F4F8"
+			]
+			id: "651F1D030F387617"
+			rewards: [{
+				amount: 2L
+				id: "2E8510AD7B2A4C19"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "6B23438294FDB651"
+				type: "forge_energy"
+				value: 1000000L
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"320B771B7F8450C1"
+			]
+			id: "77616599D6F727A3"
+			rewards: [{
+				amount: 2L
+				id: "1DC2AE4A190F3CBA"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				fluid: {
+					amount: 100000
+					id: "minecraft:lava"
+				}
+				id: "709F5EF5538AC055"
+				type: "fluid"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"6AF465BA9FF73438"
+			]
+			id: "0CE41E3BF6955E80"
+			rewards: [{
+				amount: 2L
+				id: "6A3F971C36FADDFD"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 256L
+				icon: {
+					id: "industrialforegoing:plastic"
+				}
+				id: "6DA8D5229AB10AFC"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:plastics)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"5D85D53ACABC52D7"
+				"44BA6BB854C2658C"
+			]
+			id: "7C6F20B89077A4BB"
+			rewards: [{
+				amount: 3L
+				id: "50144F97BA1ABE65"
+				type: "currency"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 512L
+				icon: {
+					id: "ftbmaterials:steel_ingot"
+				}
+				id: "51A5293BC1AB70F1"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "5FE499084F6BFEC6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C6F6F103FBE3E5D"
+				table_id: 7620717566540739767L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "412794CB5C25ABA9"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "mcwroofs:oak_roof"
+			}
+			id: "6CA44262DA2ABC35"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45F25601AF4DA727"
+				table_id: 2808393468587398877L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "6DA79BA611D13875"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:white_dye"
+			}
+			id: "38D3EC1AED920271"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D82D6AD4BBDA60D"
+				table_id: 1950549395043566633L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "65EB7F658F821A00"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:sunflower"
+			}
+			id: "292C95077C499CED"
+			rewards: [{
+				command: "/weather clear"
+				feedback_message: "The sky clears up."
+				id: "4EC6E7BCD5606169"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "702353A7A0978C68"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "542D41866EE57A3F"
+			rewards: [{
+				id: "29E7DADC66EA6D70"
+				item: {
+					count: 1
+					id: "minecraft:name_tag"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "7748B52897EAAC4B"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:wandering_trader_spawn_egg"
+			}
+			id: "1AC62D32CF510765"
+			rewards: [{
+				command: "/execute at @s run summon minecraft:wandering_trader ~ ~ ~"
+				feedback_message: "A Wandering Trader arrives."
+				id: "49FB7BE84B8C5EE0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "79D8BDC5FBB1D359"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:allay_spawn_egg"
+			}
+			id: "172536F0ADCC74AC"
+			rewards: [{
+				command: "/execute at @s run summon minecraft:allay ~ ~ ~"
+				feedback_message: "An Allay appears."
+				id: "59AD3D2E1A4B6790"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "146D610566BEB881"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "3DD5B1D72D8135C9"
+			rewards: [{
+				count: 4
+				id: "4A256984EB41B10A"
+				item: {
+					count: 1
+					id: "minecraft:phantom_membrane"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "7E47E96822B909F6"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["508CA9DEB11E2868"]
+			icon: {
+				id: "chicken_roost:c_feather"
+			}
+			id: "5F851751D72B8598"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58EEAFAE80ACC01B"
+				table_id: 8670478219733374997L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "5214A0208D902D50"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B29BE96D9AA3D4F"]
+			icon: {
+				id: "ae2:silicon_press"
+			}
+			id: "2F658A367A943F32"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "477BD2A1E93382C8"
+				table_id: 4771092867867127501L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "3AD753126DEBBC12"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3E2839E88A44F4F8"]
+			icon: {
+				id: "ae2:flawless_budding_quartz"
+			}
+			id: "650EEB72079AF5AA"
+			rewards: [
+				{
+					id: "65EA1BEC1E475DCA"
+					item: {
+						count: 1
+						id: "ae2:flawless_budding_quartz"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7CF872065B389C63"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "266CE3E602DE4E7C"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["51E8C6A5219D5461"]
+			icon: {
+				id: "powah:uraninite"
+			}
+			id: "45EB02830011798E"
+			rewards: [{
+				count: 8
+				id: "208C263ADB61B54A"
+				item: {
+					count: 1
+					id: "powah:uraninite"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "572D1B0F16AC127E"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A1FF684AE574D36"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "62425E99E4A26393"
+			rewards: [{
+				count: 4
+				id: "18E4EF2E0140FBF3"
+				item: {
+					count: 1
+					id: "minecraft:echo_shard"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "621C1EF09306D224"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["65EC85FC30B1A82A"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "05998F3AA41BF7FB"
+			rewards: [{
+				id: "0277CB271551BD36"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "3F979938ED1374CE"
+				item: { count: 1, id: "magic_coins:crystal_coin" }
+				type: "item"
+			}]
+			x: 20.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BA593007704C009"]
+			icon: {
+				id: "replication:raw_replica"
+			}
+			id: "27016F6E5F172D03"
+			rewards: [{
+				count: 8
+				id: "0F21AA37CFBE5E2C"
+				item: {
+					count: 1
+					id: "replication:raw_replica"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "3E3F150C70055356"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0BA593007704C009"]
+			icon: {
+				id: "integrateddynamics:menril_sapling"
+			}
+			id: "4893AC9F473B9881"
+			rewards: [{
+				count: 2
+				id: "545EE887D4510CED"
+				item: {
+					count: 1
+					id: "integrateddynamics:menril_sapling"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "48354C8DE5095476"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6A0FE02FAD506E58"]
+			icon: {
+				id: "ftbmaterials:fluorite_gem"
+			}
+			id: "28AB8743AB1C3742"
+			rewards: [{
+				count: 8
+				id: "50162847FFFABB2C"
+				item: {
+					count: 1
+					id: "ftbmaterials:fluorite_gem"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "0F17266668DC38FC"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["5D85D53ACABC52D7"]
+			icon: {
+				id: "minecraft:horse_spawn_egg"
+			}
+			id: "1D827DE07D9CF9F3"
+			rewards: [{
+				id: "7E6FC57E9AC08F3A"
+				item: {
+					count: 1
+					id: "minecraft:horse_spawn_egg"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "086FBF9488CE9719"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["549DAC2417EDAA88"]
+			icon: {
+				id: "icarus:white_feathered_wings"
+			}
+			id: "7755E89AF82B1D8B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1765CF074B308DCA"
+				table_id: 1640293852168783973L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "76F0471138B7F20A"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15A54F5BFF80CA48"]
+			icon: {
+				id: "icarusrewinged:feathered_gradient_white_wings"
+			}
+			id: "09843427D1FA60E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "775D360D0716CC80"
+				table_id: 3754724265447646380L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "0AA24D9C994884C3"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["71313B2C95926DC7"]
+			icon: {
+				id: "icarusrewinged:membrane_gradient_pink_wings"
+			}
+			id: "49029198504627C9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D54B545CFD20F9F"
+				table_id: 2631113707689139743L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "2E015E87C14F27B6"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3127B6A817C71B1C"]
+			icon: {
+				id: "icarusrewinged:membrane_honey_wings"
+			}
+			id: "031D615F901B30D1"
+			rewards: [{
+				id: "0D3EC1C186145799"
+				item: {
+					count: 1
+					id: "icarusrewinged:membrane_honey_wings"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "0BE98CCB06EBCC29"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["646EBE36F1D923F5"]
+			icon: {
+				id: "icarus:white_mechanical_feathered_wings"
+			}
+			id: "173533DC71C57005"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20265BD4EB399DCA"
+				table_id: 3993092263139282617L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "078E81C279B37E08"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["28C566E333E9CAA2"]
+			icon: {
+				id: "icarus:white_light_wings"
+			}
+			id: "6E67B71905A6C84A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "436B1685B58FB7E2"
+				table_id: 9118320953723096148L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "2E9FC14965C2832C"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3A85B19028AF5980"]
+			icon: {
+				id: "icarusrewinged:feathered_sunflower_wings"
+			}
+			id: "1555EDAFF6DF7B9A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2AD95DDF4AE3D4F8"
+				table_id: 7321574155812112458L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "2D8953EDEB79B2B1"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5E3B86D9D48851D0"]
+			icon: {
+				id: "icarusrewinged:zanzas_butterfly_purple_wings"
+			}
+			id: "39D49C87D429DDF8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57C1BBD8A5E683F7"
+				table_id: 3750979797002085897L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 5L
+				id: "0601D5FAEC67CDE4"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4A814DB46A3D9F1C"]
+			icon: {
+				id: "icarusrewinged:membrane_copper_wings"
+			}
+			id: "4C065A70664BA95C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21E4DA20DE12B012"
+				table_id: 199868257712060740L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "292698A764BA6B80"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3440F6612A01C80B"]
+			icon: {
+				id: "icarusrewinged:feathered_seafoam_wings"
+			}
+			id: "1747EA0401A391E2"
+			rewards: [{
+				id: "69A1345EBD20BD66"
+				item: {
+					count: 1
+					id: "icarusrewinged:feathered_seafoam_wings"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "14EBC84DFF25C151"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6FF845B2BA6C52B5"]
+			icon: {
+				id: "icarus:white_dragon_wings"
+			}
+			id: "29627FFF92682C24"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "51CEBB78743E8F35"
+				table_id: 7822435456631294397L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "6CEB504E93B7010F"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["277F9A21D6A73180"]
+			icon: {
+				id: "icarusrewinged:feathered_flame_wings"
+			}
+			id: "28520FB719A9CA19"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67ADC8DC3E2D8AF4"
+				table_id: 8303608222353788610L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "1CD037259825B727"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5686DDD2D75797B4"]
+			icon: {
+				id: "icarusrewinged:membrane_the_end_wings"
+			}
+			id: "6708D79BF62437D2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E8F8404BEEA953B"
+				table_id: 8443754392437016755L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "56BC5A69E3507166"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["41CB76EF993BDD7A"]
+			icon: {
+				id: "icarusrewinged:feathered_sculk_wings"
+			}
+			id: "2A195EC5EFBFE3F6"
+			rewards: [{
+				id: "442FAFF6C63D0280"
+				item: {
+					count: 1
+					id: "icarusrewinged:feathered_sculk_wings"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "09A2E916B19BEF5F"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["60B11087ED83AAAD"]
+			icon: {
+				id: "icarusrewinged:membrane_bone_wings"
+			}
+			id: "7C222A3346EB2D3D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "681331C054633F2F"
+				table_id: 6190636656067819167L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "07E7AD3233BE55B8"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1FB2C90A22B69D2C"]
+			icon: {
+				id: "icarusrewinged:membrane_gems_wings"
+			}
+			id: "39CA5B689B9F4C8C"
+			rewards: [{
+				id: "7BA1A7900A254137"
+				item: {
+					count: 1
+					id: "icarusrewinged:membrane_gems_wings"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "67EEFDA96BEBF50B"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3878D40431DDE6F9"]
+			icon: {
+				id: "icarus:zanzas_wings"
+			}
+			id: "6E833F81C2524B8F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C540E6BE1EB244D"
+				table_id: 2299641638649796173L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				id: "623926676F3FD6D5"
+				item: { count: 1, id: "magic_coins:crystal_coin" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["549DAC2417EDAA88"]
+			icon: {
+				id: "icarus:pink_feathered_wings"
+			}
+			id: "2F0B8F08B6D8EB2E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "512B703F1284B35B"
+				table_id: 1640293852168783973L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [
+				{
+					id: "683B693D04D7695B"
+					item: { count: 1, id: "magic_coins:silver_coin" }
+					type: "item"
+				}
+				{
+					icon: {
+						id: "icarus:white_feathered_wings"
+					}
+					id: "10843CDA7A5390BE"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(icarus:feathered_wings)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 29.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["646EBE36F1D923F5"]
+			icon: {
+				id: "icarus:pink_mechanical_leather_wings"
+			}
+			id: "507B6AA2A68ED57E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A4FE483999F11F6"
+				table_id: 3993092263139282617L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [
+				{
+					id: "078FAE323C4EE510"
+					item: { count: 1, id: "magic_coins:silver_coin" }
+					type: "item"
+				}
+				{
+					icon: {
+						id: "icarus:white_mechanical_feathered_wings"
+					}
+					id: "20CE6EF9A5252392"
+					item: { components: { "ftbfiltersystem:filter": "or(item_tag(icarus:mechanical_feathered_wings)item_tag(icarus:mechanical_leather_wings))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["28C566E333E9CAA2"]
+			icon: {
+				id: "icarus:pink_light_wings"
+			}
+			id: "7A6FEFF6613D05F6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "491F15932B8E1AB9"
+				table_id: 9118320953723096148L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [
+				{
+					id: "36053CF2DB3CCB1E"
+					item: { count: 1, id: "magic_coins:silver_coin" }
+					type: "item"
+				}
+				{
+					icon: {
+						id: "icarus:white_light_wings"
+					}
+					id: "47B811273C8DA5DB"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(icarus:light_wings)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 33.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6FF845B2BA6C52B5"]
+			icon: {
+				id: "icarus:pink_dragon_wings"
+			}
+			id: "771944C66FE21C74"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "174DA2CF295CEF38"
+				table_id: 7822435456631294397L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [
+				{
+					id: "168EB9A3EAEBCEC8"
+					item: { count: 1, id: "magic_coins:silver_coin" }
+					type: "item"
+				}
+				{
+					icon: {
+						id: "icarus:white_dragon_wings"
+					}
+					id: "3B81862DFAC28BD9"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(icarus:dragon_wings)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 25.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["277F9A21D6A73180"]
+			icon: {
+				id: "icarusrewinged:feathered_bloody_white_wings"
+			}
+			id: "586ACC87104A9275"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09E44C900843909D"
+				table_id: 5805559040654616796L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "1108B3DC8E831222"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["277F9A21D6A73180"]
+			icon: {
+				id: "icarusrewinged:feathered_bloody_black_wings"
+			}
+			id: "479CC74685DA3081"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C4A28C069313850"
+				table_id: 6766534932356937944L
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 2L
+				id: "6F487981008D27C3"
+				item: { count: 1, id: "magic_coins:gold_coin" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["220883AC4F080198"]
+			icon: {
+				id: "icarusrewinged:feathered_pivo_wings"
+			}
+			id: "6CD4103DA3F076B7"
+			rewards: [{
+				id: "727DC5962A671F1A"
+				item: {
+					count: 1
+					id: "icarusrewinged:feathered_pivo_wings"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tags: ["nh_item"]
+			tasks: [{
+				count: 3L
+				id: "2DBF07EFD624F25B"
+				item: { count: 1, id: "magic_coins:silver_coin" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: 10.0d
+		}
+	]
+}

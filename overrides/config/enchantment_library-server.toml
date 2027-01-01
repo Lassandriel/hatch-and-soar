@@ -1,0 +1,48 @@
+#Extra fee per successful operation, including a whole batch.
+[store]
+	#Item registry ID, for example minecraft:lapis_lazuli or a modded item ID.
+	item = "minecraft:lapis_lazuli"
+	#Items to consume from the player's main inventory and hotbar. Set to 0 to disable.
+	# Default: 0
+	# Range: > 0
+	itemCount = 0
+	#Experience levels to consume. Set to 0 to disable.
+	# Default: 0
+	# Range: > 0
+	experienceLevels = 0
+
+#Extra fee per successful operation, including a whole batch.
+[withdraw]
+	#Item registry ID, for example minecraft:lapis_lazuli or a modded item ID.
+	item = "minecraft:lapis_lazuli"
+	#Items to consume from the player's main inventory and hotbar. Set to 0 to disable.
+	# Default: 0
+	# Range: > 0
+	itemCount = 0
+	#Experience levels to consume. Set to 0 to disable.
+	# Default: 0
+	# Range: > 0
+	experienceLevels = 0
+
+#Extra fee per successful operation, including a whole batch.
+[enchant]
+	#Item registry ID, for example minecraft:lapis_lazuli or a modded item ID.
+	item = "minecraft:lapis_lazuli"
+	#Items to consume from the player's main inventory and hotbar. Set to 0 to disable.
+	# Default: 0
+	# Range: > 0
+	itemCount = 0
+	#Experience levels to consume. Set to 0 to disable.
+	# Default: 0
+	# Range: > 0
+	experienceLevels = 0
+
+#Enchantment list filtering options when an equipment item is in the target slot.
+[filter]
+	#Show only enchantments compatible with the equipment or tool in the target slot.
+	#Plain books and empty slots always show all stored enchantments.
+	filter_by_target_item = true
+	#How to handle enchantments that conflict with already selected enchantments or enchantments on the target equipment.
+	#NONE: display normally. GREY_OUT: dim and disable conflicting rows. HIDE: hide conflicting rows.
+	#Allowed Values: NONE, GREY_OUT, HIDE
+	conflicting_enchantments = "GREY_OUT"

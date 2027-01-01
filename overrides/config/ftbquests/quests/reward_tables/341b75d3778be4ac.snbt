@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "icarusrewinged:feathered_gradient_white_wings"
+	}
+	id: "341B75D3778BE4AC"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ id: "1CA6313205F75E90", item: { count: 1, id: "icarusrewinged:feathered_gradient_white_wings" } }
+		{ id: "25CAB7EE4199718E", item: { count: 1, id: "icarusrewinged:feathered_gradient_black_wings" } }
+		{ id: "7C70E91C79D0BD46", item: { count: 1, id: "icarusrewinged:feathered_gradient_brown_wings" } }
+		{ id: "2D41D875156BAE37", item: { count: 1, id: "icarusrewinged:feathered_gradient_neon_wings" } }
+		{ id: "404EE2280C743323", item: { count: 1, id: "icarusrewinged:feathered_gradient_green_wings" } }
+		{ id: "5EEE17CC068B8C6E", item: { count: 1, id: "icarusrewinged:feathered_gradient_peach_wings" } }
+		{ id: "21CC9D734ADE4E31", item: { count: 1, id: "icarusrewinged:feathered_gradient_purple_wings" } }
+		{ id: "5400907687449636", item: { count: 1, id: "icarusrewinged:feathered_gradient_blue_wings" } }
+		{ id: "45130EF722C341C1", item: { count: 1, id: "icarusrewinged:feathered_gradient_pink_wings" } }
+		{ id: "75B2203823FD69B3", item: { count: 1, id: "icarusrewinged:feathered_gradient_red_wings" } }
+	]
+	use_title: true
+}
