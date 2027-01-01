@@ -1,3 +1,4 @@
+# Do not rename this file: the "Report a Bug" buttons in the game link to it.
 name: Report a bug
 description: Something in Hatch & Soar is broken, missing or crashes.
 labels: ["bug"]

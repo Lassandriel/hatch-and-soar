@@ -4,6 +4,8 @@
 
 **Raise chickens. Earn your wings. Let the sky do the work.**
 
+### [Download on CurseForge](https://www.curseforge.com/minecraft/modpacks/hatch-soar)
+
 Hatch & Soar is a cozy automation modpack set on floating islands, for Minecraft
 1.21.1 with NeoForge. Chickens lay your resources, machines take over the hard
 work, and you spend your time building, flying and visiting the next island.
@@ -16,7 +18,7 @@ work, and you spend your time building, flying and visiting the next island.
 
 ## Play
 
-Install Hatch & Soar with the CurseForge app. Please give the game at least 8 GB
+Install [Hatch & Soar](https://www.curseforge.com/minecraft/modpacks/hatch-soar) with the CurseForge app. Please give the game at least 8 GB
 of memory.
 
 ## Found a bug?
@@ -43,8 +45,10 @@ The files of the latest release. The mods themselves are not stored here.
 
 ## Related projects
 
-- [Cloud Sea](https://github.com/Lassandriel/cloud-sea), the sea of clouds (part of this pack)
-- [Single Layer Islands](https://github.com/Lassandriel/single-layer-islands), the islands as a separate mod
+- Cloud Sea, the sea of clouds (part of this pack):
+  [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cloud-sea), [GitHub](https://github.com/Lassandriel/cloud-sea)
+- Single Layer Islands, the islands as a separate mod:
+  [CurseForge](https://www.curseforge.com/minecraft/mc-mods/single-layer-islands), [GitHub](https://github.com/Lassandriel/single-layer-islands)
 
 ## Credits
 
