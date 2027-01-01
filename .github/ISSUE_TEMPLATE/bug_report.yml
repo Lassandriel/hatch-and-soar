@@ -1,0 +1,47 @@
+name: Report a bug
+description: Something in Hatch & Soar is broken, missing or crashes.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Also tell us what you expected instead. Screenshots can be dropped into this box.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Open the quest book
+        2. Click on ...
+  - type: input
+    id: version
+    attributes:
+      label: Modpack version
+      description: Shown in the CurseForge app, for example 1.2.0.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where do you play?
+      options:
+        - Single player
+        - Multiplayer (server or open to LAN)
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: Did you add, remove or update any mods?
+      placeholder: No changes
+  - type: textarea
+    id: log
+    attributes:
+      label: Crash report or log
+      description: >
+        Optional, but very helpful after a crash. In the CurseForge app, open the
+        folder of the modpack. Drop the newest file from "crash-reports", or
+        "logs/latest.log", into this box. These files can contain your user name.
